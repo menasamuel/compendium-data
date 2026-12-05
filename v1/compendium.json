@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "32e967332bf1",
-  "updatedAt": "2026-11-24T07:55:45Z",
+  "version": "7ee76e6bab04",
+  "updatedAt": "2026-12-05T15:45:07Z",
   "topics": [
     {
       "id": "atrial_fibrillation",
@@ -7263,7 +7263,7 @@
           "name": "Shire Doctors & Dentists",
           "details": "GP clinic offering iron infusions at 6/416 Kingsway, Caringbah. Call (02) 9063 8650 for appointments.",
           "url": "https://www.shiredoctorsanddentists.com.au/medical/iron-infusion-clinic/",
-          "sponsored": true,
+          "sponsored": false,
           "regions": [
             "sutherland_shire"
           ]
@@ -8745,6 +8745,87 @@
       "cpd": [],
       "events": [],
       "pharma": []
+    },
+    {
+      "id": "periorbital_cellulitis",
+      "name": "Periorbital cellulitis",
+      "speciality": "Paediatrics",
+      "keywords": [
+        "preseptal cellulitis",
+        "pre-septal cellulitis"
+      ],
+      "sections": {
+        "guidelines": [
+          {
+            "name": "Therapeutic Guidelines (eTG) – Periorbital cellulitis",
+            "url": "https://app.tg.org.au/searchAction/?appendedinputbuttons=periorbital%20cellulitis",
+            "description": "Search eTG for assessment and antimicrobial management.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "HealthPathways - Periorbital cellulitis",
+            "url": "https://sesydney.communityhealthpathways.org/search?q=periorbital%20cellulitis",
+            "description": "Search South Eastern Sydney HealthPathways for local management and referral guidance.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "RCH Clinical Practice Guideline – Periorbital and orbital cellulitis",
+            "url": "https://www.rch.org.au/clinicalguide/guideline_index/Periorbital_and_Orbital_Cellulitis/",
+            "description": "Paediatric assessment, distinguishing orbital cellulitis, antibiotic therapy and escalation.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
+        "medications": [
+          {
+            "name": "Australian Medicines Handbook (AMH) - Periorbital cellulitis",
+            "url": "https://amhonline.amh.net.au/chapters/anti-infectives/tables/skin-soft-tissue-infections-table",
+            "description": "Prescribing reference for antibiotics used in skin and soft tissue infections.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
+        "tools": [],
+        "factsheets": []
+      },
+      "specialists": [
+        {
+          "name": "Southside Paediatrics — Miranda",
+          "details": "General paediatric outpatient follow-up for selected recurrent or complex cases after acute assessment.",
+          "url": "https://southsidepaediatrics.com.au/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "The Sutherland Hospital — Paediatric Outpatient Clinic",
+          "details": "General paediatric outpatient follow-up after acute assessment. Check referral criteria and catchment.",
+          "url": "https://www.seslhd.health.nsw.gov.au/sutherland-hospital/paediatric-outpatient-clinic",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Sydney Children’s Hospital — Infectious Diseases and Microbiology, Randwick",
+          "details": "Paediatric infectious diseases outpatient review for selected recurrent or complicated infections after acute assessment. GP or specialist referral required.",
+          "url": "https://www.schn.health.nsw.gov.au/infectious-diseases-and-microbiology-sydney-childrens-hospital-randwick",
+          "sponsored": false,
+          "regions": [
+            "eastern_suburbs"
+          ]
+        }
+      ],
+      "cpd": [],
+      "events": [],
+      "pharma": []
     }
   ],
   "cpd": [
@@ -8765,60 +8846,6 @@
       "url": "https://www.healthcert.com/courses/search-results?pathway=&q=&type=courses",
       "searchUrl": "https://www.healthcert.com/courses/search-results?pathway=&q={topic}&type=courses",
       "topics": [],
-      "regions": [
-        "national"
-      ],
-      "sponsored": false
-    },
-    {
-      "name": "[Demo] Atrial fibrillation",
-      "details": "Example sponsored listing • HealthCert Education short course",
-      "url": "https://www.healthcert.com/courses/short-courses/atrial-fibrillation",
-      "topics": [
-        "atrial_fibrillation"
-      ],
-      "regions": [
-        "national"
-      ],
-      "sponsored": true,
-      "starts": "2026-11-15",
-      "ends": "2027-11-15"
-    },
-    {
-      "name": "[Demo] Foundation Certificate of Cardiovascular Medicine",
-      "details": "Example sponsored listing • HealthCert Education certificate covering atrial fibrillation",
-      "url": "https://www.healthcert.com/courses/certificates/foundation-certificate-of-cardiovascular-medicine",
-      "topics": [
-        "atrial_fibrillation"
-      ],
-      "regions": [
-        "national"
-      ],
-      "sponsored": true,
-      "starts": "2026-11-15",
-      "ends": "2027-11-15"
-    },
-    {
-      "name": "[Demo] Type 2 diabetes medication review",
-      "details": "Example sponsored listing. Link opens HealthCert Education’s course search.",
-      "url": "https://www.healthcert.com/courses/search-results?pathway=&q=type%202%20diabetes&type=courses",
-      "topics": [
-        "type_2_diabetes_mellitus"
-      ],
-      "regions": [
-        "national"
-      ],
-      "sponsored": true,
-      "starts": "2026-11-15",
-      "ends": "2027-11-15"
-    },
-    {
-      "name": "[Demo] Type 2 diabetes annual review",
-      "details": "Example non-sponsored listing. Link opens the RACGP calendar search.",
-      "url": "https://www.racgp.org.au/racgp-digital-events-calendar/search-events?searchmode=anyword&searchtext=type%202%20diabetes",
-      "topics": [
-        "type_2_diabetes_mellitus"
-      ],
       "regions": [
         "national"
       ],
