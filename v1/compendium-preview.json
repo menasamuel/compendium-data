@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "74abdf1f0b29",
-  "updatedAt": "2026-11-24T23:09:11Z",
+  "version": "7ee76e6bab04",
+  "updatedAt": "2026-12-05T15:45:07Z",
   "topics": [
     {
       "id": "atrial_fibrillation",
@@ -7263,7 +7263,7 @@
           "name": "Shire Doctors & Dentists",
           "details": "GP clinic offering iron infusions at 6/416 Kingsway, Caringbah. Call (02) 9063 8650 for appointments.",
           "url": "https://www.shiredoctorsanddentists.com.au/medical/iron-infusion-clinic/",
-          "sponsored": true,
+          "sponsored": false,
           "regions": [
             "sutherland_shire"
           ]
@@ -8846,60 +8846,6 @@
       "url": "https://www.healthcert.com/courses/search-results?pathway=&q=&type=courses",
       "searchUrl": "https://www.healthcert.com/courses/search-results?pathway=&q={topic}&type=courses",
       "topics": [],
-      "regions": [
-        "national"
-      ],
-      "sponsored": false
-    },
-    {
-      "name": "[Demo] Atrial fibrillation",
-      "details": "Example sponsored listing • HealthCert Education short course",
-      "url": "https://www.healthcert.com/courses/short-courses/atrial-fibrillation",
-      "topics": [
-        "atrial_fibrillation"
-      ],
-      "regions": [
-        "national"
-      ],
-      "sponsored": true,
-      "starts": "2026-11-15",
-      "ends": "2027-11-15"
-    },
-    {
-      "name": "[Demo] Foundation Certificate of Cardiovascular Medicine",
-      "details": "Example sponsored listing • HealthCert Education certificate covering atrial fibrillation",
-      "url": "https://www.healthcert.com/courses/certificates/foundation-certificate-of-cardiovascular-medicine",
-      "topics": [
-        "atrial_fibrillation"
-      ],
-      "regions": [
-        "national"
-      ],
-      "sponsored": true,
-      "starts": "2026-11-15",
-      "ends": "2027-11-15"
-    },
-    {
-      "name": "[Demo] Type 2 diabetes medication review",
-      "details": "Example sponsored listing. Link opens HealthCert Education’s course search.",
-      "url": "https://www.healthcert.com/courses/search-results?pathway=&q=type%202%20diabetes&type=courses",
-      "topics": [
-        "type_2_diabetes_mellitus"
-      ],
-      "regions": [
-        "national"
-      ],
-      "sponsored": true,
-      "starts": "2026-11-15",
-      "ends": "2027-11-15"
-    },
-    {
-      "name": "[Demo] Type 2 diabetes annual review",
-      "details": "Example non-sponsored listing. Link opens the RACGP calendar search.",
-      "url": "https://www.racgp.org.au/racgp-digital-events-calendar/search-events?searchmode=anyword&searchtext=type%202%20diabetes",
-      "topics": [
-        "type_2_diabetes_mellitus"
-      ],
       "regions": [
         "national"
       ],
