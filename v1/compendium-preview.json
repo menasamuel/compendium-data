@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "e2e3e9ffd1af",
-  "updatedAt": "2026-12-12T08:07:31Z",
+  "version": "8963c4559992",
+  "updatedAt": "2026-12-12T08:28:35Z",
   "topics": [
     {
       "id": "atrial_fibrillation",
@@ -824,6 +824,25 @@
           "regions": [
             "dubbo"
           ]
+        },
+        {
+          "name": "Dr Jeremy Knott — Miranda / Kogarah",
+          "details": "Endocrinologist at South Sydney Medical Specialists for diabetes, thyroid, lipid and bone health assessment.",
+          "url": "https://www.southsydneymedicalspecialists.com.au/dr-jeremy-knott",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire",
+            "st_george"
+          ]
+        },
+        {
+          "name": "Dr Leah Katsoulotos — Kogarah",
+          "details": "Endocrinologist with interests in diabetes, thyroid disease and osteoporosis.",
+          "url": "https://stgsc.com.au/dr-leah-katsoulotos",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
         }
       ],
       "cpd": [],
@@ -1363,6 +1382,16 @@
           "regions": [
             "lord_howe_island"
           ]
+        },
+        {
+          "name": "Dr Jeremy Knott — Miranda / Kogarah",
+          "details": "Endocrinologist at South Sydney Medical Specialists for diabetes, thyroid, lipid and bone health assessment.",
+          "url": "https://www.southsydneymedicalspecialists.com.au/dr-jeremy-knott",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire",
+            "st_george"
+          ]
         }
       ],
       "cpd": [],
@@ -1880,6 +1909,15 @@
           "regions": [
             "lord_howe_island"
           ]
+        },
+        {
+          "name": "Dr Edmund Chung — Miranda",
+          "details": "Nephrologist for chronic kidney disease and hypertension associated with kidney disease.",
+          "url": "https://www.doctify.com/au/specialist/edmund-chung",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
         }
       ],
       "cpd": [],
@@ -2204,6 +2242,15 @@
           "sponsored": false,
           "regions": [
             "lismore_ballina_byron"
+          ]
+        },
+        {
+          "name": "Dr Yizhong Zheng — Kogarah",
+          "details": "Respiratory physician for asthma and COPD. Pneumonia listing is for persistent or recurrent problems after the acute episode.",
+          "url": "https://www.dysouthernhealthrespiratorysleep.com.au/respiratory-clinic",
+          "sponsored": false,
+          "regions": [
+            "st_george"
           ]
         }
       ],
@@ -2575,6 +2622,24 @@
           "regions": [
             "wagga_wagga"
           ]
+        },
+        {
+          "name": "Dr Edward Smith — Miranda",
+          "details": "Paediatric ENT for recurrent or atypical croup, recurrent otitis media or persistent ENT symptoms after an URTI.",
+          "url": "https://smithent.com.au/childrens-ent/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Justine Millar — Miranda",
+          "details": "Paediatric ENT for recurrent or atypical croup, recurrent otitis media or persistent ENT symptoms after an URTI.",
+          "url": "https://drjustinemillar.com.au/service/pediatric-ent/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
         }
       ],
       "cpd": [],
@@ -2881,6 +2946,15 @@
           "regions": [
             "griffith_western_riverina"
           ]
+        },
+        {
+          "name": "Dr Justine Millar — Miranda",
+          "details": "Paediatric ENT for recurrent or atypical croup, recurrent otitis media or persistent ENT symptoms after an URTI.",
+          "url": "https://drjustinemillar.com.au/service/pediatric-ent/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
         }
       ],
       "cpd": [],
@@ -3180,6 +3254,15 @@
           "regions": [
             "lismore_ballina_byron"
           ]
+        },
+        {
+          "name": "Dr Yizhong Zheng — Kogarah",
+          "details": "Respiratory physician for asthma and COPD. Pneumonia listing is for persistent or recurrent problems after the acute episode.",
+          "url": "https://www.dysouthernhealthrespiratorysleep.com.au/respiratory-clinic",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
         }
       ],
       "cpd": [],
@@ -3441,6 +3524,15 @@
           "regions": [
             "coffs_harbour"
           ]
+        },
+        {
+          "name": "Dr Christian Balanza — Miranda",
+          "details": "Psychiatrist at Southern Psychotherapy with interests in anxiety, depression and ADHD.",
+          "url": "https://www.yourhealthinmind.org/find-a-psychiatrist/profile/6660/dr-christian-balanza",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
         }
       ],
       "cpd": [],
@@ -3684,6 +3776,15 @@
           "sponsored": false,
           "regions": [
             "young_yass"
+          ]
+        },
+        {
+          "name": "Dr Anu Ranasinghe — Kogarah / Hurstville",
+          "details": "Female and reconstructive urologist for recurrent UTIs when urological review is indicated.",
+          "url": "https://dranu.com.au/",
+          "sponsored": false,
+          "regions": [
+            "st_george"
           ]
         }
       ],
@@ -3953,6 +4054,24 @@
           "regions": [
             "young_yass"
           ]
+        },
+        {
+          "name": "Dr Caroline Thoo — Miranda",
+          "details": "Dermatologist at Sutherland Shire Dermatology for specialist medical dermatology review.",
+          "url": "https://www.halaxy.com/profile/dr-caroline-thoo/dermatologist/351983",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Ajay Kumar — Sutherland Shire",
+          "details": "Dermatologist at Sydney Dermatology Group for specialist medical dermatology review.",
+          "url": "https://sydneyderm.com.au/dr-ajay-kumar/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
         }
       ],
       "cpd": [],
@@ -4200,6 +4319,25 @@
           "regions": [
             "dubbo"
           ]
+        },
+        {
+          "name": "Dr Jeremy Knott — Miranda / Kogarah",
+          "details": "Endocrinologist at South Sydney Medical Specialists for diabetes, thyroid, lipid and bone health assessment.",
+          "url": "https://www.southsydneymedicalspecialists.com.au/dr-jeremy-knott",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire",
+            "st_george"
+          ]
+        },
+        {
+          "name": "Dr Leah Katsoulotos — Kogarah",
+          "details": "Endocrinologist with interests in diabetes, thyroid disease and osteoporosis.",
+          "url": "https://stgsc.com.au/dr-leah-katsoulotos",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
         }
       ],
       "cpd": [],
@@ -4427,6 +4565,15 @@
           "regions": [
             "lismore_ballina_byron"
           ]
+        },
+        {
+          "name": "Dr Yizhong Zheng — Kogarah",
+          "details": "Respiratory physician for asthma and COPD. Pneumonia listing is for persistent or recurrent problems after the acute episode.",
+          "url": "https://www.dysouthernhealthrespiratorysleep.com.au/respiratory-clinic",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
         }
       ],
       "cpd": [],
@@ -4621,6 +4768,24 @@
           "regions": [
             "young_yass"
           ]
+        },
+        {
+          "name": "Dr Caroline Thoo — Miranda",
+          "details": "Dermatologist at Sutherland Shire Dermatology for specialist medical dermatology review.",
+          "url": "https://www.halaxy.com/profile/dr-caroline-thoo/dermatologist/351983",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Ajay Kumar — Sutherland Shire",
+          "details": "Dermatologist at Sydney Dermatology Group for specialist medical dermatology review.",
+          "url": "https://sydneyderm.com.au/dr-ajay-kumar/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
         }
       ],
       "cpd": [],
@@ -4756,6 +4921,24 @@
           "sponsored": false,
           "regions": [
             "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Christian Balanza — Miranda",
+          "details": "Psychiatrist at Southern Psychotherapy with interests in anxiety, depression and ADHD.",
+          "url": "https://www.yourhealthinmind.org/find-a-psychiatrist/profile/6660/dr-christian-balanza",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Paul Joshua — Miranda",
+          "details": "Paediatrician with a special interest in ADHD and behavioural disorders.",
+          "url": "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-paul-joshua/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
           ]
         }
       ],
@@ -5018,6 +5201,15 @@
           "regions": [
             "wagga_wagga"
           ]
+        },
+        {
+          "name": "Dr Patrick Hosie — Miranda",
+          "details": "General paediatrician at Southside Paediatrics for outpatient follow-up after acute assessment when indicated.",
+          "url": "https://southsidepaediatrics.com.au/team-showcase/dr-patrick-hosie/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
         }
       ],
       "cpd": [],
@@ -5136,6 +5328,15 @@
           "sponsored": false,
           "regions": [
             "hills_district"
+          ]
+        },
+        {
+          "name": "Dr Steven Lindstrom — Miranda",
+          "details": "Infectious diseases physician for specialist advice on recurrent or complicated infections.",
+          "url": "https://respiratorysleep.com.au/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
           ]
         }
       ],
@@ -5747,6 +5948,15 @@
           "regions": [
             "armidale"
           ]
+        },
+        {
+          "name": "Dr Edmund Chung — Miranda",
+          "details": "Nephrologist for chronic kidney disease and hypertension associated with kidney disease.",
+          "url": "https://www.doctify.com/au/specialist/edmund-chung",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
         }
       ],
       "cpd": [],
@@ -6038,6 +6248,34 @@
           "regions": [
             "lismore_ballina_byron"
           ]
+        },
+        {
+          "name": "Dr Vanessa Rees — Miranda",
+          "details": "Adult gastroenterologist at Gastroenterology Associates Miranda.",
+          "url": "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-vanessa-rees/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "A/Prof Usha Krishnan — Miranda",
+          "details": "Paediatric gastroenterologist at Southside Paediatrics.",
+          "url": "https://southsidepaediatrics.com.au/team-showcase/usha-krishnan/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Jason Behary — Miranda / Kogarah",
+          "details": "Adult gastroenterologist and hepatologist. Consulting rooms in Miranda and Kogarah.",
+          "url": "https://www.gastroenterologyassociatesmiranda.com.au/jason-behary/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire",
+            "st_george"
+          ]
         }
       ],
       "cpd": [],
@@ -6177,6 +6415,15 @@
           "sponsored": false,
           "regions": [
             "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Dr Christian Balanza — Miranda",
+          "details": "Psychiatrist at Southern Psychotherapy with interests in anxiety, depression and ADHD.",
+          "url": "https://www.yourhealthinmind.org/find-a-psychiatrist/profile/6660/dr-christian-balanza",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
           ]
         }
       ],
@@ -6466,6 +6713,34 @@
           "regions": [
             "lismore_ballina_byron"
           ]
+        },
+        {
+          "name": "Dr Vanessa Rees — Miranda",
+          "details": "Adult gastroenterologist at Gastroenterology Associates Miranda.",
+          "url": "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-vanessa-rees/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "A/Prof Usha Krishnan — Miranda",
+          "details": "Paediatric gastroenterologist at Southside Paediatrics.",
+          "url": "https://southsidepaediatrics.com.au/team-showcase/usha-krishnan/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Jason Behary — Miranda / Kogarah",
+          "details": "Adult gastroenterologist and hepatologist. Consulting rooms in Miranda and Kogarah.",
+          "url": "https://www.gastroenterologyassociatesmiranda.com.au/jason-behary/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire",
+            "st_george"
+          ]
         }
       ],
       "cpd": [],
@@ -6684,7 +6959,7 @@
       },
       "specialists": [
         {
-          "name": "Shire Neurology — Miranda",
+          "name": "Dr Ik Lin Tan — Shire Neurology, Miranda",
           "details": "Neurology assessment; persistent/recurrent headache assessment. Acute red flags require urgent assessment.",
           "url": "https://shireneurology.com.au/",
           "sponsored": false,
@@ -7218,6 +7493,15 @@
           "regions": [
             "lord_howe_island"
           ]
+        },
+        {
+          "name": "Dr George Youssef — Miranda",
+          "details": "Medical cardiologist with a cardiac imaging focus for outpatient cardiac assessment.",
+          "url": "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-george-youssef/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
         }
       ],
       "cpd": [],
@@ -7376,6 +7660,34 @@
             "clarence_valley",
             "lismore_ballina_byron"
           ]
+        },
+        {
+          "name": "Dr Vanessa Rees — Miranda",
+          "details": "Adult gastroenterologist at Gastroenterology Associates Miranda. GI investigation when indicated.",
+          "url": "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-vanessa-rees/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Fernando Roncolato — Kogarah",
+          "details": "General haematologist for iron deficiency when haematology input is indicated.",
+          "url": "https://www.drroncolatohaematologist.com.au/",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "Dr Jason Behary — Miranda / Kogarah",
+          "details": "Adult gastroenterologist and hepatologist. Consulting rooms in Miranda and Kogarah. GI investigation when indicated.",
+          "url": "https://www.gastroenterologyassociatesmiranda.com.au/jason-behary/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire",
+            "st_george"
+          ]
         }
       ],
       "cpd": [],
@@ -7516,6 +7828,15 @@
           "regions": [
             "taree_great_lakes"
           ]
+        },
+        {
+          "name": "A/Prof Raj Reddy — Caringbah",
+          "details": "Neurosurgeon and spine surgeon for cases warranting a spine surgical opinion.",
+          "url": "https://specialists.healthscope.com.au/specialist/rajesh-reddy-med0001184054",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
         }
       ],
       "cpd": [],
@@ -7577,7 +7898,7 @@
       },
       "specialists": [
         {
-          "name": "Shire Neurology — Miranda",
+          "name": "Dr Ik Lin Tan — Shire Neurology, Miranda",
           "details": "Neurology assessment; chronic migraine treatment including botulinum toxin where appropriate.",
           "url": "https://shireneurology.com.au/",
           "sponsored": false,
@@ -7877,6 +8198,15 @@
           "regions": [
             "young_yass"
           ]
+        },
+        {
+          "name": "Dr Michael Dixon — Caringbah",
+          "details": "Hip and knee orthopaedic surgeon for osteoarthritis when surgical opinion is indicated.",
+          "url": "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-michael-dixon/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
         }
       ],
       "cpd": [],
@@ -8004,6 +8334,25 @@
           "sponsored": false,
           "regions": [
             "northern_beaches"
+          ]
+        },
+        {
+          "name": "Dr Jeremy Knott — Miranda / Kogarah",
+          "details": "Endocrinologist at South Sydney Medical Specialists for diabetes, thyroid, lipid and bone health assessment.",
+          "url": "https://www.southsydneymedicalspecialists.com.au/dr-jeremy-knott",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire",
+            "st_george"
+          ]
+        },
+        {
+          "name": "Dr Leah Katsoulotos — Kogarah",
+          "details": "Endocrinologist with interests in diabetes, thyroid disease and osteoporosis.",
+          "url": "https://stgsc.com.au/dr-leah-katsoulotos",
+          "sponsored": false,
+          "regions": [
+            "st_george"
           ]
         }
       ],
@@ -8162,6 +8511,24 @@
           "regions": [
             "nsw"
           ]
+        },
+        {
+          "name": "Dr Matthew Shields — Surry Hills",
+          "details": "Sexual health physician at Taylor Square Private Clinic.",
+          "url": "https://www.tspc.com.au/matthewshields",
+          "sponsored": false,
+          "regions": [
+            "sydney_cbd_inner_south"
+          ]
+        },
+        {
+          "name": "Dr Robert Finlayson — Surry Hills",
+          "details": "Sexual health physician at Taylor Square Private Clinic.",
+          "url": "https://www.tspc.com.au/robertfinlayson",
+          "sponsored": false,
+          "regions": [
+            "sydney_cbd_inner_south"
+          ]
         }
       ],
       "cpd": [],
@@ -8313,6 +8680,24 @@
           "regions": [
             "nsw"
           ]
+        },
+        {
+          "name": "Dr Matthew Shields — Surry Hills",
+          "details": "Sexual health physician at Taylor Square Private Clinic.",
+          "url": "https://www.tspc.com.au/matthewshields",
+          "sponsored": false,
+          "regions": [
+            "sydney_cbd_inner_south"
+          ]
+        },
+        {
+          "name": "Dr Robert Finlayson — Surry Hills",
+          "details": "Sexual health physician at Taylor Square Private Clinic.",
+          "url": "https://www.tspc.com.au/robertfinlayson",
+          "sponsored": false,
+          "regions": [
+            "sydney_cbd_inner_south"
+          ]
         }
       ],
       "cpd": [],
@@ -8388,7 +8773,26 @@
           }
         ]
       },
-      "specialists": [],
+      "specialists": [
+        {
+          "name": "Dr Edward Smith — Miranda",
+          "details": "Paediatric ENT for recurrent or atypical croup, recurrent otitis media or persistent ENT symptoms after an URTI.",
+          "url": "https://smithent.com.au/childrens-ent/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Justine Millar — Miranda",
+          "details": "Paediatric ENT for recurrent or atypical croup, recurrent otitis media or persistent ENT symptoms after an URTI.",
+          "url": "https://drjustinemillar.com.au/service/pediatric-ent/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        }
+      ],
       "cpd": [],
       "events": [],
       "pharma": []
@@ -8479,6 +8883,24 @@
           "sponsored": false,
           "regions": [
             "nsw"
+          ]
+        },
+        {
+          "name": "Dr Lawrence Ong — Miranda",
+          "details": "Adult clinical immunologist and allergist for suspected allergy when specialist immunology review is indicated.",
+          "url": "https://ishc.org.au/our-people/dr-lawrence-ong/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Sydney Children’s Hospital Immunisation Service — Randwick",
+          "details": "Paediatric referral pathway for complex vaccination questions and adverse events.",
+          "url": "https://www.schn.health.nsw.gov.au/immunisation-services-sydney-childrens-hospital-randwick",
+          "sponsored": false,
+          "regions": [
+            "eastern_suburbs"
           ]
         }
       ],
@@ -8574,6 +8996,15 @@
             "sutherland_shire",
             "blacktown_mount_druitt"
           ]
+        },
+        {
+          "name": "Dr Mina Shehata — Miranda",
+          "details": "Sleep physician whose clinical profile lists insomnia assessment and management.",
+          "url": "https://prod2.ramsayhealth.com.au/en/specialists-and-practitioners/dr-mina-shehata/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
         }
       ],
       "cpd": [],
@@ -8665,7 +9096,36 @@
           }
         ]
       },
-      "specialists": [],
+      "specialists": [
+        {
+          "name": "Dr Vanessa Rees — Miranda",
+          "details": "Adult gastroenterologist at Gastroenterology Associates Miranda. Follow-up for persistent or recurrent symptoms after the acute episode.",
+          "url": "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-vanessa-rees/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "A/Prof Usha Krishnan — Miranda",
+          "details": "Paediatric gastroenterologist at Southside Paediatrics. Follow-up for persistent or recurrent symptoms after the acute episode.",
+          "url": "https://southsidepaediatrics.com.au/team-showcase/usha-krishnan/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Jason Behary — Miranda / Kogarah",
+          "details": "Adult gastroenterologist and hepatologist. Consulting rooms in Miranda and Kogarah. Follow-up for persistent or recurrent symptoms after the acute episode.",
+          "url": "https://www.gastroenterologyassociatesmiranda.com.au/jason-behary/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire",
+            "st_george"
+          ]
+        }
+      ],
       "cpd": [],
       "events": [],
       "pharma": []
@@ -8767,6 +9227,15 @@
           "regions": [
             "st_george"
           ]
+        },
+        {
+          "name": "Dr Paul Hitchen — Miranda",
+          "details": "Shoulder and upper limb orthopaedic surgeon for specialist shoulder assessment.",
+          "url": "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-paul-hitchen/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
         }
       ],
       "cpd": [],
@@ -8847,6 +9316,24 @@
           "sponsored": false,
           "regions": [
             "eastern_suburbs"
+          ]
+        },
+        {
+          "name": "Dr Patrick Hosie — Miranda",
+          "details": "General paediatrician at Southside Paediatrics for outpatient follow-up after acute assessment when indicated.",
+          "url": "https://southsidepaediatrics.com.au/team-showcase/dr-patrick-hosie/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Hughie Tsang — Miranda",
+          "details": "Ophthalmologist with a paediatric interest. Outpatient follow-up after acute assessment when indicated. Suspected orbital cellulitis requires emergency assessment.",
+          "url": "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-hughie-tsang/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
           ]
         }
       ],
