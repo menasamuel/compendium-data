@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "7ee76e6bab04",
-  "updatedAt": "2026-12-05T15:45:07Z",
+  "version": "e2e3e9ffd1af",
+  "updatedAt": "2026-12-12T08:07:31Z",
   "topics": [
     {
       "id": "atrial_fibrillation",
@@ -3470,6 +3470,19 @@
           "regions": [
             "nsw"
           ]
+        },
+        {
+          "title": "Black Dog Institute – Dealing with Anxiety Disorders",
+          "details": "GP workshop on assessing and managing anxiety disorders. Check the provider for session dates.",
+          "tags": [
+            "CPD",
+            "Mental Health"
+          ],
+          "url": "https://black-dog-institute.my.salesforce-sites.com/forms/bdi_EducationMasterCourseIndividual?mstrCrsId=a1K12000000fqY3EAI",
+          "sponsored": false,
+          "regions": [
+            "national"
+          ]
         }
       ],
       "pharma": [
@@ -6168,7 +6181,21 @@
         }
       ],
       "cpd": [],
-      "events": [],
+      "events": [
+        {
+          "title": "Black Dog Institute – Dealing with Depression",
+          "details": "Case-based GP training with self-directed learning and live online sessions. Search the provider catalogue for the next intake.",
+          "tags": [
+            "CPD",
+            "Mental Health"
+          ],
+          "url": "https://black-dog-institute.my.salesforce-sites.com/forms/bdi_EducationCourseLanding",
+          "sponsored": false,
+          "regions": [
+            "national"
+          ]
+        }
+      ],
       "pharma": []
     },
     {
@@ -8894,6 +8921,299 @@
       "url": "https://shop-au.healthcert.com/products/physical-assessment-and-management-of-shoulder-problems-and-sports-injuries",
       "topics": [
         "shoulder_pain"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Heart Foundation – Cardiovascular disease risk assessment and management",
+      "details": "Apply Australian absolute cardiovascular risk guidance in preventive care.",
+      "url": "https://www.heartfoundation.org.au/for-professionals/online-learning/cvd-risk-assessment-course",
+      "topics": [
+        "hyperlipidaemia",
+        "hypertension"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Kidney Health Australia – CKD Clinical Audit",
+      "details": "Practice-based audit for reviewing CKD detection and management.",
+      "url": "https://kidney.org.au/health-professionals/professional-development/",
+      "topics": [
+        "chronic_kidney_disease"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Australian Commission – Otitis media: Clarifying the role of antibiotics",
+      "details": "Two cases on antibiotic decisions for acute otitis media.",
+      "url": "https://learn.safetyandquality.gov.au/mod/page/view.php?id=16712",
+      "topics": [
+        "otitis_media"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Australian Commission – Urinary tract infections: Exploring antibiotic treatment",
+      "details": "Case-based activity on antibiotic prescribing for an older adult.",
+      "url": "https://learn.safetyandquality.gov.au/mod/page/view.php?id=16713",
+      "topics": [
+        "uti"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "BloodSafe eLearning – Iron Deficiency Anaemia: Essentials",
+      "details": "Online course on investigating and managing iron deficiency anaemia.",
+      "url": "https://learn.bloodsafelearning.org.au/course/details/ida-essentials",
+      "topics": [
+        "iron_deficiency"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Atrial fibrillation",
+      "details": "Self-paced course covering diagnosis, anticoagulation, and rate and rhythm control. 10 CPD hours.",
+      "url": "https://www.healthcert.com/courses/short-courses/atrial-fibrillation",
+      "topics": [
+        "atrial_fibrillation"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Diabetes Mellitus",
+      "details": "Online course covering assessment and management of diabetes, including type 2 diabetes.",
+      "url": "https://shop-au.healthcert.com/products/diabetes-mellitus-1?variant=43605382332596",
+      "topics": [
+        "type_2_diabetes_mellitus"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Medcast – Undifferentiated Chest Pain",
+      "details": "Covers early assessment and emergency response across primary and acute care.",
+      "url": "https://prod.medcast.com.au/courses/958",
+      "topics": [
+        "chest_pain"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Congestive Cardiac Failure",
+      "details": "Online course on recognition, diagnosis and management of heart failure.",
+      "url": "https://www.healthcert.com/courses/short-courses/congestive-cardiac-failure",
+      "topics": [
+        "heart_failure"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Asthma",
+      "details": "Online course on asthma assessment and management.",
+      "url": "https://shop-au.healthcert.com/products/asthma",
+      "topics": [
+        "asthma"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Asthma and other respiratory conditions in Child and Adolescent",
+      "details": "Paediatric course covering croup, bronchiolitis and community-acquired pneumonia.",
+      "url": "https://shop-au.healthcert.com/products/asthma-and-other-respiratory-conditions-in-child-and-adolescent",
+      "topics": [
+        "croup",
+        "bronchiolitis",
+        "pneumonia"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Lung Foundation Australia – Manage Exacerbations of COPD",
+      "details": "Online module on recognising and managing COPD exacerbations in general practice.",
+      "url": "https://lungfoundation.com.au/training/manage-exacerbations-of-copd/",
+      "topics": [
+        "copd"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "ACRRM – ADHD across the lifespan",
+      "details": "Online course on assessing, diagnosing and co-managing ADHD in general practice.",
+      "url": "https://mycollege.acrrm.org.au/search/find-online-learning/details?id=40203",
+      "topics": [
+        "adhd"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Insomnia: Cognitive, Behavioural & Pharmacological Approaches",
+      "details": "Covers insomnia assessment, CBT-I and medication options.",
+      "url": "https://www.healthcert.com/courses/short-courses/insomnia-cognitive-behavioural-and-pharmacological-approaches",
+      "topics": [
+        "insomnia"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Atopic Dermatitis and Acne 1",
+      "details": "Self-paced course on assessment and management of eczema and acne. 9.5 CPD hours.",
+      "url": "https://www.healthcert.com/courses/short-courses/atopic-dermatitis-and-acne-1",
+      "topics": [
+        "eczema",
+        "acne"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Managing Infected Lesions",
+      "details": "Includes a cellulitis unit within a broader skin and wound infection course.",
+      "url": "https://www.healthcert.com/courses/short-courses/managing-infected-lesions",
+      "topics": [
+        "cellulitis"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Thyroid Conditions",
+      "details": "Covers thyroid test interpretation and management of hypothyroidism.",
+      "url": "https://www.healthcert.com/courses/short-courses/thyroid-conditions",
+      "topics": [
+        "hypothyroidism"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Royal Children’s Hospital – Management of Paediatric Constipation",
+      "details": "Online course on childhood constipation. Six hours of educational activity.",
+      "url": "https://learn.rch.org.au/course/info.php?id=122",
+      "topics": [
+        "constipation"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Gastrointestinal Complaints",
+      "details": "Covers GORD among common gastrointestinal presentations in primary care.",
+      "url": "https://www.healthcert.com/courses/short-courses/gastrointestinal-complaints",
+      "topics": [
+        "gord"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Medcast – Diagnosing & Managing Gout",
+      "details": "Two-part eLearning activity on gout diagnosis and management.",
+      "url": "https://medcast.com.au/courses/1112",
+      "topics": [
+        "gout"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Australia and New Zealand Headache Society – Headache Masterclass Part 1",
+      "details": "Online masterclass on assessing headache and migraine.",
+      "url": "https://mycpd.cpdhome.org.au/catalogue/headache-masterclass-part-1",
+      "topics": [
+        "headache",
+        "migraine"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Low Back Pain",
+      "details": "Online course on assessing and managing low back pain.",
+      "url": "https://www.healthcert.com/courses/short-courses/low-back-pain",
+      "topics": [
+        "low_back_pain"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Osteoarthritis",
+      "details": "Online course on osteoarthritis assessment and management. 10 CPD hours.",
+      "url": "https://www.healthcert.com/courses/short-courses/osteoarthritis",
+      "topics": [
+        "osteoarthritis"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Osteoporosis",
+      "details": "Online course covering fracture risk assessment and treatment options.",
+      "url": "https://shop-au.healthcert.com/products/osteoporosis",
+      "topics": [
+        "osteoporosis"
       ],
       "regions": [
         "national"
