@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "7ee76e6bab04",
-  "updatedAt": "2026-12-05T15:45:07Z",
+  "version": "e15183fd78f5",
+  "updatedAt": "2026-12-12T09:09:17Z",
   "topics": [
     {
       "id": "atrial_fibrillation",
@@ -462,6 +462,213 @@
           "regions": [
             "lord_howe_island"
           ]
+        },
+        {
+          "name": "Dr Allan Davies — Port Stephens Specialist Centre, Nelson Bay",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.portstephensspecialistcentre.com.au/Specialists",
+          "sponsored": false,
+          "regions": [
+            "port_stephens"
+          ]
+        },
+        {
+          "name": "Dr Malcolm Barlow — Port Stephens Specialist Centre, Nelson Bay",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.portstephensspecialistcentre.com.au/Specialists",
+          "sponsored": false,
+          "regions": [
+            "port_stephens"
+          ]
+        },
+        {
+          "name": "Dr Chris Hii — Queanbeyan GP Super Clinic",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://qgpsc.com.au/specialists/",
+          "sponsored": false,
+          "regions": [
+            "queanbeyan"
+          ]
+        },
+        {
+          "name": "Dr Nikhil Pal — Queanbeyan GP Super Clinic",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://qgpsc.com.au/specialists/",
+          "sponsored": false,
+          "regions": [
+            "queanbeyan"
+          ]
+        },
+        {
+          "name": "Dr Peter Scott — Sapphire Coast Cardiology, Bega",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.sapphirecoastcardiology.com.au/",
+          "sponsored": false,
+          "regions": [
+            "eurobodalla_bega_valley"
+          ]
+        },
+        {
+          "name": "Dr Jay Ravindran — Mudgee Medical Centre",
+          "details": "Visiting cardiologist. Confirm dates and referral arrangements with rooms.",
+          "url": "https://www.mudgeemedical.com.au/visiting-specialists/",
+          "sponsored": false,
+          "regions": [
+            "bathurst_lithgow_mudgee"
+          ]
+        },
+        {
+          "name": "Dr Jwalant Raval — Mudgee Medical Centre",
+          "details": "Visiting cardiologist. Confirm dates and referral arrangements with rooms.",
+          "url": "https://www.mudgeemedical.com.au/visiting-specialists/",
+          "sponsored": false,
+          "regions": [
+            "bathurst_lithgow_mudgee"
+          ]
+        },
+        {
+          "name": "A/Prof Michael McCready — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "A/Prof Peter Ruchin — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "A/Prof David Gallagher — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "A/Prof Joseph Suttie — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Dr Phillip Lo — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Prof Gerard Carroll — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Prof John French — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Prof Stephen Worthley — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "A/Prof Han Ling — Hume Cardiac Clinic, Albury",
+          "details": "Visiting cardiologist specialising in heart rhythm disorders. Confirm availability with rooms.",
+          "url": "https://humecardiaccentre.com.au/cardiologist/",
+          "sponsored": false,
+          "regions": [
+            "albury_upper_murray"
+          ]
+        },
+        {
+          "name": "Dr Pavan Chandrala — Regional Specialists Tamworth",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.regionalspecialists.com.au/specialty/cardiology/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Jon Waites — Coffs Cardiology, Coffs Harbour",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://coffscardiology.com.au/about/",
+          "sponsored": false,
+          "regions": [
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Dr Ben Lambert — Coffs Cardiology, Coffs Harbour",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://coffscardiology.com.au/about/",
+          "sponsored": false,
+          "regions": [
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Dr Daniel Devenney — Coffs Cardiology, Coffs Harbour",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://coffscardiology.com.au/about/",
+          "sponsored": false,
+          "regions": [
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Dr Dona Adikari — Coffs Cardiology, Coffs Harbour",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://coffscardiology.com.au/about/",
+          "sponsored": false,
+          "regions": [
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Dr Samuel Eather — Coffs Cardiology, Coffs Harbour",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://coffscardiology.com.au/about/",
+          "sponsored": false,
+          "regions": [
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Dr Sean Conte — Sapphire Coast Cardiology, Bega",
+          "details": "General cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.sapphirecoastcardiology.com.au/",
+          "sponsored": false,
+          "regions": [
+            "eurobodalla_bega_valley"
+          ]
         }
       ],
       "cpd": [],
@@ -823,6 +1030,34 @@
           "sponsored": false,
           "regions": [
             "dubbo"
+          ]
+        },
+        {
+          "name": "Dr Jeremy Knott — Miranda / Kogarah",
+          "details": "Endocrinologist at South Sydney Medical Specialists for diabetes, thyroid, lipid and bone health assessment.",
+          "url": "https://www.southsydneymedicalspecialists.com.au/dr-jeremy-knott",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire",
+            "st_george"
+          ]
+        },
+        {
+          "name": "Dr Leah Katsoulotos — Kogarah",
+          "details": "Endocrinologist with interests in diabetes, thyroid disease and osteoporosis.",
+          "url": "https://stgsc.com.au/dr-leah-katsoulotos",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "Dr Dennis Chan — South Sydney Medical Specialists, Miranda",
+          "details": "Endocrinologist. Confirm consulting location and appointment availability with rooms.",
+          "url": "https://www.southsydneymedicalspecialists.com.au/dr-dennis-chan",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
           ]
         }
       ],
@@ -1363,6 +1598,250 @@
           "regions": [
             "lord_howe_island"
           ]
+        },
+        {
+          "name": "Dr Jeremy Knott — Miranda / Kogarah",
+          "details": "Endocrinologist at South Sydney Medical Specialists for diabetes, thyroid, lipid and bone health assessment.",
+          "url": "https://www.southsydneymedicalspecialists.com.au/dr-jeremy-knott",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire",
+            "st_george"
+          ]
+        },
+        {
+          "name": "Dr Matthew Allan — Miranda Cardiology, Miranda",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.mirandacardiology.com.au/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Ananth Prasan — Miranda Cardiology, Miranda",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.mirandacardiology.com.au/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Andrew Hopkins — Miranda Cardiology, Miranda",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.mirandacardiology.com.au/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Sean Gomes — Miranda Cardiology, Miranda",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.mirandacardiology.com.au/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Allan Davies — Port Stephens Specialist Centre, Nelson Bay",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.portstephensspecialistcentre.com.au/Specialists",
+          "sponsored": false,
+          "regions": [
+            "port_stephens"
+          ]
+        },
+        {
+          "name": "Dr Malcolm Barlow — Port Stephens Specialist Centre, Nelson Bay",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.portstephensspecialistcentre.com.au/Specialists",
+          "sponsored": false,
+          "regions": [
+            "port_stephens"
+          ]
+        },
+        {
+          "name": "Dr Chris Hii — Queanbeyan GP Super Clinic",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://qgpsc.com.au/specialists/",
+          "sponsored": false,
+          "regions": [
+            "queanbeyan"
+          ]
+        },
+        {
+          "name": "Dr Nikhil Pal — Queanbeyan GP Super Clinic",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://qgpsc.com.au/specialists/",
+          "sponsored": false,
+          "regions": [
+            "queanbeyan"
+          ]
+        },
+        {
+          "name": "Dr Peter Scott — Sapphire Coast Cardiology, Bega",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.sapphirecoastcardiology.com.au/",
+          "sponsored": false,
+          "regions": [
+            "eurobodalla_bega_valley"
+          ]
+        },
+        {
+          "name": "Dr Jay Ravindran — Mudgee Medical Centre",
+          "details": "Visiting cardiologist. Confirm dates and referral arrangements with rooms.",
+          "url": "https://www.mudgeemedical.com.au/visiting-specialists/",
+          "sponsored": false,
+          "regions": [
+            "bathurst_lithgow_mudgee"
+          ]
+        },
+        {
+          "name": "Dr Jwalant Raval — Mudgee Medical Centre",
+          "details": "Visiting cardiologist. Confirm dates and referral arrangements with rooms.",
+          "url": "https://www.mudgeemedical.com.au/visiting-specialists/",
+          "sponsored": false,
+          "regions": [
+            "bathurst_lithgow_mudgee"
+          ]
+        },
+        {
+          "name": "A/Prof Michael McCready — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "A/Prof Peter Ruchin — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "A/Prof David Gallagher — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "A/Prof Joseph Suttie — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Dr Phillip Lo — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Prof Gerard Carroll — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Prof John French — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Prof Stephen Worthley — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Dr Pavan Chandrala — Regional Specialists Tamworth",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.regionalspecialists.com.au/specialty/cardiology/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Jon Waites — Coffs Cardiology, Coffs Harbour",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://coffscardiology.com.au/about/",
+          "sponsored": false,
+          "regions": [
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Dr Ben Lambert — Coffs Cardiology, Coffs Harbour",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://coffscardiology.com.au/about/",
+          "sponsored": false,
+          "regions": [
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Dr Daniel Devenney — Coffs Cardiology, Coffs Harbour",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://coffscardiology.com.au/about/",
+          "sponsored": false,
+          "regions": [
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Dr Dona Adikari — Coffs Cardiology, Coffs Harbour",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://coffscardiology.com.au/about/",
+          "sponsored": false,
+          "regions": [
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Dr Samuel Eather — Coffs Cardiology, Coffs Harbour",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://coffscardiology.com.au/about/",
+          "sponsored": false,
+          "regions": [
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Dr Sean Conte — Sapphire Coast Cardiology, Bega",
+          "details": "General cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.sapphirecoastcardiology.com.au/",
+          "sponsored": false,
+          "regions": [
+            "eurobodalla_bega_valley"
+          ]
         }
       ],
       "cpd": [],
@@ -1880,6 +2359,258 @@
           "regions": [
             "lord_howe_island"
           ]
+        },
+        {
+          "name": "Dr Edmund Chung — Miranda",
+          "details": "Nephrologist for chronic kidney disease and hypertension associated with kidney disease.",
+          "url": "https://www.doctify.com/au/specialist/edmund-chung",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Jason Cheung — Southern Renal Specialists, Miranda",
+          "details": "Nephrologist with an interest in hypertension and diabetic kidney disease.",
+          "url": "https://southernrenal.com.au/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Matthew Allan — Miranda Cardiology, Miranda",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.mirandacardiology.com.au/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Ananth Prasan — Miranda Cardiology, Miranda",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.mirandacardiology.com.au/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Andrew Hopkins — Miranda Cardiology, Miranda",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.mirandacardiology.com.au/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Sean Gomes — Miranda Cardiology, Miranda",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.mirandacardiology.com.au/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Allan Davies — Port Stephens Specialist Centre, Nelson Bay",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.portstephensspecialistcentre.com.au/Specialists",
+          "sponsored": false,
+          "regions": [
+            "port_stephens"
+          ]
+        },
+        {
+          "name": "Dr Malcolm Barlow — Port Stephens Specialist Centre, Nelson Bay",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.portstephensspecialistcentre.com.au/Specialists",
+          "sponsored": false,
+          "regions": [
+            "port_stephens"
+          ]
+        },
+        {
+          "name": "Dr Chris Hii — Queanbeyan GP Super Clinic",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://qgpsc.com.au/specialists/",
+          "sponsored": false,
+          "regions": [
+            "queanbeyan"
+          ]
+        },
+        {
+          "name": "Dr Nikhil Pal — Queanbeyan GP Super Clinic",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://qgpsc.com.au/specialists/",
+          "sponsored": false,
+          "regions": [
+            "queanbeyan"
+          ]
+        },
+        {
+          "name": "Dr Peter Scott — Sapphire Coast Cardiology, Bega",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.sapphirecoastcardiology.com.au/",
+          "sponsored": false,
+          "regions": [
+            "eurobodalla_bega_valley"
+          ]
+        },
+        {
+          "name": "Dr Jay Ravindran — Mudgee Medical Centre",
+          "details": "Visiting cardiologist. Confirm dates and referral arrangements with rooms.",
+          "url": "https://www.mudgeemedical.com.au/visiting-specialists/",
+          "sponsored": false,
+          "regions": [
+            "bathurst_lithgow_mudgee"
+          ]
+        },
+        {
+          "name": "Dr Jwalant Raval — Mudgee Medical Centre",
+          "details": "Visiting cardiologist. Confirm dates and referral arrangements with rooms.",
+          "url": "https://www.mudgeemedical.com.au/visiting-specialists/",
+          "sponsored": false,
+          "regions": [
+            "bathurst_lithgow_mudgee"
+          ]
+        },
+        {
+          "name": "A/Prof Michael McCready — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "A/Prof Peter Ruchin — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "A/Prof David Gallagher — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "A/Prof Joseph Suttie — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Dr Phillip Lo — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Prof Gerard Carroll — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Prof John French — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Prof Stephen Worthley — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Dr Pavan Chandrala — Regional Specialists Tamworth",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.regionalspecialists.com.au/specialty/cardiology/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Jon Waites — Coffs Cardiology, Coffs Harbour",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://coffscardiology.com.au/about/",
+          "sponsored": false,
+          "regions": [
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Dr Ben Lambert — Coffs Cardiology, Coffs Harbour",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://coffscardiology.com.au/about/",
+          "sponsored": false,
+          "regions": [
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Dr Daniel Devenney — Coffs Cardiology, Coffs Harbour",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://coffscardiology.com.au/about/",
+          "sponsored": false,
+          "regions": [
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Dr Dona Adikari — Coffs Cardiology, Coffs Harbour",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://coffscardiology.com.au/about/",
+          "sponsored": false,
+          "regions": [
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Dr Samuel Eather — Coffs Cardiology, Coffs Harbour",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://coffscardiology.com.au/about/",
+          "sponsored": false,
+          "regions": [
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Dr Sean Conte — Sapphire Coast Cardiology, Bega",
+          "details": "General cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.sapphirecoastcardiology.com.au/",
+          "sponsored": false,
+          "regions": [
+            "eurobodalla_bega_valley"
+          ]
         }
       ],
       "cpd": [],
@@ -2204,6 +2935,51 @@
           "sponsored": false,
           "regions": [
             "lismore_ballina_byron"
+          ]
+        },
+        {
+          "name": "Dr Yizhong Zheng — Kogarah",
+          "details": "Respiratory physician for asthma and COPD. Pneumonia listing is for persistent or recurrent problems after the acute episode.",
+          "url": "https://www.dysouthernhealthrespiratorysleep.com.au/respiratory-clinic",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "Dr Patrick Hosie — Southside Paediatrics, Miranda",
+          "details": "General paediatrician with an interest in childhood asthma.",
+          "url": "https://southsidepaediatrics.com.au/the-team/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Eric Coudounaris — Southside Paediatrics, Miranda",
+          "details": "Consultant paediatrician with an interest in childhood asthma.",
+          "url": "https://southsidepaediatrics.com.au/the-team/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Sultana Syeda — Meredith Respiratory and Sleep Centres, Bankstown",
+          "details": "Respiratory physician. Confirm Bankstown consulting days and referral scope with rooms.",
+          "url": "https://meredithrespiratoryandsleepcentres.com.au/doctors/",
+          "sponsored": false,
+          "regions": [
+            "bankstown_canterbury"
+          ]
+        },
+        {
+          "name": "Dr Joseph Janjis — Meredith Respiratory and Sleep Centres, Bankstown",
+          "details": "Respiratory physician. Confirm Bankstown consulting days and referral scope with rooms.",
+          "url": "https://meredithrespiratoryandsleepcentres.com.au/doctors/",
+          "sponsored": false,
+          "regions": [
+            "bankstown_canterbury"
           ]
         }
       ],
@@ -2575,6 +3351,168 @@
           "regions": [
             "wagga_wagga"
           ]
+        },
+        {
+          "name": "Dr Edward Smith — Miranda",
+          "details": "Paediatric ENT for recurrent or atypical croup, recurrent otitis media or persistent ENT symptoms after an URTI.",
+          "url": "https://smithent.com.au/childrens-ent/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Justine Millar — Miranda",
+          "details": "Paediatric ENT for recurrent or atypical croup, recurrent otitis media or persistent ENT symptoms after an URTI.",
+          "url": "https://drjustinemillar.com.au/service/pediatric-ent/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Phoebe Williams — Regional Specialists Tamworth",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.regionalspecialists.com.au/specialty/paediatrics/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Melinda Glover — Regional Specialists Tamworth",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.regionalspecialists.com.au/specialty/paediatrics/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Katie Nash — Regional Specialists Tamworth",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.regionalspecialists.com.au/specialty/paediatrics/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Lahiru Amarasena — Regional Specialists Tamworth",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.regionalspecialists.com.au/specialty/paediatrics/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Theresa Pitts — Riverina Paediatrics, Wagga Wagga",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.riverinapaediatrics.com.au/paediatricians",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Dr Robert Wilkinson — Riverina Paediatrics, Wagga Wagga",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.riverinapaediatrics.com.au/paediatricians",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Dr Leisel Trompf — Riverina Paediatrics, Wagga Wagga",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.riverinapaediatrics.com.au/paediatricians",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Dr Owen Sainsbury — Riverina Paediatrics, Wagga Wagga",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.riverinapaediatrics.com.au/paediatricians",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Dr Emily Proudfoot — Riverina Paediatrics, Wagga Wagga",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.riverinapaediatrics.com.au/paediatricians",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Dr Megan Suthern — Riverina Paediatrics, Wagga Wagga",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.riverinapaediatrics.com.au/paediatricians",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Dr Leah Finney — Riverina Paediatrics, Wagga Wagga",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.riverinapaediatrics.com.au/paediatricians",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Dr Frances Mullen — Riverina Paediatrics, Wagga Wagga",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.riverinapaediatrics.com.au/paediatricians",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Dr Eric Coudounaris — Southside Paediatrics, Miranda",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake with rooms.",
+          "url": "https://southsidepaediatrics.com.au/the-team/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Anthony Epstein — Southside Paediatrics, Miranda",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake with rooms.",
+          "url": "https://southsidepaediatrics.com.au/the-team/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Patrick Hosie — Southside Paediatrics, Miranda",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake with rooms.",
+          "url": "https://southsidepaediatrics.com.au/the-team/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Hadley Milne — Southside Paediatrics, Miranda",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake with rooms.",
+          "url": "https://southsidepaediatrics.com.au/the-team/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
         }
       ],
       "cpd": [],
@@ -2881,6 +3819,132 @@
           "regions": [
             "griffith_western_riverina"
           ]
+        },
+        {
+          "name": "Dr Justine Millar — Miranda",
+          "details": "Paediatric ENT for recurrent or atypical croup, recurrent otitis media or persistent ENT symptoms after an URTI.",
+          "url": "https://drjustinemillar.com.au/service/pediatric-ent/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Jonathan Li — Bankstown Civic ENT, Bankstown",
+          "details": "Adult and paediatric ENT surgeon. Confirm availability for middle-ear referrals.",
+          "url": "https://www.bcent.com.au/",
+          "sponsored": false,
+          "regions": [
+            "bankstown_canterbury"
+          ]
+        },
+        {
+          "name": "Dr Phoebe Williams — Regional Specialists Tamworth",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.regionalspecialists.com.au/specialty/paediatrics/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Melinda Glover — Regional Specialists Tamworth",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.regionalspecialists.com.au/specialty/paediatrics/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Katie Nash — Regional Specialists Tamworth",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.regionalspecialists.com.au/specialty/paediatrics/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Lahiru Amarasena — Regional Specialists Tamworth",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.regionalspecialists.com.au/specialty/paediatrics/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Theresa Pitts — Riverina Paediatrics, Wagga Wagga",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.riverinapaediatrics.com.au/paediatricians",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Dr Robert Wilkinson — Riverina Paediatrics, Wagga Wagga",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.riverinapaediatrics.com.au/paediatricians",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Dr Leisel Trompf — Riverina Paediatrics, Wagga Wagga",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.riverinapaediatrics.com.au/paediatricians",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Dr Owen Sainsbury — Riverina Paediatrics, Wagga Wagga",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.riverinapaediatrics.com.au/paediatricians",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Dr Emily Proudfoot — Riverina Paediatrics, Wagga Wagga",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.riverinapaediatrics.com.au/paediatricians",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Dr Megan Suthern — Riverina Paediatrics, Wagga Wagga",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.riverinapaediatrics.com.au/paediatricians",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Dr Leah Finney — Riverina Paediatrics, Wagga Wagga",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.riverinapaediatrics.com.au/paediatricians",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Dr Frances Mullen — Riverina Paediatrics, Wagga Wagga",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.riverinapaediatrics.com.au/paediatricians",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
         }
       ],
       "cpd": [],
@@ -3180,6 +4244,33 @@
           "regions": [
             "lismore_ballina_byron"
           ]
+        },
+        {
+          "name": "Dr Yizhong Zheng — Kogarah",
+          "details": "Respiratory physician for asthma and COPD. Pneumonia listing is for persistent or recurrent problems after the acute episode.",
+          "url": "https://www.dysouthernhealthrespiratorysleep.com.au/respiratory-clinic",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "Dr Sultana Syeda — Meredith Respiratory and Sleep Centres, Bankstown",
+          "details": "Respiratory physician. Confirm Bankstown consulting days and referral scope with rooms.",
+          "url": "https://meredithrespiratoryandsleepcentres.com.au/doctors/",
+          "sponsored": false,
+          "regions": [
+            "bankstown_canterbury"
+          ]
+        },
+        {
+          "name": "Dr Joseph Janjis — Meredith Respiratory and Sleep Centres, Bankstown",
+          "details": "Respiratory physician. Confirm Bankstown consulting days and referral scope with rooms.",
+          "url": "https://meredithrespiratoryandsleepcentres.com.au/doctors/",
+          "sponsored": false,
+          "regions": [
+            "bankstown_canterbury"
+          ]
         }
       ],
       "cpd": [],
@@ -3441,6 +4532,33 @@
           "regions": [
             "coffs_harbour"
           ]
+        },
+        {
+          "name": "Dr Christian Balanza — Miranda",
+          "details": "Psychiatrist at Southern Psychotherapy with interests in anxiety, depression and ADHD.",
+          "url": "https://www.yourhealthinmind.org/find-a-psychiatrist/profile/6660/dr-christian-balanza",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Samuel Lim — Randwick Psychiatry, Randwick",
+          "details": "Consultant psychiatrist with interests in anxiety and mood disorders. Confirm current intake.",
+          "url": "https://www.randwickpsychiatry.com.au/psychiatrists/dr-samuel-lim/",
+          "sponsored": false,
+          "regions": [
+            "eastern_suburbs"
+          ]
+        },
+        {
+          "name": "Dr Jennifer Chan — Randwick Psychiatry, Randwick",
+          "details": "Psychiatrist for perinatal anxiety and depression. Practice profile limits new referrals to perinatal mental health. Confirm current intake.",
+          "url": "https://www.randwickpsychiatry.com.au/psychiatrists/dr-jennifer-chan/",
+          "sponsored": false,
+          "regions": [
+            "eastern_suburbs"
+          ]
         }
       ],
       "cpd": [],
@@ -3469,6 +4587,19 @@
           "sponsored": false,
           "regions": [
             "nsw"
+          ]
+        },
+        {
+          "title": "Black Dog Institute – Dealing with Anxiety Disorders",
+          "details": "GP workshop on assessing and managing anxiety disorders. Check the provider for session dates.",
+          "tags": [
+            "CPD",
+            "Mental Health"
+          ],
+          "url": "https://black-dog-institute.my.salesforce-sites.com/forms/bdi_EducationMasterCourseIndividual?mstrCrsId=a1K12000000fqY3EAI",
+          "sponsored": false,
+          "regions": [
+            "national"
           ]
         }
       ],
@@ -3671,6 +4802,15 @@
           "sponsored": false,
           "regions": [
             "young_yass"
+          ]
+        },
+        {
+          "name": "Dr Anu Ranasinghe — Kogarah / Hurstville",
+          "details": "Female and reconstructive urologist for recurrent UTIs when urological review is indicated.",
+          "url": "https://dranu.com.au/",
+          "sponsored": false,
+          "regions": [
+            "st_george"
           ]
         }
       ],
@@ -3940,6 +5080,60 @@
           "regions": [
             "young_yass"
           ]
+        },
+        {
+          "name": "Dr Caroline Thoo — Miranda",
+          "details": "Dermatologist at Sutherland Shire Dermatology for specialist medical dermatology review.",
+          "url": "https://www.halaxy.com/profile/dr-caroline-thoo/dermatologist/351983",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Ajay Kumar — Sutherland Shire",
+          "details": "Dermatologist at Sydney Dermatology Group for specialist medical dermatology review.",
+          "url": "https://sydneyderm.com.au/dr-ajay-kumar/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr John Sullivan — Kingsway Dermatology, Miranda",
+          "details": "Dermatologist with interests in acne and eczema.",
+          "url": "https://www.kdaa.com.au/medical-dermatology/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Samuel Der Sarkissian — Kingsway Dermatology, Miranda",
+          "details": "Adult and paediatric dermatologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.kdaa.com.au/medical-dermatology/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Deanne Choi — Sutherland Shire Dermatology, Miranda",
+          "details": "Dermatologist with interests in acne and inflammatory skin conditions including eczema.",
+          "url": "https://sydneyderm.com.au/sutherland-shire-doctors/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Doreen Hershco — Southside Paediatrics, Miranda",
+          "details": "General paediatrician. Practice profile lists childhood eczema.",
+          "url": "https://southsidepaediatrics.com.au/the-team/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
         }
       ],
       "cpd": [],
@@ -4187,6 +5381,34 @@
           "regions": [
             "dubbo"
           ]
+        },
+        {
+          "name": "Dr Jeremy Knott — Miranda / Kogarah",
+          "details": "Endocrinologist at South Sydney Medical Specialists for diabetes, thyroid, lipid and bone health assessment.",
+          "url": "https://www.southsydneymedicalspecialists.com.au/dr-jeremy-knott",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire",
+            "st_george"
+          ]
+        },
+        {
+          "name": "Dr Leah Katsoulotos — Kogarah",
+          "details": "Endocrinologist with interests in diabetes, thyroid disease and osteoporosis.",
+          "url": "https://stgsc.com.au/dr-leah-katsoulotos",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "Dr Dennis Chan — South Sydney Medical Specialists, Miranda",
+          "details": "Endocrinologist. Confirm consulting location and appointment availability with rooms.",
+          "url": "https://www.southsydneymedicalspecialists.com.au/dr-dennis-chan",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
         }
       ],
       "cpd": [],
@@ -4414,6 +5636,33 @@
           "regions": [
             "lismore_ballina_byron"
           ]
+        },
+        {
+          "name": "Dr Yizhong Zheng — Kogarah",
+          "details": "Respiratory physician for asthma and COPD. Pneumonia listing is for persistent or recurrent problems after the acute episode.",
+          "url": "https://www.dysouthernhealthrespiratorysleep.com.au/respiratory-clinic",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "Dr Sultana Syeda — Meredith Respiratory and Sleep Centres, Bankstown",
+          "details": "Respiratory physician. Outpatient review after acute assessment for persistent or recurrent concerns. Confirm consulting location.",
+          "url": "https://meredithrespiratoryandsleepcentres.com.au/doctors/",
+          "sponsored": false,
+          "regions": [
+            "bankstown_canterbury"
+          ]
+        },
+        {
+          "name": "Dr Joseph Janjis — Meredith Respiratory and Sleep Centres, Bankstown",
+          "details": "Respiratory physician. Outpatient review after acute assessment for persistent or recurrent concerns. Confirm consulting location.",
+          "url": "https://meredithrespiratoryandsleepcentres.com.au/doctors/",
+          "sponsored": false,
+          "regions": [
+            "bankstown_canterbury"
+          ]
         }
       ],
       "cpd": [],
@@ -4608,6 +5857,51 @@
           "regions": [
             "young_yass"
           ]
+        },
+        {
+          "name": "Dr Caroline Thoo — Miranda",
+          "details": "Dermatologist at Sutherland Shire Dermatology for specialist medical dermatology review.",
+          "url": "https://www.halaxy.com/profile/dr-caroline-thoo/dermatologist/351983",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Ajay Kumar — Sutherland Shire",
+          "details": "Dermatologist at Sydney Dermatology Group for specialist medical dermatology review.",
+          "url": "https://sydneyderm.com.au/dr-ajay-kumar/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr John Sullivan — Kingsway Dermatology, Miranda",
+          "details": "Dermatologist with interests in acne and eczema.",
+          "url": "https://www.kdaa.com.au/medical-dermatology/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Samuel Der Sarkissian — Kingsway Dermatology, Miranda",
+          "details": "Adult and paediatric dermatologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.kdaa.com.au/medical-dermatology/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Deanne Choi — Sutherland Shire Dermatology, Miranda",
+          "details": "Dermatologist with interests in acne and inflammatory skin conditions including eczema.",
+          "url": "https://sydneyderm.com.au/sutherland-shire-doctors/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
         }
       ],
       "cpd": [],
@@ -4743,6 +6037,87 @@
           "sponsored": false,
           "regions": [
             "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Christian Balanza — Miranda",
+          "details": "Psychiatrist at Southern Psychotherapy with interests in anxiety, depression and ADHD.",
+          "url": "https://www.yourhealthinmind.org/find-a-psychiatrist/profile/6660/dr-christian-balanza",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Paul Joshua — Miranda",
+          "details": "Paediatrician with a special interest in ADHD and behavioural disorders.",
+          "url": "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-paul-joshua/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Eric Coudounaris — Southside Paediatrics, Miranda",
+          "details": "General paediatrician. The practice lists assessment for ADHD and developmental concerns. Confirm current intake.",
+          "url": "https://southsidepaediatrics.com.au/services/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Anthony Epstein — Southside Paediatrics, Miranda",
+          "details": "General paediatrician. The practice lists assessment for ADHD and developmental concerns. Confirm current intake.",
+          "url": "https://southsidepaediatrics.com.au/services/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Phoebe Williams — Regional Specialists Tamworth",
+          "details": "General paediatrician. The practice lists ADHD assessment. Confirm clinician intake.",
+          "url": "https://www.regionalspecialists.com.au/specialty/paediatrics/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Katie Nash — Regional Specialists Tamworth",
+          "details": "General paediatrician. The practice lists ADHD assessment. Confirm clinician intake.",
+          "url": "https://www.regionalspecialists.com.au/specialty/paediatrics/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Lahiru Amarasena — Regional Specialists Tamworth",
+          "details": "General paediatrician. The practice lists ADHD assessment. Confirm clinician intake.",
+          "url": "https://www.regionalspecialists.com.au/specialty/paediatrics/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Doreen Hershco — Southside Paediatrics, Miranda",
+          "details": "General paediatrician. Practice profile lists ADHD.",
+          "url": "https://southsidepaediatrics.com.au/the-team/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Patrick Hosie — Southside Paediatrics, Miranda",
+          "details": "General paediatrician with an interest in ADHD and neurodevelopment.",
+          "url": "https://southsidepaediatrics.com.au/the-team/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
           ]
         }
       ],
@@ -5005,6 +6380,159 @@
           "regions": [
             "wagga_wagga"
           ]
+        },
+        {
+          "name": "Dr Patrick Hosie — Miranda",
+          "details": "General paediatrician at Southside Paediatrics for outpatient follow-up after acute assessment when indicated.",
+          "url": "https://southsidepaediatrics.com.au/team-showcase/dr-patrick-hosie/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Eric Coudounaris — Southside Paediatrics, Miranda",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://southsidepaediatrics.com.au/services/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Anthony Epstein — Southside Paediatrics, Miranda",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://southsidepaediatrics.com.au/services/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Phoebe Williams — Regional Specialists Tamworth",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.regionalspecialists.com.au/specialty/paediatrics/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Melinda Glover — Regional Specialists Tamworth",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.regionalspecialists.com.au/specialty/paediatrics/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Katie Nash — Regional Specialists Tamworth",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.regionalspecialists.com.au/specialty/paediatrics/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Lahiru Amarasena — Regional Specialists Tamworth",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.regionalspecialists.com.au/specialty/paediatrics/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Theresa Pitts — Riverina Paediatrics, Wagga Wagga",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.riverinapaediatrics.com.au/paediatricians",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Dr Robert Wilkinson — Riverina Paediatrics, Wagga Wagga",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.riverinapaediatrics.com.au/paediatricians",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Dr Leisel Trompf — Riverina Paediatrics, Wagga Wagga",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.riverinapaediatrics.com.au/paediatricians",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Dr Owen Sainsbury — Riverina Paediatrics, Wagga Wagga",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.riverinapaediatrics.com.au/paediatricians",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Dr Emily Proudfoot — Riverina Paediatrics, Wagga Wagga",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.riverinapaediatrics.com.au/paediatricians",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Dr Megan Suthern — Riverina Paediatrics, Wagga Wagga",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.riverinapaediatrics.com.au/paediatricians",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Dr Leah Finney — Riverina Paediatrics, Wagga Wagga",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.riverinapaediatrics.com.au/paediatricians",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Dr Frances Mullen — Riverina Paediatrics, Wagga Wagga",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://www.riverinapaediatrics.com.au/paediatricians",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Dr Hadley Milne — Southside Paediatrics, Miranda",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake with rooms.",
+          "url": "https://southsidepaediatrics.com.au/the-team/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Yulia Stekhova — Southside Paediatrics, Miranda",
+          "details": "Paediatrician and neonatologist. Infant follow-up after acute assessment for selected cases. Confirm intake.",
+          "url": "https://southsidepaediatrics.com.au/the-team/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
         }
       ],
       "cpd": [],
@@ -5123,6 +6651,15 @@
           "sponsored": false,
           "regions": [
             "hills_district"
+          ]
+        },
+        {
+          "name": "Dr Steven Lindstrom — Miranda",
+          "details": "Infectious diseases physician for specialist advice on recurrent or complicated infections.",
+          "url": "https://respiratorysleep.com.au/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
           ]
         }
       ],
@@ -5533,6 +7070,204 @@
           "regions": [
             "lord_howe_island"
           ]
+        },
+        {
+          "name": "Dr Allan Davies — Port Stephens Specialist Centre, Nelson Bay",
+          "details": "Cardiologist. Outpatient referrals after acute assessment. Confirm availability with rooms.",
+          "url": "https://www.portstephensspecialistcentre.com.au/Specialists",
+          "sponsored": false,
+          "regions": [
+            "port_stephens"
+          ]
+        },
+        {
+          "name": "Dr Malcolm Barlow — Port Stephens Specialist Centre, Nelson Bay",
+          "details": "Cardiologist. Outpatient referrals after acute assessment. Confirm availability with rooms.",
+          "url": "https://www.portstephensspecialistcentre.com.au/Specialists",
+          "sponsored": false,
+          "regions": [
+            "port_stephens"
+          ]
+        },
+        {
+          "name": "Dr Chris Hii — Queanbeyan GP Super Clinic",
+          "details": "Cardiologist. Outpatient referrals after acute assessment. Confirm availability with rooms.",
+          "url": "https://qgpsc.com.au/specialists/",
+          "sponsored": false,
+          "regions": [
+            "queanbeyan"
+          ]
+        },
+        {
+          "name": "Dr Nikhil Pal — Queanbeyan GP Super Clinic",
+          "details": "Cardiologist. Outpatient referrals after acute assessment. Confirm availability with rooms.",
+          "url": "https://qgpsc.com.au/specialists/",
+          "sponsored": false,
+          "regions": [
+            "queanbeyan"
+          ]
+        },
+        {
+          "name": "Dr Peter Scott — Sapphire Coast Cardiology, Bega",
+          "details": "Cardiologist. Outpatient referrals after acute assessment. Confirm availability with rooms.",
+          "url": "https://www.sapphirecoastcardiology.com.au/",
+          "sponsored": false,
+          "regions": [
+            "eurobodalla_bega_valley"
+          ]
+        },
+        {
+          "name": "Dr Jay Ravindran — Mudgee Medical Centre",
+          "details": "Visiting cardiologist. Outpatient review after acute assessment. Confirm dates and referral arrangements with rooms.",
+          "url": "https://www.mudgeemedical.com.au/visiting-specialists/",
+          "sponsored": false,
+          "regions": [
+            "bathurst_lithgow_mudgee"
+          ]
+        },
+        {
+          "name": "Dr Jwalant Raval — Mudgee Medical Centre",
+          "details": "Visiting cardiologist. Outpatient review after acute assessment. Confirm dates and referral arrangements with rooms.",
+          "url": "https://www.mudgeemedical.com.au/visiting-specialists/",
+          "sponsored": false,
+          "regions": [
+            "bathurst_lithgow_mudgee"
+          ]
+        },
+        {
+          "name": "A/Prof Michael McCready — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Outpatient referrals after acute assessment. Confirm availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "A/Prof Peter Ruchin — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Outpatient referrals after acute assessment. Confirm availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "A/Prof David Gallagher — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Outpatient referrals after acute assessment. Confirm availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "A/Prof Joseph Suttie — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Outpatient referrals after acute assessment. Confirm availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Dr Phillip Lo — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Outpatient referrals after acute assessment. Confirm availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Prof Gerard Carroll — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Outpatient referrals after acute assessment. Confirm availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Prof John French — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Outpatient referrals after acute assessment. Confirm availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Prof Stephen Worthley — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Outpatient referrals after acute assessment. Confirm availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Dr Pavan Chandrala — Regional Specialists Tamworth",
+          "details": "Cardiologist. Outpatient referrals after acute assessment. Confirm availability with rooms.",
+          "url": "https://www.regionalspecialists.com.au/specialty/cardiology/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Jon Waites — Coffs Cardiology, Coffs Harbour",
+          "details": "Cardiologist. Outpatient referrals after acute assessment. Confirm availability with rooms.",
+          "url": "https://coffscardiology.com.au/about/",
+          "sponsored": false,
+          "regions": [
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Dr Ben Lambert — Coffs Cardiology, Coffs Harbour",
+          "details": "Cardiologist. Outpatient referrals after acute assessment. Confirm availability with rooms.",
+          "url": "https://coffscardiology.com.au/about/",
+          "sponsored": false,
+          "regions": [
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Dr Daniel Devenney — Coffs Cardiology, Coffs Harbour",
+          "details": "Cardiologist. Outpatient referrals after acute assessment. Confirm availability with rooms.",
+          "url": "https://coffscardiology.com.au/about/",
+          "sponsored": false,
+          "regions": [
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Dr Dona Adikari — Coffs Cardiology, Coffs Harbour",
+          "details": "Cardiologist. Outpatient referrals after acute assessment. Confirm availability with rooms.",
+          "url": "https://coffscardiology.com.au/about/",
+          "sponsored": false,
+          "regions": [
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Dr Samuel Eather — Coffs Cardiology, Coffs Harbour",
+          "details": "Cardiologist. Outpatient referrals after acute assessment. Confirm availability with rooms.",
+          "url": "https://coffscardiology.com.au/about/",
+          "sponsored": false,
+          "regions": [
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Dr Sean Conte — Sapphire Coast Cardiology, Bega",
+          "details": "General cardiologist. Outpatient referrals after acute assessment.",
+          "url": "https://www.sapphirecoastcardiology.com.au/",
+          "sponsored": false,
+          "regions": [
+            "eurobodalla_bega_valley"
+          ]
         }
       ],
       "cpd": [],
@@ -5733,6 +7468,60 @@
           "sponsored": false,
           "regions": [
             "armidale"
+          ]
+        },
+        {
+          "name": "Dr Edmund Chung — Miranda",
+          "details": "Nephrologist for chronic kidney disease and hypertension associated with kidney disease.",
+          "url": "https://www.doctify.com/au/specialist/edmund-chung",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr John Kelly — Southern Renal Specialists, Miranda",
+          "details": "Nephrologist. Chronic kidney disease assessment and follow-up. GP referral required.",
+          "url": "https://southernrenal.com.au/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Sebastian Hultin — Southern Renal Specialists, Miranda",
+          "details": "Nephrologist. Chronic kidney disease assessment and follow-up. GP referral required.",
+          "url": "https://southernrenal.com.au/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Alexandra Gallagher — Southern Renal Specialists, Miranda",
+          "details": "Nephrologist. Chronic kidney disease assessment and follow-up. GP referral required.",
+          "url": "https://southernrenal.com.au/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Jason Cheung — Southern Renal Specialists, Miranda",
+          "details": "Nephrologist. Chronic kidney disease assessment and follow-up. GP referral required.",
+          "url": "https://southernrenal.com.au/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Prof Bobby Chacko — Port Stephens Specialist Centre, Nelson Bay",
+          "details": "Nephrologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.portstephensspecialistcentre.com.au/Specialists",
+          "sponsored": false,
+          "regions": [
+            "port_stephens"
           ]
         }
       ],
@@ -6025,6 +7814,106 @@
           "regions": [
             "lismore_ballina_byron"
           ]
+        },
+        {
+          "name": "Dr Vanessa Rees — Miranda",
+          "details": "Adult gastroenterologist at Gastroenterology Associates Miranda.",
+          "url": "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-vanessa-rees/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "A/Prof Usha Krishnan — Miranda",
+          "details": "Paediatric gastroenterologist at Southside Paediatrics.",
+          "url": "https://southsidepaediatrics.com.au/team-showcase/usha-krishnan/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Jason Behary — Miranda / Kogarah",
+          "details": "Adult gastroenterologist and hepatologist. Consulting rooms in Miranda and Kogarah.",
+          "url": "https://www.gastroenterologyassociatesmiranda.com.au/jason-behary/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire",
+            "st_george"
+          ]
+        },
+        {
+          "name": "Dr Eric Coudounaris — Southside Paediatrics, Miranda",
+          "details": "General paediatrician. The practice lists assessment for childhood constipation.",
+          "url": "https://southsidepaediatrics.com.au/services/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Anthony Epstein — Southside Paediatrics, Miranda",
+          "details": "General paediatrician. The practice lists assessment for childhood constipation.",
+          "url": "https://southsidepaediatrics.com.au/services/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Matthew Hall — Gastroenterology Associates Miranda",
+          "details": "Gastroenterologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.gastroenterologyassociatesmiranda.com.au/about-us/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Marie Ooi — Port Stephens Specialist Centre, Nelson Bay",
+          "details": "Gastroenterologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.portstephensspecialistcentre.com.au/Specialists",
+          "sponsored": false,
+          "regions": [
+            "port_stephens"
+          ]
+        },
+        {
+          "name": "Dr Kate Napthali — Port Stephens Specialist Centre, Nelson Bay",
+          "details": "Gastroenterologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.portstephensspecialistcentre.com.au/Specialists",
+          "sponsored": false,
+          "regions": [
+            "port_stephens"
+          ]
+        },
+        {
+          "name": "Dr Dan Oliver — Port Stephens Specialist Centre, Nelson Bay",
+          "details": "Gastroenterologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.portstephensspecialistcentre.com.au/Specialists",
+          "sponsored": false,
+          "regions": [
+            "port_stephens"
+          ]
+        },
+        {
+          "name": "Dr Savannah Morrison — Port Stephens Specialist Centre, Nelson Bay",
+          "details": "Gastroenterologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.portstephensspecialistcentre.com.au/Specialists",
+          "sponsored": false,
+          "regions": [
+            "port_stephens"
+          ]
+        },
+        {
+          "name": "Dr Doreen Hershco — Southside Paediatrics, Miranda",
+          "details": "General paediatrician. Practice profile lists childhood constipation.",
+          "url": "https://southsidepaediatrics.com.au/the-team/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
         }
       ],
       "cpd": [],
@@ -6165,10 +8054,51 @@
           "regions": [
             "coffs_harbour"
           ]
+        },
+        {
+          "name": "Dr Christian Balanza — Miranda",
+          "details": "Psychiatrist at Southern Psychotherapy with interests in anxiety, depression and ADHD.",
+          "url": "https://www.yourhealthinmind.org/find-a-psychiatrist/profile/6660/dr-christian-balanza",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Samuel Lim — Randwick Psychiatry, Randwick",
+          "details": "Consultant psychiatrist with interests in anxiety and mood disorders. Confirm current intake.",
+          "url": "https://www.randwickpsychiatry.com.au/psychiatrists/dr-samuel-lim/",
+          "sponsored": false,
+          "regions": [
+            "eastern_suburbs"
+          ]
+        },
+        {
+          "name": "Dr Jennifer Chan — Randwick Psychiatry, Randwick",
+          "details": "Psychiatrist for perinatal anxiety and depression. Practice profile limits new referrals to perinatal mental health. Confirm current intake.",
+          "url": "https://www.randwickpsychiatry.com.au/psychiatrists/dr-jennifer-chan/",
+          "sponsored": false,
+          "regions": [
+            "eastern_suburbs"
+          ]
         }
       ],
       "cpd": [],
-      "events": [],
+      "events": [
+        {
+          "title": "Black Dog Institute – Dealing with Depression",
+          "details": "Case-based GP training with self-directed learning and live online sessions. Search the provider catalogue for the next intake.",
+          "tags": [
+            "CPD",
+            "Mental Health"
+          ],
+          "url": "https://black-dog-institute.my.salesforce-sites.com/forms/bdi_EducationCourseLanding",
+          "sponsored": false,
+          "regions": [
+            "national"
+          ]
+        }
+      ],
       "pharma": []
     },
     {
@@ -6439,6 +8369,106 @@
           "regions": [
             "lismore_ballina_byron"
           ]
+        },
+        {
+          "name": "Dr Vanessa Rees — Miranda",
+          "details": "Adult gastroenterologist at Gastroenterology Associates Miranda.",
+          "url": "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-vanessa-rees/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "A/Prof Usha Krishnan — Miranda",
+          "details": "Paediatric gastroenterologist at Southside Paediatrics.",
+          "url": "https://southsidepaediatrics.com.au/team-showcase/usha-krishnan/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Jason Behary — Miranda / Kogarah",
+          "details": "Adult gastroenterologist and hepatologist. Consulting rooms in Miranda and Kogarah.",
+          "url": "https://www.gastroenterologyassociatesmiranda.com.au/jason-behary/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire",
+            "st_george"
+          ]
+        },
+        {
+          "name": "Dr Matthew Hall — Gastroenterology Associates Miranda",
+          "details": "Gastroenterologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.gastroenterologyassociatesmiranda.com.au/about-us/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Peter Wu — South Sydney Gastroenterology, Kogarah",
+          "details": "Gastroenterologist with an interest in reflux and swallowing disorders.",
+          "url": "https://www.southsydneygastro.com.au/our-team/peter-wu/",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "Dr Marie Ooi — Port Stephens Specialist Centre, Nelson Bay",
+          "details": "Gastroenterologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.portstephensspecialistcentre.com.au/Specialists",
+          "sponsored": false,
+          "regions": [
+            "port_stephens"
+          ]
+        },
+        {
+          "name": "Dr Kate Napthali — Port Stephens Specialist Centre, Nelson Bay",
+          "details": "Gastroenterologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.portstephensspecialistcentre.com.au/Specialists",
+          "sponsored": false,
+          "regions": [
+            "port_stephens"
+          ]
+        },
+        {
+          "name": "Dr Dan Oliver — Port Stephens Specialist Centre, Nelson Bay",
+          "details": "Gastroenterologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.portstephensspecialistcentre.com.au/Specialists",
+          "sponsored": false,
+          "regions": [
+            "port_stephens"
+          ]
+        },
+        {
+          "name": "Dr Savannah Morrison — Port Stephens Specialist Centre, Nelson Bay",
+          "details": "Gastroenterologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.portstephensspecialistcentre.com.au/Specialists",
+          "sponsored": false,
+          "regions": [
+            "port_stephens"
+          ]
+        },
+        {
+          "name": "Dr Doreen Hershco — Southside Paediatrics, Miranda",
+          "details": "General paediatrician. Practice profile lists childhood reflux.",
+          "url": "https://southsidepaediatrics.com.au/the-team/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Eric Coudounaris — Southside Paediatrics, Miranda",
+          "details": "Consultant paediatrician with an interest in infant reflux.",
+          "url": "https://southsidepaediatrics.com.au/the-team/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
         }
       ],
       "cpd": [],
@@ -6657,7 +8687,7 @@
       },
       "specialists": [
         {
-          "name": "Shire Neurology — Miranda",
+          "name": "Dr Ik Lin Tan — Shire Neurology, Miranda",
           "details": "Neurology assessment; persistent/recurrent headache assessment. Acute red flags require urgent assessment.",
           "url": "https://shireneurology.com.au/",
           "sponsored": false,
@@ -6771,6 +8801,96 @@
           "sponsored": false,
           "regions": [
             "dubbo"
+          ]
+        },
+        {
+          "name": "Dr Justine Wang — Shire Neurology, Miranda",
+          "details": "Consultant neurologist with an interest in headaches. Confirm appointment and treatment availability.",
+          "url": "https://shireneurology.com.au/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Katie Yin — Shire Neurology, Miranda",
+          "details": "General neurologist. Practice profile lists headache and chronic migraine, including botulinum toxin therapy.",
+          "url": "https://shireneurology.com.au/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Craig Presgrave — Neurology & Clinical Neurophysiology Services, Bankstown",
+          "details": "Consultant neurologist with an interest in headache and therapeutic botulinum toxin. Confirm availability.",
+          "url": "https://www.ncns.net.au/about.html",
+          "sponsored": false,
+          "regions": [
+            "bankstown_canterbury"
+          ]
+        },
+        {
+          "name": "Dr Julia Thompson — Regional Specialists Tamworth",
+          "details": "Consultant neurologist. The practice lists headache and migraine assessment. Confirm current intake.",
+          "url": "https://www.regionalspecialists.com.au/specialty/neurology/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Stephen Duma — Regional Specialists Tamworth",
+          "details": "Consultant neurologist. The practice lists headache and migraine assessment. Confirm current intake.",
+          "url": "https://www.regionalspecialists.com.au/specialty/neurology/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Mahima Kapoor — Regional Specialists Tamworth",
+          "details": "Consultant neurologist. The practice lists headache and migraine assessment. Confirm current intake.",
+          "url": "https://www.regionalspecialists.com.au/specialty/neurology/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Kieren Po — Regional Specialists Tamworth",
+          "details": "Consultant neurologist. The practice lists headache and migraine assessment. Confirm current intake.",
+          "url": "https://www.regionalspecialists.com.au/specialty/neurology/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Wendy Wang — Regional Specialists Tamworth",
+          "details": "Consultant neurologist. The practice lists headache and migraine assessment. Confirm current intake.",
+          "url": "https://www.regionalspecialists.com.au/specialty/neurology/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Carly Oboudiyat — Regional Specialists Tamworth",
+          "details": "Consultant neurologist. The practice lists headache and migraine assessment. Confirm current intake.",
+          "url": "https://www.regionalspecialists.com.au/specialty/neurology/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Bart Piechowski-Jozwiak — Regional Specialists Tamworth",
+          "details": "Consultant neurologist. The practice lists headache and migraine assessment. Confirm current intake.",
+          "url": "https://www.regionalspecialists.com.au/specialty/neurology/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
           ]
         }
       ],
@@ -7191,6 +9311,213 @@
           "regions": [
             "lord_howe_island"
           ]
+        },
+        {
+          "name": "Dr George Youssef — Miranda",
+          "details": "Medical cardiologist with a cardiac imaging focus for outpatient cardiac assessment.",
+          "url": "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-george-youssef/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Allan Davies — Port Stephens Specialist Centre, Nelson Bay",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.portstephensspecialistcentre.com.au/Specialists",
+          "sponsored": false,
+          "regions": [
+            "port_stephens"
+          ]
+        },
+        {
+          "name": "Dr Malcolm Barlow — Port Stephens Specialist Centre, Nelson Bay",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.portstephensspecialistcentre.com.au/Specialists",
+          "sponsored": false,
+          "regions": [
+            "port_stephens"
+          ]
+        },
+        {
+          "name": "Dr Chris Hii — Queanbeyan GP Super Clinic",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://qgpsc.com.au/specialists/",
+          "sponsored": false,
+          "regions": [
+            "queanbeyan"
+          ]
+        },
+        {
+          "name": "Dr Nikhil Pal — Queanbeyan GP Super Clinic",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://qgpsc.com.au/specialists/",
+          "sponsored": false,
+          "regions": [
+            "queanbeyan"
+          ]
+        },
+        {
+          "name": "Dr Peter Scott — Sapphire Coast Cardiology, Bega",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.sapphirecoastcardiology.com.au/",
+          "sponsored": false,
+          "regions": [
+            "eurobodalla_bega_valley"
+          ]
+        },
+        {
+          "name": "Dr Jay Ravindran — Mudgee Medical Centre",
+          "details": "Visiting cardiologist. Confirm dates and referral arrangements with rooms.",
+          "url": "https://www.mudgeemedical.com.au/visiting-specialists/",
+          "sponsored": false,
+          "regions": [
+            "bathurst_lithgow_mudgee"
+          ]
+        },
+        {
+          "name": "Dr Jwalant Raval — Mudgee Medical Centre",
+          "details": "Visiting cardiologist. Confirm dates and referral arrangements with rooms.",
+          "url": "https://www.mudgeemedical.com.au/visiting-specialists/",
+          "sponsored": false,
+          "regions": [
+            "bathurst_lithgow_mudgee"
+          ]
+        },
+        {
+          "name": "A/Prof Michael McCready — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "A/Prof Peter Ruchin — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "A/Prof David Gallagher — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "A/Prof Joseph Suttie — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Dr Phillip Lo — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Prof Gerard Carroll — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Prof John French — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Prof Stephen Worthley — Riverina Cardiology, Wagga Wagga",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.riverinacardiology.com.au/doctors",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Dr Pavan Chandrala — Regional Specialists Tamworth",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.regionalspecialists.com.au/specialty/cardiology/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Jon Waites — Coffs Cardiology, Coffs Harbour",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://coffscardiology.com.au/about/",
+          "sponsored": false,
+          "regions": [
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Dr Ben Lambert — Coffs Cardiology, Coffs Harbour",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://coffscardiology.com.au/about/",
+          "sponsored": false,
+          "regions": [
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Dr Daniel Devenney — Coffs Cardiology, Coffs Harbour",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://coffscardiology.com.au/about/",
+          "sponsored": false,
+          "regions": [
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Dr Dona Adikari — Coffs Cardiology, Coffs Harbour",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://coffscardiology.com.au/about/",
+          "sponsored": false,
+          "regions": [
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Dr Samuel Eather — Coffs Cardiology, Coffs Harbour",
+          "details": "Cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://coffscardiology.com.au/about/",
+          "sponsored": false,
+          "regions": [
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Dr Sean Conte — Sapphire Coast Cardiology, Bega",
+          "details": "General cardiologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.sapphirecoastcardiology.com.au/",
+          "sponsored": false,
+          "regions": [
+            "eurobodalla_bega_valley"
+          ]
         }
       ],
       "cpd": [],
@@ -7349,6 +9676,52 @@
             "clarence_valley",
             "lismore_ballina_byron"
           ]
+        },
+        {
+          "name": "Dr Vanessa Rees — Miranda",
+          "details": "Adult gastroenterologist at Gastroenterology Associates Miranda. GI investigation when indicated.",
+          "url": "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-vanessa-rees/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Fernando Roncolato — Kogarah",
+          "details": "General haematologist for iron deficiency when haematology input is indicated.",
+          "url": "https://www.drroncolatohaematologist.com.au/",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "Dr Jason Behary — Miranda / Kogarah",
+          "details": "Adult gastroenterologist and hepatologist. Consulting rooms in Miranda and Kogarah. GI investigation when indicated.",
+          "url": "https://www.gastroenterologyassociatesmiranda.com.au/jason-behary/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire",
+            "st_george"
+          ]
+        },
+        {
+          "name": "Dr Matthew Hall — Gastroenterology Associates Miranda",
+          "details": "Gastroenterologist. Confirm referral scope and availability with rooms.",
+          "url": "https://www.gastroenterologyassociatesmiranda.com.au/about-us/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Alex Holmes — Port Stephens Specialist Centre, Nelson Bay",
+          "details": "Haematologist. Confirm intake for unexplained iron deficiency anaemia.",
+          "url": "https://www.portstephensspecialistcentre.com.au/Specialists",
+          "sponsored": false,
+          "regions": [
+            "port_stephens"
+          ]
         }
       ],
       "cpd": [],
@@ -7489,6 +9862,24 @@
           "regions": [
             "taree_great_lakes"
           ]
+        },
+        {
+          "name": "A/Prof Raj Reddy — Caringbah",
+          "details": "Neurosurgeon and spine surgeon for cases warranting a spine surgical opinion.",
+          "url": "https://specialists.healthscope.com.au/specialist/rajesh-reddy-med0001184054",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Simon Tame — Port Stephens Specialist Centre, Nelson Bay",
+          "details": "Pain medicine specialist. Confirm referral criteria and availability.",
+          "url": "https://www.portstephensspecialistcentre.com.au/Specialists",
+          "sponsored": false,
+          "regions": [
+            "port_stephens"
+          ]
         }
       ],
       "cpd": [],
@@ -7550,7 +9941,7 @@
       },
       "specialists": [
         {
-          "name": "Shire Neurology — Miranda",
+          "name": "Dr Ik Lin Tan — Shire Neurology, Miranda",
           "details": "Neurology assessment; chronic migraine treatment including botulinum toxin where appropriate.",
           "url": "https://shireneurology.com.au/",
           "sponsored": false,
@@ -7664,6 +10055,96 @@
           "sponsored": false,
           "regions": [
             "dubbo"
+          ]
+        },
+        {
+          "name": "Dr Justine Wang — Shire Neurology, Miranda",
+          "details": "Consultant neurologist with an interest in headaches. Confirm appointment and treatment availability.",
+          "url": "https://shireneurology.com.au/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Katie Yin — Shire Neurology, Miranda",
+          "details": "General neurologist. Practice profile lists headache and chronic migraine, including botulinum toxin therapy.",
+          "url": "https://shireneurology.com.au/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Craig Presgrave — Neurology & Clinical Neurophysiology Services, Bankstown",
+          "details": "Consultant neurologist with an interest in headache and therapeutic botulinum toxin. Confirm availability.",
+          "url": "https://www.ncns.net.au/about.html",
+          "sponsored": false,
+          "regions": [
+            "bankstown_canterbury"
+          ]
+        },
+        {
+          "name": "Dr Julia Thompson — Regional Specialists Tamworth",
+          "details": "Consultant neurologist. The practice lists headache and migraine assessment. Confirm current intake.",
+          "url": "https://www.regionalspecialists.com.au/specialty/neurology/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Stephen Duma — Regional Specialists Tamworth",
+          "details": "Consultant neurologist. The practice lists headache and migraine assessment. Confirm current intake.",
+          "url": "https://www.regionalspecialists.com.au/specialty/neurology/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Mahima Kapoor — Regional Specialists Tamworth",
+          "details": "Consultant neurologist. The practice lists headache and migraine assessment. Confirm current intake.",
+          "url": "https://www.regionalspecialists.com.au/specialty/neurology/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Kieren Po — Regional Specialists Tamworth",
+          "details": "Consultant neurologist. The practice lists headache and migraine assessment. Confirm current intake.",
+          "url": "https://www.regionalspecialists.com.au/specialty/neurology/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Wendy Wang — Regional Specialists Tamworth",
+          "details": "Consultant neurologist. The practice lists headache and migraine assessment. Confirm current intake.",
+          "url": "https://www.regionalspecialists.com.au/specialty/neurology/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Carly Oboudiyat — Regional Specialists Tamworth",
+          "details": "Consultant neurologist. The practice lists headache and migraine assessment. Confirm current intake.",
+          "url": "https://www.regionalspecialists.com.au/specialty/neurology/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Bart Piechowski-Jozwiak — Regional Specialists Tamworth",
+          "details": "Consultant neurologist. The practice lists headache and migraine assessment. Confirm current intake.",
+          "url": "https://www.regionalspecialists.com.au/specialty/neurology/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
           ]
         }
       ],
@@ -7850,6 +10331,15 @@
           "regions": [
             "young_yass"
           ]
+        },
+        {
+          "name": "Dr Michael Dixon — Caringbah",
+          "details": "Hip and knee orthopaedic surgeon for osteoarthritis when surgical opinion is indicated.",
+          "url": "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-michael-dixon/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
         }
       ],
       "cpd": [],
@@ -7977,6 +10467,34 @@
           "sponsored": false,
           "regions": [
             "northern_beaches"
+          ]
+        },
+        {
+          "name": "Dr Jeremy Knott — Miranda / Kogarah",
+          "details": "Endocrinologist at South Sydney Medical Specialists for diabetes, thyroid, lipid and bone health assessment.",
+          "url": "https://www.southsydneymedicalspecialists.com.au/dr-jeremy-knott",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire",
+            "st_george"
+          ]
+        },
+        {
+          "name": "Dr Leah Katsoulotos — Kogarah",
+          "details": "Endocrinologist with interests in diabetes, thyroid disease and osteoporosis.",
+          "url": "https://stgsc.com.au/dr-leah-katsoulotos",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "Dr Dennis Chan — South Sydney Medical Specialists, Miranda",
+          "details": "Endocrinologist. Confirm consulting location and appointment availability with rooms.",
+          "url": "https://www.southsydneymedicalspecialists.com.au/dr-dennis-chan",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
           ]
         }
       ],
@@ -8135,6 +10653,24 @@
           "regions": [
             "nsw"
           ]
+        },
+        {
+          "name": "Dr Matthew Shields — Surry Hills",
+          "details": "Sexual health physician at Taylor Square Private Clinic.",
+          "url": "https://www.tspc.com.au/matthewshields",
+          "sponsored": false,
+          "regions": [
+            "sydney_cbd_inner_south"
+          ]
+        },
+        {
+          "name": "Dr Robert Finlayson — Surry Hills",
+          "details": "Sexual health physician at Taylor Square Private Clinic.",
+          "url": "https://www.tspc.com.au/robertfinlayson",
+          "sponsored": false,
+          "regions": [
+            "sydney_cbd_inner_south"
+          ]
         }
       ],
       "cpd": [],
@@ -8286,6 +10822,24 @@
           "regions": [
             "nsw"
           ]
+        },
+        {
+          "name": "Dr Matthew Shields — Surry Hills",
+          "details": "Sexual health physician at Taylor Square Private Clinic.",
+          "url": "https://www.tspc.com.au/matthewshields",
+          "sponsored": false,
+          "regions": [
+            "sydney_cbd_inner_south"
+          ]
+        },
+        {
+          "name": "Dr Robert Finlayson — Surry Hills",
+          "details": "Sexual health physician at Taylor Square Private Clinic.",
+          "url": "https://www.tspc.com.au/robertfinlayson",
+          "sponsored": false,
+          "regions": [
+            "sydney_cbd_inner_south"
+          ]
         }
       ],
       "cpd": [],
@@ -8361,7 +10915,26 @@
           }
         ]
       },
-      "specialists": [],
+      "specialists": [
+        {
+          "name": "Dr Edward Smith — Miranda",
+          "details": "Paediatric ENT for recurrent or atypical croup, recurrent otitis media or persistent ENT symptoms after an URTI.",
+          "url": "https://smithent.com.au/childrens-ent/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Justine Millar — Miranda",
+          "details": "Paediatric ENT for recurrent or atypical croup, recurrent otitis media or persistent ENT symptoms after an URTI.",
+          "url": "https://drjustinemillar.com.au/service/pediatric-ent/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        }
+      ],
       "cpd": [],
       "events": [],
       "pharma": []
@@ -8452,6 +11025,24 @@
           "sponsored": false,
           "regions": [
             "nsw"
+          ]
+        },
+        {
+          "name": "Dr Lawrence Ong — Miranda",
+          "details": "Adult clinical immunologist and allergist for suspected allergy when specialist immunology review is indicated.",
+          "url": "https://ishc.org.au/our-people/dr-lawrence-ong/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Sydney Children’s Hospital Immunisation Service — Randwick",
+          "details": "Paediatric referral pathway for complex vaccination questions and adverse events.",
+          "url": "https://www.schn.health.nsw.gov.au/immunisation-services-sydney-childrens-hospital-randwick",
+          "sponsored": false,
+          "regions": [
+            "eastern_suburbs"
           ]
         }
       ],
@@ -8547,6 +11138,15 @@
             "sutherland_shire",
             "blacktown_mount_druitt"
           ]
+        },
+        {
+          "name": "Dr Mina Shehata — Miranda",
+          "details": "Sleep physician whose clinical profile lists insomnia assessment and management.",
+          "url": "https://prod2.ramsayhealth.com.au/en/specialists-and-practitioners/dr-mina-shehata/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
         }
       ],
       "cpd": [],
@@ -8638,7 +11238,36 @@
           }
         ]
       },
-      "specialists": [],
+      "specialists": [
+        {
+          "name": "Dr Vanessa Rees — Miranda",
+          "details": "Adult gastroenterologist at Gastroenterology Associates Miranda. Follow-up for persistent or recurrent symptoms after the acute episode.",
+          "url": "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-vanessa-rees/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "A/Prof Usha Krishnan — Miranda",
+          "details": "Paediatric gastroenterologist at Southside Paediatrics. Follow-up for persistent or recurrent symptoms after the acute episode.",
+          "url": "https://southsidepaediatrics.com.au/team-showcase/usha-krishnan/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Jason Behary — Miranda / Kogarah",
+          "details": "Adult gastroenterologist and hepatologist. Consulting rooms in Miranda and Kogarah. Follow-up for persistent or recurrent symptoms after the acute episode.",
+          "url": "https://www.gastroenterologyassociatesmiranda.com.au/jason-behary/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire",
+            "st_george"
+          ]
+        }
+      ],
       "cpd": [],
       "events": [],
       "pharma": []
@@ -8740,6 +11369,15 @@
           "regions": [
             "st_george"
           ]
+        },
+        {
+          "name": "Dr Paul Hitchen — Miranda",
+          "details": "Shoulder and upper limb orthopaedic surgeon for specialist shoulder assessment.",
+          "url": "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-paul-hitchen/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
         }
       ],
       "cpd": [],
@@ -8821,6 +11459,51 @@
           "regions": [
             "eastern_suburbs"
           ]
+        },
+        {
+          "name": "Dr Patrick Hosie — Miranda",
+          "details": "General paediatrician at Southside Paediatrics for outpatient follow-up after acute assessment when indicated.",
+          "url": "https://southsidepaediatrics.com.au/team-showcase/dr-patrick-hosie/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Hughie Tsang — Miranda",
+          "details": "Ophthalmologist with a paediatric interest. Outpatient follow-up after acute assessment when indicated. Suspected orbital cellulitis requires emergency assessment.",
+          "url": "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-hughie-tsang/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Eric Coudounaris — Southside Paediatrics, Miranda",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://southsidepaediatrics.com.au/services/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Anthony Epstein — Southside Paediatrics, Miranda",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake.",
+          "url": "https://southsidepaediatrics.com.au/services/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Hadley Milne — Southside Paediatrics, Miranda",
+          "details": "General paediatrician. Outpatient follow-up for selected cases after acute assessment. Confirm intake with rooms.",
+          "url": "https://southsidepaediatrics.com.au/the-team/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
         }
       ],
       "cpd": [],
@@ -8894,6 +11577,299 @@
       "url": "https://shop-au.healthcert.com/products/physical-assessment-and-management-of-shoulder-problems-and-sports-injuries",
       "topics": [
         "shoulder_pain"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Heart Foundation – Cardiovascular disease risk assessment and management",
+      "details": "Apply Australian absolute cardiovascular risk guidance in preventive care.",
+      "url": "https://www.heartfoundation.org.au/for-professionals/online-learning/cvd-risk-assessment-course",
+      "topics": [
+        "hyperlipidaemia",
+        "hypertension"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Kidney Health Australia – CKD Clinical Audit",
+      "details": "Practice-based audit for reviewing CKD detection and management.",
+      "url": "https://kidney.org.au/health-professionals/professional-development/",
+      "topics": [
+        "chronic_kidney_disease"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Australian Commission – Otitis media: Clarifying the role of antibiotics",
+      "details": "Two cases on antibiotic decisions for acute otitis media.",
+      "url": "https://learn.safetyandquality.gov.au/mod/page/view.php?id=16712",
+      "topics": [
+        "otitis_media"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Australian Commission – Urinary tract infections: Exploring antibiotic treatment",
+      "details": "Case-based activity on antibiotic prescribing for an older adult.",
+      "url": "https://learn.safetyandquality.gov.au/mod/page/view.php?id=16713",
+      "topics": [
+        "uti"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "BloodSafe eLearning – Iron Deficiency Anaemia: Essentials",
+      "details": "Online course on investigating and managing iron deficiency anaemia.",
+      "url": "https://learn.bloodsafelearning.org.au/course/details/ida-essentials",
+      "topics": [
+        "iron_deficiency"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Atrial fibrillation",
+      "details": "Self-paced course covering diagnosis, anticoagulation, and rate and rhythm control. 10 CPD hours.",
+      "url": "https://www.healthcert.com/courses/short-courses/atrial-fibrillation",
+      "topics": [
+        "atrial_fibrillation"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Diabetes Mellitus",
+      "details": "Online course covering assessment and management of diabetes, including type 2 diabetes.",
+      "url": "https://shop-au.healthcert.com/products/diabetes-mellitus-1?variant=43605382332596",
+      "topics": [
+        "type_2_diabetes_mellitus"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Medcast – Undifferentiated Chest Pain",
+      "details": "Covers early assessment and emergency response across primary and acute care.",
+      "url": "https://prod.medcast.com.au/courses/958",
+      "topics": [
+        "chest_pain"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Congestive Cardiac Failure",
+      "details": "Online course on recognition, diagnosis and management of heart failure.",
+      "url": "https://www.healthcert.com/courses/short-courses/congestive-cardiac-failure",
+      "topics": [
+        "heart_failure"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Asthma",
+      "details": "Online course on asthma assessment and management.",
+      "url": "https://shop-au.healthcert.com/products/asthma",
+      "topics": [
+        "asthma"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Asthma and other respiratory conditions in Child and Adolescent",
+      "details": "Paediatric course covering croup, bronchiolitis and community-acquired pneumonia.",
+      "url": "https://shop-au.healthcert.com/products/asthma-and-other-respiratory-conditions-in-child-and-adolescent",
+      "topics": [
+        "croup",
+        "bronchiolitis",
+        "pneumonia"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Lung Foundation Australia – Manage Exacerbations of COPD",
+      "details": "Online module on recognising and managing COPD exacerbations in general practice.",
+      "url": "https://lungfoundation.com.au/training/manage-exacerbations-of-copd/",
+      "topics": [
+        "copd"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "ACRRM – ADHD across the lifespan",
+      "details": "Online course on assessing, diagnosing and co-managing ADHD in general practice.",
+      "url": "https://mycollege.acrrm.org.au/search/find-online-learning/details?id=40203",
+      "topics": [
+        "adhd"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Insomnia: Cognitive, Behavioural & Pharmacological Approaches",
+      "details": "Covers insomnia assessment, CBT-I and medication options.",
+      "url": "https://www.healthcert.com/courses/short-courses/insomnia-cognitive-behavioural-and-pharmacological-approaches",
+      "topics": [
+        "insomnia"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Atopic Dermatitis and Acne 1",
+      "details": "Self-paced course on assessment and management of eczema and acne. 9.5 CPD hours.",
+      "url": "https://www.healthcert.com/courses/short-courses/atopic-dermatitis-and-acne-1",
+      "topics": [
+        "eczema",
+        "acne"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Managing Infected Lesions",
+      "details": "Includes a cellulitis unit within a broader skin and wound infection course.",
+      "url": "https://www.healthcert.com/courses/short-courses/managing-infected-lesions",
+      "topics": [
+        "cellulitis"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Thyroid Conditions",
+      "details": "Covers thyroid test interpretation and management of hypothyroidism.",
+      "url": "https://www.healthcert.com/courses/short-courses/thyroid-conditions",
+      "topics": [
+        "hypothyroidism"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Royal Children’s Hospital – Management of Paediatric Constipation",
+      "details": "Online course on childhood constipation. Six hours of educational activity.",
+      "url": "https://learn.rch.org.au/course/info.php?id=122",
+      "topics": [
+        "constipation"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Gastrointestinal Complaints",
+      "details": "Covers GORD among common gastrointestinal presentations in primary care.",
+      "url": "https://www.healthcert.com/courses/short-courses/gastrointestinal-complaints",
+      "topics": [
+        "gord"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Medcast – Diagnosing & Managing Gout",
+      "details": "Two-part eLearning activity on gout diagnosis and management.",
+      "url": "https://medcast.com.au/courses/1112",
+      "topics": [
+        "gout"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Australia and New Zealand Headache Society – Headache Masterclass Part 1",
+      "details": "Online masterclass on assessing headache and migraine.",
+      "url": "https://mycpd.cpdhome.org.au/catalogue/headache-masterclass-part-1",
+      "topics": [
+        "headache",
+        "migraine"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Low Back Pain",
+      "details": "Online course on assessing and managing low back pain.",
+      "url": "https://www.healthcert.com/courses/short-courses/low-back-pain",
+      "topics": [
+        "low_back_pain"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Osteoarthritis",
+      "details": "Online course on osteoarthritis assessment and management. 10 CPD hours.",
+      "url": "https://www.healthcert.com/courses/short-courses/osteoarthritis",
+      "topics": [
+        "osteoarthritis"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Osteoporosis",
+      "details": "Online course covering fracture risk assessment and treatment options.",
+      "url": "https://shop-au.healthcert.com/products/osteoporosis",
+      "topics": [
+        "osteoporosis"
       ],
       "regions": [
         "national"
