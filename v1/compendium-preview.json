@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "c15cecfd4d1a",
-  "updatedAt": "2026-12-20T05:07:29Z",
+  "version": "86c7850bb416",
+  "updatedAt": "2026-12-20T05:26:14Z",
   "topics": [
     {
       "id": "atrial_fibrillation",
@@ -2981,6 +2981,52 @@
           "regions": [
             "bankstown_canterbury"
           ]
+        },
+        {
+          "name": "Dr Kevin Chan",
+          "details": "Respiratory and sleep physician; ASTHMA specialist assessment. Confirm intake.",
+          "url": "https://www.sleepdiagnosticsgroup.com.au/meet-dr-chan/",
+          "sponsored": false,
+          "regions": [
+            "inner_west",
+            "campbelltown"
+          ]
+        },
+        {
+          "name": "Dr Devesh Thakkar",
+          "details": "Respiratory and sleep physician; ASTHMA specialist assessment. Confirm intake.",
+          "url": "https://www.macarthurlungsleep.com.au/copy-of-dr-shiva-subramanyam",
+          "sponsored": false,
+          "regions": [
+            "campbelltown"
+          ]
+        },
+        {
+          "name": "Children’s Acute Review Service (CARS) — The Sutherland Hospital",
+          "details": "Acute paediatric medical review ages 0–15; GP must call 02 9540 8484 or paediatric registrar via 02 9540 7111 to discuss referral. Excludes emergencies and specialty conditions.",
+          "url": "https://www.seslhd.health.nsw.gov.au/sutherland-hospital/childrens-acute-review-service-cars-clinic",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Wyong Paediatric Unit — Acute Review Clinic",
+          "details": "Acute review ages 0–16. GP must call 02 4394 7586 (option 1) to discuss before acceptance. eReferral required. Emergencies require ED assessment.",
+          "url": "https://www.cclhd.health.nsw.gov.au/services/children-services/wyong-paediatric-assessment-unit/accute-and-urgent-services/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
+        },
+        {
+          "name": "St George Hospital — Paediatric Acute Care GP Hotline",
+          "details": "GPs can discuss acute paediatric referrals directly with senior registrar on 02 9113 1925. Confirm acceptance; not an emergency pathway.",
+          "url": "https://www.seslhd.health.nsw.gov.au/st-george-hospital/services-clinics/directory/st-george-paediatrics-department/gp-hotline",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
         }
       ],
       "cpd": [],
@@ -3480,6 +3526,33 @@
           "regions": [
             "sutherland_shire"
           ]
+        },
+        {
+          "name": "Children’s Acute Review Service (CARS) — The Sutherland Hospital",
+          "details": "Acute paediatric medical review ages 0–15; GP must call 02 9540 8484 or paediatric registrar via 02 9540 7111 to discuss referral. Excludes emergencies and specialty conditions.",
+          "url": "https://www.seslhd.health.nsw.gov.au/sutherland-hospital/childrens-acute-review-service-cars-clinic",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Wyong Paediatric Unit — Acute Review Clinic",
+          "details": "Acute review ages 0–16. GP must call 02 4394 7586 (option 1) to discuss before acceptance. eReferral required. Emergencies require ED assessment.",
+          "url": "https://www.cclhd.health.nsw.gov.au/services/children-services/wyong-paediatric-assessment-unit/accute-and-urgent-services/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
+        },
+        {
+          "name": "St George Hospital — Paediatric Acute Care GP Hotline",
+          "details": "GPs can discuss acute paediatric referrals directly with senior registrar on 02 9113 1925. Confirm acceptance; not an emergency pathway.",
+          "url": "https://www.seslhd.health.nsw.gov.au/st-george-hospital/services-clinics/directory/st-george-paediatrics-department/gp-hotline",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
         }
       ],
       "cpd": [],
@@ -3903,6 +3976,33 @@
           "regions": [
             "wagga_wagga"
           ]
+        },
+        {
+          "name": "Children’s Acute Review Service (CARS) — The Sutherland Hospital",
+          "details": "Acute paediatric medical review ages 0–15; GP must call 02 9540 8484 or paediatric registrar via 02 9540 7111 to discuss referral. Excludes emergencies and specialty conditions.",
+          "url": "https://www.seslhd.health.nsw.gov.au/sutherland-hospital/childrens-acute-review-service-cars-clinic",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "St George Hospital — Paediatric Acute Care GP Hotline",
+          "details": "GPs can discuss acute paediatric referrals directly with senior registrar on 02 9113 1925. Confirm acceptance; not an emergency pathway.",
+          "url": "https://www.seslhd.health.nsw.gov.au/st-george-hospital/services-clinics/directory/st-george-paediatrics-department/gp-hotline",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "Wyong Paediatric Unit — Acute Review Clinic",
+          "details": "Acute review ages 0–16. GP must call 02 4394 7586 (option 1) to discuss before acceptance. eReferral required. Emergencies require ED assessment.",
+          "url": "https://www.cclhd.health.nsw.gov.au/services/children-services/wyong-paediatric-assessment-unit/accute-and-urgent-services/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
         }
       ],
       "cpd": [],
@@ -4237,6 +4337,27 @@
           "sponsored": false,
           "regions": [
             "bankstown_canterbury"
+          ]
+        },
+        {
+          "name": "Dr Kevin Chan",
+          "details": "Respiratory and sleep physician; COPD specialist assessment. Confirm intake.",
+          "url": "https://www.sleepdiagnosticsgroup.com.au/meet-dr-chan/",
+          "sponsored": false,
+          "regions": [
+            "inner_west",
+            "campbelltown"
+          ]
+        },
+        {
+          "name": "Dr Sameh Samuel",
+          "details": "Respiratory and sleep physician; COPD specialist assessment. Confirm intake.",
+          "url": "https://southernrss.com.au/",
+          "sponsored": false,
+          "regions": [
+            "st_george",
+            "campbelltown",
+            "wollongong_dapto"
           ]
         }
       ],
@@ -4779,6 +4900,33 @@
           "regions": [
             "st_george"
           ]
+        },
+        {
+          "name": "Children’s Acute Review Service (CARS) — The Sutherland Hospital",
+          "details": "Acute paediatric medical review ages 0–15; GP must call 02 9540 8484 or paediatric registrar via 02 9540 7111 to discuss referral. Excludes emergencies and specialty conditions.",
+          "url": "https://www.seslhd.health.nsw.gov.au/sutherland-hospital/childrens-acute-review-service-cars-clinic",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "St George Hospital — Paediatric Acute Care GP Hotline",
+          "details": "GPs can discuss acute paediatric referrals directly with senior registrar on 02 9113 1925. Confirm acceptance; not an emergency pathway.",
+          "url": "https://www.seslhd.health.nsw.gov.au/st-george-hospital/services-clinics/directory/st-george-paediatrics-department/gp-hotline",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "Wyong Paediatric Unit — Acute Review Clinic",
+          "details": "Acute review ages 0–16. GP must call 02 4394 7586 (option 1) to discuss before acceptance. eReferral required. Emergencies require ED assessment.",
+          "url": "https://www.cclhd.health.nsw.gov.au/services/children-services/wyong-paediatric-assessment-unit/accute-and-urgent-services/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
         }
       ],
       "cpd": [],
@@ -5118,6 +5266,24 @@
           "regions": [
             "sutherland_shire"
           ]
+        },
+        {
+          "name": "Dr Lucinda Berglund",
+          "details": "Clinical immunologist and allergist; allergic rhinitis and eczema.",
+          "url": "https://www.drlucindaberglund.com/",
+          "sponsored": false,
+          "regions": [
+            "parramatta_cumberland"
+          ]
+        },
+        {
+          "name": "Dr Shankar Anand",
+          "details": "Paediatric allergist and immunologist; allergic rhinitis and eczema.",
+          "url": "https://ishc.org.au/our-people/dr-shankar-anand/",
+          "sponsored": false,
+          "regions": [
+            "wollongong_dapto"
+          ]
         }
       ],
       "cpd": [],
@@ -5449,7 +5615,7 @@
         "medications": [
           {
             "name": "Australian Medicines Handbook (AMH) - Pneumonia",
-            "url": "https://amhonline.amh.net.au/chapters/anti-infectives/tables/respiratory-infections-table",
+            "url": "https://amhonline.amh.net.au/search?q=pneumonia",
             "description": "Search AMH for prescribing, dosing, contraindications, and interactions.",
             "regions": [
               "national"
@@ -5662,6 +5828,33 @@
           "sponsored": false,
           "regions": [
             "bankstown_canterbury"
+          ]
+        },
+        {
+          "name": "Children’s Acute Review Service (CARS) — The Sutherland Hospital",
+          "details": "Acute paediatric medical review ages 0–15; GP must call 02 9540 8484 or paediatric registrar via 02 9540 7111 to discuss referral. Excludes emergencies and specialty conditions.",
+          "url": "https://www.seslhd.health.nsw.gov.au/sutherland-hospital/childrens-acute-review-service-cars-clinic",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Wyong Paediatric Unit — Acute Review Clinic",
+          "details": "Acute review ages 0–16. GP must call 02 4394 7586 (option 1) to discuss before acceptance. eReferral required. Emergencies require ED assessment.",
+          "url": "https://www.cclhd.health.nsw.gov.au/services/children-services/wyong-paediatric-assessment-unit/accute-and-urgent-services/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
+        },
+        {
+          "name": "St George Hospital — Paediatric Acute Care GP Hotline",
+          "details": "GPs can discuss acute paediatric referrals directly with senior registrar on 02 9113 1925. Confirm acceptance; not an emergency pathway.",
+          "url": "https://www.seslhd.health.nsw.gov.au/st-george-hospital/services-clinics/directory/st-george-paediatrics-department/gp-hotline",
+          "sponsored": false,
+          "regions": [
+            "st_george"
           ]
         }
       ],
@@ -6180,8 +6373,8 @@
         "medications": [
           {
             "name": "Australian Medicines Handbook (AMH) - Bronchiolitis",
-            "url": "https://amhonline.amh.net.au/chapters/anti-infectives/tables/respiratory-infections-table",
-            "description": "Search AMH for prescribing, dosing, contraindications, and interactions.",
+            "url": "https://amhonline.amh.net.au/search?q=bronchiolitis",
+            "description": "Search AMH for medication information and prescribing safety where medicines are clinically indicated.",
             "regions": [
               "national"
             ]
@@ -6549,6 +6742,33 @@
           "regions": [
             "sutherland_shire"
           ]
+        },
+        {
+          "name": "Children’s Acute Review Service (CARS) — The Sutherland Hospital",
+          "details": "Acute paediatric medical review ages 0–15; GP must call 02 9540 8484 or paediatric registrar via 02 9540 7111 to discuss referral. Excludes emergencies and specialty conditions.",
+          "url": "https://www.seslhd.health.nsw.gov.au/sutherland-hospital/childrens-acute-review-service-cars-clinic",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Wyong Paediatric Unit — Acute Review Clinic",
+          "details": "Acute review ages 0–16. GP must call 02 4394 7586 (option 1) to discuss before acceptance. eReferral required. Emergencies require ED assessment.",
+          "url": "https://www.cclhd.health.nsw.gov.au/services/children-services/wyong-paediatric-assessment-unit/accute-and-urgent-services/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
+        },
+        {
+          "name": "St George Hospital — Paediatric Acute Care GP Hotline",
+          "details": "GPs can discuss acute paediatric referrals directly with senior registrar on 02 9113 1925. Confirm acceptance; not an emergency pathway.",
+          "url": "https://www.seslhd.health.nsw.gov.au/st-george-hospital/services-clinics/directory/st-george-paediatrics-department/gp-hotline",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
         }
       ],
       "cpd": [],
@@ -6595,7 +6815,7 @@
         "medications": [
           {
             "name": "Australian Medicines Handbook (AMH) - Cellulitis",
-            "url": "https://amhonline.amh.net.au/chapters/anti-infectives/tables/skin-soft-tissue-infections-table",
+            "url": "https://amhonline.amh.net.au/search?q=cellulitis",
             "description": "Search AMH for cellulitis prescribing, dosing, contraindications, and interactions.",
             "regions": [
               "national"
@@ -10690,9 +10910,7 @@
             "url": "https://sesydney.communityhealthpathways.org/search?q=chlamydia",
             "description": "Search local HealthPathways for assessment and referral pathways.",
             "regions": [
-              "sutherland_shire",
-              "st_george",
-              "eastern_suburbs"
+              "national"
             ]
           },
           {
@@ -10836,6 +11054,69 @@
           "regions": [
             "sydney_cbd_inner_south"
           ]
+        },
+        {
+          "name": "Pacific Clinic — Newcastle",
+          "details": "Public sexual health clinic; STI assessment and management subject to service eligibility. Contact clinic for access.",
+          "url": "https://hnesexualhealth.org.au/newcastle",
+          "sponsored": false,
+          "regions": [
+            "newcastle_lake_macquarie"
+          ]
+        },
+        {
+          "name": "Liverpool Sexual Health Clinic",
+          "details": "Public sexual health clinic; STI assessment and management subject to service eligibility. Contact clinic for access.",
+          "url": "https://www.swslhd.health.nsw.gov.au/communityhealth/sexualhealth/about.html",
+          "sponsored": false,
+          "regions": [
+            "liverpool_green_valley"
+          ]
+        },
+        {
+          "name": "Illawarra Shoalhaven Sexual Health Service — Warrawong",
+          "details": "Public sexual health clinic; STI assessment and management subject to service eligibility. Contact clinic for access.",
+          "url": "https://www.health.nsw.gov.au/sexualhealth/Pages/sexual-health-clinics.aspx",
+          "sponsored": false,
+          "regions": [
+            "wollongong_dapto"
+          ]
+        },
+        {
+          "name": "Nepean Sexual Health Clinic",
+          "details": "Public sexual health clinic; STI assessment and management subject to service eligibility. Contact clinic for access.",
+          "url": "https://www.health.nsw.gov.au/sexualhealth/Pages/sexual-health-clinics.aspx",
+          "sponsored": false,
+          "regions": [
+            "penrith_st_marys"
+          ]
+        },
+        {
+          "name": "Western Sydney Sexual Health Centre — Mount Druitt",
+          "details": "Public sexual health clinic; STI assessment and management subject to service eligibility. Contact clinic for access.",
+          "url": "https://www.health.nsw.gov.au/sexualhealth/Pages/sexual-health-clinics.aspx",
+          "sponsored": false,
+          "regions": [
+            "blacktown_mount_druitt"
+          ]
+        },
+        {
+          "name": "Blue Mountains Sexual Health/HIV Clinic",
+          "details": "Public sexual health clinic; STI assessment and management subject to service eligibility. Contact clinic for access.",
+          "url": "https://www.health.nsw.gov.au/sexualhealth/Pages/sexual-health-clinics.aspx",
+          "sponsored": false,
+          "regions": [
+            "blue_mountains"
+          ]
+        },
+        {
+          "name": "Short Street Centre — Caringbah Outreach Clinic",
+          "details": "Sexual health outreach clinic for eligible groups; confirm access and referral criteria.",
+          "url": "https://www.seslhd.health.nsw.gov.au/services-clinics/planning-population-and-equity/short-street-centre/krc-southssc-%E2%80%93-outreach-clinic",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
         }
       ],
       "cpd": [],
@@ -10867,9 +11148,7 @@
             "url": "https://sesydney.communityhealthpathways.org/search?q=gonorrhoea",
             "description": "Search local HealthPathways for assessment and referral pathways.",
             "regions": [
-              "sutherland_shire",
-              "st_george",
-              "eastern_suburbs"
+              "national"
             ]
           },
           {
@@ -11005,6 +11284,69 @@
           "regions": [
             "sydney_cbd_inner_south"
           ]
+        },
+        {
+          "name": "Pacific Clinic — Newcastle",
+          "details": "Public sexual health clinic; STI assessment and management subject to service eligibility. Contact clinic for access.",
+          "url": "https://hnesexualhealth.org.au/newcastle",
+          "sponsored": false,
+          "regions": [
+            "newcastle_lake_macquarie"
+          ]
+        },
+        {
+          "name": "Liverpool Sexual Health Clinic",
+          "details": "Public sexual health clinic; STI assessment and management subject to service eligibility. Contact clinic for access.",
+          "url": "https://www.swslhd.health.nsw.gov.au/communityhealth/sexualhealth/about.html",
+          "sponsored": false,
+          "regions": [
+            "liverpool_green_valley"
+          ]
+        },
+        {
+          "name": "Illawarra Shoalhaven Sexual Health Service — Warrawong",
+          "details": "Public sexual health clinic; STI assessment and management subject to service eligibility. Contact clinic for access.",
+          "url": "https://www.health.nsw.gov.au/sexualhealth/Pages/sexual-health-clinics.aspx",
+          "sponsored": false,
+          "regions": [
+            "wollongong_dapto"
+          ]
+        },
+        {
+          "name": "Nepean Sexual Health Clinic",
+          "details": "Public sexual health clinic; STI assessment and management subject to service eligibility. Contact clinic for access.",
+          "url": "https://www.health.nsw.gov.au/sexualhealth/Pages/sexual-health-clinics.aspx",
+          "sponsored": false,
+          "regions": [
+            "penrith_st_marys"
+          ]
+        },
+        {
+          "name": "Western Sydney Sexual Health Centre — Mount Druitt",
+          "details": "Public sexual health clinic; STI assessment and management subject to service eligibility. Contact clinic for access.",
+          "url": "https://www.health.nsw.gov.au/sexualhealth/Pages/sexual-health-clinics.aspx",
+          "sponsored": false,
+          "regions": [
+            "blacktown_mount_druitt"
+          ]
+        },
+        {
+          "name": "Blue Mountains Sexual Health/HIV Clinic",
+          "details": "Public sexual health clinic; STI assessment and management subject to service eligibility. Contact clinic for access.",
+          "url": "https://www.health.nsw.gov.au/sexualhealth/Pages/sexual-health-clinics.aspx",
+          "sponsored": false,
+          "regions": [
+            "blue_mountains"
+          ]
+        },
+        {
+          "name": "Short Street Centre — Caringbah Outreach Clinic",
+          "details": "Sexual health outreach clinic for eligible groups; confirm access and referral criteria.",
+          "url": "https://www.seslhd.health.nsw.gov.au/services-clinics/planning-population-and-equity/short-street-centre/krc-southssc-%E2%80%93-outreach-clinic",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
         }
       ],
       "cpd": [],
@@ -11034,11 +11376,9 @@
           {
             "name": "HealthPathways – URTI",
             "url": "https://sesydney.communityhealthpathways.org/search?q=upper%20respiratory%20tract%20infection",
-            "description": "Search South Eastern Sydney HealthPathways for local guidance.",
+            "description": "Search your configured regional HealthPathways site for local assessment, management and referral guidance.",
             "regions": [
-              "sutherland_shire",
-              "st_george",
-              "eastern_suburbs"
+              "national"
             ]
           },
           {
@@ -11106,6 +11446,33 @@
           "regions": [
             "sutherland_shire"
           ]
+        },
+        {
+          "name": "Children’s Acute Review Service (CARS) — The Sutherland Hospital",
+          "details": "Acute paediatric medical review ages 0–15; GP must call 02 9540 8484 or paediatric registrar via 02 9540 7111 to discuss referral. Excludes emergencies and specialty conditions.",
+          "url": "https://www.seslhd.health.nsw.gov.au/sutherland-hospital/childrens-acute-review-service-cars-clinic",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "St George Hospital — Paediatric Acute Care GP Hotline",
+          "details": "GPs can discuss acute paediatric referrals directly with senior registrar on 02 9113 1925. Confirm acceptance; not an emergency pathway.",
+          "url": "https://www.seslhd.health.nsw.gov.au/st-george-hospital/services-clinics/directory/st-george-paediatrics-department/gp-hotline",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "Wyong Paediatric Unit — Acute Review Clinic",
+          "details": "Acute review ages 0–16. GP must call 02 4394 7586 (option 1) to discuss before acceptance. eReferral required. Emergencies require ED assessment.",
+          "url": "https://www.cclhd.health.nsw.gov.au/services/children-services/wyong-paediatric-assessment-unit/accute-and-urgent-services/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
         }
       ],
       "cpd": [],
@@ -11135,11 +11502,9 @@
           {
             "name": "HealthPathways – Immunisation",
             "url": "https://sesydney.communityhealthpathways.org/search?q=immunisation",
-            "description": "Search South Eastern Sydney HealthPathways for local guidance.",
+            "description": "Search your configured regional HealthPathways site for local assessment, management and referral guidance.",
             "regions": [
-              "sutherland_shire",
-              "st_george",
-              "eastern_suburbs"
+              "national"
             ]
           },
           {
@@ -11246,11 +11611,9 @@
           {
             "name": "HealthPathways – Insomnia",
             "url": "https://sesydney.communityhealthpathways.org/search?q=insomnia",
-            "description": "Search South Eastern Sydney HealthPathways for local guidance.",
+            "description": "Search your configured regional HealthPathways site for local assessment, management and referral guidance.",
             "regions": [
-              "sutherland_shire",
-              "st_george",
-              "eastern_suburbs"
+              "national"
             ]
           },
           {
@@ -11328,6 +11691,54 @@
           "regions": [
             "sutherland_shire"
           ]
+        },
+        {
+          "name": "Dr Kevin Chan",
+          "details": "Respiratory and sleep physician; insomnia assessment when specialist review is indicated. Confirm intake.",
+          "url": "https://www.sleepdiagnosticsgroup.com.au/meet-dr-chan/",
+          "sponsored": false,
+          "regions": [
+            "inner_west",
+            "campbelltown"
+          ]
+        },
+        {
+          "name": "Dr Devesh Thakkar",
+          "details": "Respiratory and sleep physician; insomnia assessment when specialist review is indicated. Confirm intake.",
+          "url": "https://www.macarthurlungsleep.com.au/copy-of-dr-shiva-subramanyam",
+          "sponsored": false,
+          "regions": [
+            "campbelltown"
+          ]
+        },
+        {
+          "name": "Dr Paul Azzi",
+          "details": "Respiratory and sleep physician; insomnia assessment when specialist review is indicated. Confirm intake.",
+          "url": "https://www.macarthurlungsleep.com.au/copy-of-dr-devesh-thakkar",
+          "sponsored": false,
+          "regions": [
+            "campbelltown"
+          ]
+        },
+        {
+          "name": "Dr Faisal Choudhury",
+          "details": "Respiratory and sleep physician; insomnia assessment when specialist review is indicated. Confirm intake.",
+          "url": "https://www.macarthurlungsleep.com.au/general-clean",
+          "sponsored": false,
+          "regions": [
+            "campbelltown"
+          ]
+        },
+        {
+          "name": "Dr Sameh Samuel",
+          "details": "Respiratory and sleep physician; insomnia assessment when specialist review is indicated. Confirm intake.",
+          "url": "https://southernrss.com.au/",
+          "sponsored": false,
+          "regions": [
+            "st_george",
+            "campbelltown",
+            "wollongong_dapto"
+          ]
         }
       ],
       "cpd": [],
@@ -11357,11 +11768,9 @@
           {
             "name": "HealthPathways – Acute Gastroenteritis",
             "url": "https://sesydney.communityhealthpathways.org/search?q=gastroenteritis",
-            "description": "Search South Eastern Sydney HealthPathways for local guidance.",
+            "description": "Search your configured regional HealthPathways site for local assessment, management and referral guidance.",
             "regions": [
-              "sutherland_shire",
-              "st_george",
-              "eastern_suburbs"
+              "national"
             ]
           },
           {
@@ -11455,6 +11864,33 @@
             "sutherland_shire",
             "st_george"
           ]
+        },
+        {
+          "name": "Children’s Acute Review Service (CARS) — The Sutherland Hospital",
+          "details": "Acute paediatric medical review ages 0–15; GP must call 02 9540 8484 or paediatric registrar via 02 9540 7111 to discuss referral. Excludes emergencies and specialty conditions.",
+          "url": "https://www.seslhd.health.nsw.gov.au/sutherland-hospital/childrens-acute-review-service-cars-clinic",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "St George Hospital — Paediatric Acute Care GP Hotline",
+          "details": "GPs can discuss acute paediatric referrals directly with senior registrar on 02 9113 1925. Confirm acceptance; not an emergency pathway.",
+          "url": "https://www.seslhd.health.nsw.gov.au/st-george-hospital/services-clinics/directory/st-george-paediatrics-department/gp-hotline",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "Wyong Paediatric Unit — Acute Review Clinic",
+          "details": "Acute review ages 0–16. GP must call 02 4394 7586 (option 1) to discuss before acceptance. eReferral required. Emergencies require ED assessment.",
+          "url": "https://www.cclhd.health.nsw.gov.au/services/children-services/wyong-paediatric-assessment-unit/accute-and-urgent-services/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
         }
       ],
       "cpd": [],
@@ -11485,11 +11921,9 @@
           {
             "name": "HealthPathways – Shoulder Pain",
             "url": "https://sesydney.communityhealthpathways.org/search?q=shoulder%20pain",
-            "description": "Search South Eastern Sydney HealthPathways for local guidance.",
+            "description": "Search your configured regional HealthPathways site for local assessment, management and referral guidance.",
             "regions": [
-              "sutherland_shire",
-              "st_george",
-              "eastern_suburbs"
+              "national"
             ]
           },
           {
@@ -11567,6 +12001,54 @@
           "regions": [
             "sutherland_shire"
           ]
+        },
+        {
+          "name": "Dr Minas Petrelis",
+          "details": "Orthopaedic surgeon with shoulder interests; assessment where specialist opinion is indicated.",
+          "url": "https://drminaspetrelis.com/",
+          "sponsored": false,
+          "regions": [
+            "newcastle_lake_macquarie"
+          ]
+        },
+        {
+          "name": "Dr Mark Haber",
+          "details": "Orthopaedic surgeon with shoulder interests; assessment where specialist opinion is indicated.",
+          "url": "https://www.so.com.au/shoulder-team/",
+          "sponsored": false,
+          "regions": [
+            "sydney_cbd_inner_south",
+            "campbelltown",
+            "wollongong_dapto"
+          ]
+        },
+        {
+          "name": "Dr Jehan Hamid",
+          "details": "Orthopaedic surgeon with shoulder interests; assessment where specialist opinion is indicated.",
+          "url": "https://www.wollongongprivate.com.au/Our-Doctors/Specialists/wollongong-private-hospital/orthopaedic-surgery/108179/dr-jehan-hamid",
+          "sponsored": false,
+          "regions": [
+            "wollongong_dapto"
+          ]
+        },
+        {
+          "name": "Dr Jonathan Herald",
+          "details": "Orthopaedic surgeon with shoulder interests; assessment where specialist opinion is indicated.",
+          "url": "https://www.strathfieldprivate.com.au/Our-Doctors/Specialists/strathfield-private-hospital/orthopaedic-surgery---shoulders-and-upper-lim/103102/dr-jonathan-herald",
+          "sponsored": false,
+          "regions": [
+            "inner_west",
+            "campbelltown"
+          ]
+        },
+        {
+          "name": "Dr Phillip Markham",
+          "details": "Orthopaedic surgeon with shoulder interests; assessment where specialist opinion is indicated.",
+          "url": "https://wollongongdaysurgery.com.au/specialists/dr-phillip-markham",
+          "sponsored": false,
+          "regions": [
+            "wollongong_dapto"
+          ]
         }
       ],
       "cpd": [],
@@ -11619,8 +12101,8 @@
         "medications": [
           {
             "name": "Australian Medicines Handbook (AMH) - Periorbital cellulitis",
-            "url": "https://amhonline.amh.net.au/chapters/anti-infectives/tables/skin-soft-tissue-infections-table",
-            "description": "Prescribing reference for antibiotics used in skin and soft tissue infections.",
+            "url": "https://amhonline.amh.net.au/search?q=periorbital%20cellulitis",
+            "description": "Search AMH for medication prescribing, dosing, contraindications and interactions relevant to periorbital cellulitis.",
             "regions": [
               "national"
             ]
@@ -11700,6 +12182,24 @@
           "sponsored": false,
           "regions": [
             "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Phoebe Williams",
+          "details": "General paediatrician with infectious diseases subspecialty training; selected specialist follow-up after acute assessment.",
+          "url": "https://www.regionalspecialists.com.au/paediatrics/dr-phoebe-williams/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Children’s Hospital at Westmead — Infectious Diseases",
+          "details": "Paediatric infectious diseases advice and specialist follow-up; check referral criteria. Not an emergency service.",
+          "url": "https://www.schn.health.nsw.gov.au/infectious-diseases-and-microbiology-childrens-hospital-westmead",
+          "sponsored": false,
+          "regions": [
+            "parramatta_cumberland"
           ]
         }
       ],
@@ -11783,7 +12283,125 @@
           }
         ]
       },
-      "specialists": [],
+      "specialists": [
+        {
+          "name": "Dr Eric Coudounaris",
+          "details": "General paediatric review for selected prolonged or recurrent fever following acute assessment. Not an emergency referral pathway.",
+          "url": "https://southsidepaediatrics.com.au/services/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Anthony Epstein",
+          "details": "General paediatric review for selected prolonged or recurrent fever following acute assessment. Not an emergency referral pathway.",
+          "url": "https://southsidepaediatrics.com.au/services/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Patrick Hosie",
+          "details": "General paediatric review for selected prolonged or recurrent fever following acute assessment. Not an emergency referral pathway.",
+          "url": "https://southsidepaediatrics.com.au/team-showcase/dr-patrick-hosie/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Hadley Milne",
+          "details": "General paediatric review for selected prolonged or recurrent fever following acute assessment. Not an emergency referral pathway.",
+          "url": "https://southsidepaediatrics.com.au/the-team/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Doreen Hershco",
+          "details": "General paediatric review for selected prolonged or recurrent fever following acute assessment. Not an emergency referral pathway.",
+          "url": "https://southsidepaediatrics.com.au/the-team/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Yulia Stekhova",
+          "details": "General paediatric review for selected prolonged or recurrent fever following acute assessment. Not an emergency referral pathway.",
+          "url": "https://southsidepaediatrics.com.au/the-team/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Julie Parle",
+          "details": "General paediatric review for selected prolonged or recurrent fever following acute assessment. Not an emergency referral pathway.",
+          "url": "https://www.campsiemedicalanddental.com.au/specialists/specialists-at-our-centre/dr-julie-parle/",
+          "sponsored": false,
+          "regions": [
+            "bankstown_canterbury"
+          ]
+        },
+        {
+          "name": "Dr Phoebe Williams",
+          "details": "General paediatrician with infectious diseases subspecialty training; selected specialist follow-up after acute assessment.",
+          "url": "https://www.regionalspecialists.com.au/paediatrics/dr-phoebe-williams/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Children’s Hospital at Westmead — Infectious Diseases",
+          "details": "Paediatric infectious diseases advice and specialist follow-up; check referral criteria. Not an emergency service.",
+          "url": "https://www.schn.health.nsw.gov.au/infectious-diseases-and-microbiology-childrens-hospital-westmead",
+          "sponsored": false,
+          "regions": [
+            "parramatta_cumberland"
+          ]
+        },
+        {
+          "name": "Sydney Children’s Hospital — Infectious Diseases and Microbiology, Randwick",
+          "details": "Paediatric infectious diseases outpatient assessment for prolonged or recurrent fever where indicated; check intake.",
+          "url": "https://www.schn.health.nsw.gov.au/infectious-diseases-and-microbiology-sydney-childrens-hospital-randwick",
+          "sponsored": false,
+          "regions": [
+            "eastern_suburbs"
+          ]
+        },
+        {
+          "name": "Children’s Acute Review Service (CARS) — The Sutherland Hospital",
+          "details": "Acute paediatric medical review ages 0–15; GP must call 02 9540 8484 or paediatric registrar via 02 9540 7111 to discuss referral. Excludes emergencies and specialty conditions.",
+          "url": "https://www.seslhd.health.nsw.gov.au/sutherland-hospital/childrens-acute-review-service-cars-clinic",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "St George Hospital — Paediatric Acute Care GP Hotline",
+          "details": "GPs can discuss acute paediatric referrals directly with senior registrar on 02 9113 1925. Confirm acceptance; not an emergency pathway.",
+          "url": "https://www.seslhd.health.nsw.gov.au/st-george-hospital/services-clinics/directory/st-george-paediatrics-department/gp-hotline",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "Wyong Paediatric Unit — Acute Review Clinic",
+          "details": "Acute review ages 0–16. GP must call 02 4394 7586 (option 1) to discuss before acceptance. eReferral required. Emergencies require ED assessment.",
+          "url": "https://www.cclhd.health.nsw.gov.au/services/children-services/wyong-paediatric-assessment-unit/accute-and-urgent-services/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
+        }
+      ],
       "cpd": [],
       "events": [],
       "pharma": []
@@ -11880,7 +12498,208 @@
           }
         ]
       },
-      "specialists": [],
+      "specialists": [
+        {
+          "name": "Dr Ludmilla Collins",
+          "details": "Gynaecologist; menopause assessment and management. Confirm intake.",
+          "url": "https://prod2.ramsayhealth.com.au/en/specialists-and-practitioners/dr-ludmilla-collins/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire",
+            "st_george"
+          ]
+        },
+        {
+          "name": "Dr Jessica Robertson",
+          "details": "Gynaecologist; menopause assessment and management. Confirm intake.",
+          "url": "https://www.drjessicarobertson.au/menopause",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "Dr Karen Harris",
+          "details": "Gynaecologist; menopause assessment and management. Confirm intake.",
+          "url": "https://www.stgeorgeprivate.com.au/Our-Doctors/Specialists/st-george-private-hospital/fertility-ivf/101221/dr-karen-harris",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "Dr Mandy Ding",
+          "details": "Gynaecologist; menopause assessment and management. Confirm intake.",
+          "url": "https://www.drmandyding.com.au/gynaecology",
+          "sponsored": false,
+          "regions": [
+            "campbelltown"
+          ]
+        },
+        {
+          "name": "Dr Amrou Metawa",
+          "details": "Gynaecologist; menopause assessment and management. Confirm intake.",
+          "url": "https://gosfordprivate.com.au/specialists/dr-amrou-metawa",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
+        },
+        {
+          "name": "Dr Kelly Hankins",
+          "details": "Gynaecologist; menopause assessment and management. Confirm intake.",
+          "url": "https://drkellyhankins.com.au/menopause-management/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
+        },
+        {
+          "name": "Dr Vanessa Tatham",
+          "details": "Gynaecologist; menopause assessment and management. Confirm intake.",
+          "url": "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-vanessa-tatham/",
+          "sponsored": false,
+          "regions": [
+            "wollongong_dapto"
+          ]
+        },
+        {
+          "name": "Hunter New England Menopause Hub",
+          "details": "NSW Health specialist menopause service; check eligibility and local referral pathway.",
+          "url": "https://aci.health.nsw.gov.au/networks/menopause/resources/service-directory/hunter-new-england",
+          "sponsored": false,
+          "regions": [
+            "newcastle_lake_macquarie"
+          ]
+        },
+        {
+          "name": "Royal North Shore Hospital Menopause Hub",
+          "details": "NSW Health specialist menopause service; check eligibility and local referral pathway.",
+          "url": "https://aci.health.nsw.gov.au/networks/menopause/resources/service-directory/royal-north-shore-hospital",
+          "sponsored": false,
+          "regions": [
+            "lower_north_shore"
+          ]
+        },
+        {
+          "name": "Royal Hospital for Women Menopause Hub",
+          "details": "NSW Health specialist menopause service; check eligibility and local referral pathway.",
+          "url": "https://aci.health.nsw.gov.au/networks/menopause/resources/service-directory/royal-hospital-for-women",
+          "sponsored": false,
+          "regions": [
+            "eastern_suburbs"
+          ]
+        },
+        {
+          "name": "South West Sydney Specialist Menopause Service Hub",
+          "details": "Virtual specialist menopause service; check local eligibility and referral criteria.",
+          "url": "https://aci.health.nsw.gov.au/networks/menopause/resources/service-directory/south-west-sydney-specialist",
+          "sponsored": false,
+          "regions": [
+            "campbelltown"
+          ]
+        },
+        {
+          "name": "Central Coast Menopause Referral Service",
+          "details": "NSW Health specialist menopause service; check eligibility and local referral pathway.",
+          "url": "https://aci.health.nsw.gov.au/networks/menopause/resources/service-directory/central-coast",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
+        },
+        {
+          "name": "Far West Menopause Service",
+          "details": "NSW Health specialist menopause service; check eligibility and local referral pathway.",
+          "url": "https://aci.health.nsw.gov.au/networks/menopause/resources/service-directory/far-west",
+          "sponsored": false,
+          "regions": [
+            "broken_hill_far_west"
+          ]
+        },
+        {
+          "name": "Illawarra Shoalhaven Menopause Service",
+          "details": "NSW Health specialist menopause service; check eligibility and local referral pathway.",
+          "url": "https://aci.health.nsw.gov.au/networks/menopause/resources/service-directory/illawarra-shoalhaven",
+          "sponsored": false,
+          "regions": [
+            "shellharbour_kiama"
+          ]
+        },
+        {
+          "name": "Mid North Coast Menopause Referral Service",
+          "details": "NSW Health specialist menopause service; check eligibility and local referral pathway.",
+          "url": "https://aci.health.nsw.gov.au/networks/menopause/resources/service-directory/mid-north-coast",
+          "sponsored": false,
+          "regions": [
+            "port_macquarie_kempsey",
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Murrumbidgee Complex Menopause Service",
+          "details": "NSW Health specialist menopause service; check eligibility and local referral pathway.",
+          "url": "https://aci.health.nsw.gov.au/networks/menopause/resources/service-directory/murrumbidgee-complex",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Nepean Blue Mountains Menopause Referral Service",
+          "details": "NSW Health specialist menopause service; check eligibility and local referral pathway.",
+          "url": "https://aci.health.nsw.gov.au/networks/menopause/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "blue_mountains"
+          ]
+        },
+        {
+          "name": "Southern Rural & Community Menopause Service",
+          "details": "NSW Health specialist menopause service; check eligibility and local referral pathway.",
+          "url": "https://aci.health.nsw.gov.au/networks/menopause/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "eurobodalla_bega_valley"
+          ]
+        },
+        {
+          "name": "Sydney Menopause Service",
+          "details": "NSW Health specialist menopause service; check eligibility and local referral pathway.",
+          "url": "https://aci.health.nsw.gov.au/networks/menopause/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "inner_west"
+          ]
+        },
+        {
+          "name": "Western NSW Specialist Menopause Service",
+          "details": "NSW Health specialist menopause service; check eligibility and local referral pathway.",
+          "url": "https://aci.health.nsw.gov.au/networks/menopause/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "lachlan_orange"
+          ]
+        },
+        {
+          "name": "Western Sydney Complex Menopause Service",
+          "details": "NSW Health specialist menopause service; check eligibility and local referral pathway.",
+          "url": "https://aci.health.nsw.gov.au/networks/menopause/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "parramatta_cumberland"
+          ]
+        },
+        {
+          "name": "Northern NSW Menopause Referral Service",
+          "details": "NSW Health specialist menopause service; check eligibility and local referral pathway.",
+          "url": "https://aci.health.nsw.gov.au/networks/menopause/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "lismore_ballina_byron"
+          ]
+        }
+      ],
       "cpd": [],
       "events": [],
       "pharma": []
@@ -11962,7 +12781,137 @@
           }
         ]
       },
-      "specialists": [],
+      "specialists": [
+        {
+          "name": "Dr Lawrence Ong",
+          "details": "Clinical immunologist and allergist; allergic rhinitis (allergy consultations from age 8).",
+          "url": "https://www.drlawrenceong.com.au/about",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire",
+            "inner_west"
+          ]
+        },
+        {
+          "name": "Dr Edward Smith",
+          "details": "ENT surgeon; nasal obstruction and rhinology assessment when indicated.",
+          "url": "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-edward-smith2/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire",
+            "inner_west"
+          ]
+        },
+        {
+          "name": "Dr Justine Millar",
+          "details": "ENT surgeon; nasal allergy and sinus assessment.",
+          "url": "https://drjustinemillar.com.au/about/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Kenneth Howison",
+          "details": "Clinical allergy and immunology; confirm age and referral scope.",
+          "url": "https://allergy.org.au/locate-a-specialist/nsw/dr-kenneth-howison/",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "Prof Connie Katelaris",
+          "details": "Clinical immunology and allergy; confirm intake.",
+          "url": "https://allergy.org.au/locate-a-specialist/nsw/prof-connie-katelaris-2/",
+          "sponsored": false,
+          "regions": [
+            "campbelltown"
+          ]
+        },
+        {
+          "name": "A/Prof Karuna Keat",
+          "details": "Clinical immunology and allergy; confirm intake.",
+          "url": "https://allergy.org.au/locate-a-specialist/nsw/a-prof-karuna-keat-2/",
+          "sponsored": false,
+          "regions": [
+            "campbelltown"
+          ]
+        },
+        {
+          "name": "Dr Monique Lee",
+          "details": "Clinical immunology and allergy; confirm location and intake.",
+          "url": "https://allergy.org.au/locate-a-specialist/nsw/dr-monique-lee/",
+          "sponsored": false,
+          "regions": [
+            "campbelltown",
+            "parramatta_cumberland"
+          ]
+        },
+        {
+          "name": "Dr Lucinda Berglund",
+          "details": "Clinical immunologist and allergist; allergic rhinitis and eczema.",
+          "url": "https://www.drlucindaberglund.com/",
+          "sponsored": false,
+          "regions": [
+            "parramatta_cumberland"
+          ]
+        },
+        {
+          "name": "Dr Odette McNeill",
+          "details": "Paediatric allergy specialist; confirm referral scope.",
+          "url": "https://www.allergynewcastle.com.au/about-us",
+          "sponsored": false,
+          "regions": [
+            "newcastle_lake_macquarie"
+          ]
+        },
+        {
+          "name": "Dr Kathryn Patchett",
+          "details": "Clinical immunology and allergy; adult and paediatric referrals. Confirm intake.",
+          "url": "https://www.allergynewcastle.com.au/dr-kathryn-patchett",
+          "sponsored": false,
+          "regions": [
+            "newcastle_lake_macquarie"
+          ]
+        },
+        {
+          "name": "Dr Jacqueline Loprete",
+          "details": "Clinical immunology and allergy; confirm referral availability.",
+          "url": "https://allergy.org.au/locate-a-specialist/nsw/dr-jacqueline-loprete-2/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
+        },
+        {
+          "name": "Dr Shankar Anand",
+          "details": "Paediatric allergist and immunologist; allergic rhinitis and eczema.",
+          "url": "https://ishc.org.au/our-people/dr-shankar-anand/",
+          "sponsored": false,
+          "regions": [
+            "wollongong_dapto"
+          ]
+        },
+        {
+          "name": "Dr Amruta Trivedi",
+          "details": "Clinical allergy and immunology; confirm intake.",
+          "url": "https://allergy.org.au/locate-a-specialist/nsw/dr-amruta-trivedi-2/",
+          "sponsored": false,
+          "regions": [
+            "dubbo"
+          ]
+        },
+        {
+          "name": "Dr Peter Bradhurst",
+          "details": "Allergy specialist; confirm intake and scope.",
+          "url": "https://allergy.org.au/locate-a-specialist/nsw/dr-peter-bradhurst-3/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        }
+      ],
       "cpd": [],
       "events": [],
       "pharma": []
