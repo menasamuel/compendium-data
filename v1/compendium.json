@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "86c7850bb416",
-  "updatedAt": "2026-12-20T05:26:14Z",
+  "version": "a92d6b0d2850",
+  "updatedAt": "2026-12-20T08:24:15Z",
   "topics": [
     {
       "id": "atrial_fibrillation",
@@ -12919,28 +12919,6 @@
   ],
   "cpd": [
     {
-      "name": "RACGP",
-      "details": "Search RACGP by topic",
-      "url": "https://www.racgp.org.au/racgp-digital-events-calendar/home",
-      "searchUrl": "https://www.racgp.org.au/racgp-digital-events-calendar/search-events?searchmode=anyword&searchtext={topic}",
-      "topics": [],
-      "regions": [
-        "national"
-      ],
-      "sponsored": false
-    },
-    {
-      "name": "HealthCert Education",
-      "details": "Search HealthCert Education by topic",
-      "url": "https://www.healthcert.com/courses/search-results?pathway=&q=&type=courses",
-      "searchUrl": "https://www.healthcert.com/courses/search-results?pathway=&q={topic}&type=courses",
-      "topics": [],
-      "regions": [
-        "national"
-      ],
-      "sponsored": false
-    },
-    {
       "name": "ASHM – Clinical Foundations of Sexual Health",
       "details": "Free, on-demand RACGP-approved course covering chlamydia, gonorrhoea, STI testing and contact tracing. 1 CPD hour.",
       "url": "https://ashm.org.au/education/sexual-health-fundamentals/",
@@ -13112,9 +13090,10 @@
     },
     {
       "name": "HealthCert – Asthma and other respiratory conditions in Child and Adolescent",
-      "details": "Paediatric course covering croup, bronchiolitis and community-acquired pneumonia.",
+      "details": "Paediatric course covering asthma, croup, bronchiolitis and community-acquired pneumonia.",
       "url": "https://shop-au.healthcert.com/products/asthma-and-other-respiratory-conditions-in-child-and-adolescent",
       "topics": [
+        "asthma",
         "croup",
         "bronchiolitis",
         "pneumonia"
@@ -13277,6 +13256,330 @@
       "topics": [
         "osteoporosis"
       ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Anxiety",
+      "details": "Self-paced course covering assessment and management of generalised anxiety, panic disorder and social anxiety. 11 CPD hours.",
+      "url": "https://www.healthcert.com/courses/short-courses/anxiety",
+      "topics": [
+        "anxiety"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Depression (General)",
+      "details": "Self-paced course on depression assessment and management in primary care. 11.5 CPD hours.",
+      "url": "https://www.healthcert.com/courses/short-courses/depression-general",
+      "topics": [
+        "depression"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Assessment of the Sick Child",
+      "details": "Online course covering recognition of serious illness, fever, sepsis and dehydration in children. 10.5 CPD hours.",
+      "url": "https://shop-au.healthcert.com/products/assessment-of-the-sick-child",
+      "topics": [
+        "febrile_child",
+        "acute_gastroenteritis"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Sydney Children's Hospitals Network – Common Childhood Infections",
+      "details": "Online course covering gastroenteritis, bronchiolitis, pneumonia and childhood UTIs. 9 hours for self-reported CPD.",
+      "url": "https://learning.schneducation.com.au/visitor_catalog_class/show/81562/Common-Childhood-Infections-CPD-Course",
+      "topics": [
+        "acute_gastroenteritis",
+        "bronchiolitis",
+        "pneumonia",
+        "uti"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Armchair Medical – Ophthalmology Masterclass for General Practitioners",
+      "details": "On-demand GP masterclass on eye presentations including preseptal and orbital cellulitis. Over 7 hours of learning.",
+      "url": "https://www.armchairmedical.tv/ophthalmology-masterclass",
+      "topics": [
+        "periorbital_cellulitis"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Jean Hailes – Managing Menopause in General Practice",
+      "details": "Free self-paced course developed with the Australian Menopause Society. 2 CPD hours.",
+      "url": "https://www.jeanhailes.org.au/for-health-professionals/education/register-for-online-courses/courses-for-gps/managing-menopause-in-general-practice/",
+      "topics": [
+        "menopause"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "ASCIA – Allergic Rhinitis E-training",
+      "details": "Free self-paced training on allergic rhinitis, allergy testing, management and specialist referral.",
+      "url": "https://traininghp.ascia.org.au/mod/page/view.php?id=111",
+      "topics": [
+        "allergic_rhinitis"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Medcast – Atrial Fibrillation in General Practice",
+      "details": "Recorded webinar on screening, assessment and care of patients with atrial fibrillation in primary care.",
+      "url": "https://medcast.com.au/courses/1141",
+      "topics": [
+        "atrial_fibrillation"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Medcast – Hot Topics 2025: Cardiovascular Disease",
+      "details": "Recorded webinar on hypertension, atrial fibrillation and heart failure management. 6 CPD hours with associated activities.",
+      "url": "https://medcast.com.au/courses/1198",
+      "topics": [
+        "atrial_fibrillation",
+        "hypertension",
+        "heart_failure"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "MEDD – Lipid Management in 2026",
+      "details": "Recorded session discussing international lipid guidance in the context of Australian risk assessment, therapeutic guidance and PBS access. 4 CPD hours.",
+      "url": "https://medd.com.au/courses/lipid-management-in-2026-the-new-aca-aha-guidelines/",
+      "topics": [
+        "hyperlipidaemia"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Diabetes Qualified – Diabetes Essentials",
+      "details": "Online course covering diabetes diagnosis, management and prevention of complications. Provider-listed 12 CPD hours.",
+      "url": "https://www.diabetesqualified.com.au/course/diabetes-essentials/",
+      "topics": [
+        "type_2_diabetes_mellitus"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Chronic Kidney Disease",
+      "details": "Self-paced course on diagnosis, management and complications of chronic kidney disease.",
+      "url": "https://www.healthcert.com/courses/short-courses/chronic-kidney-disease",
+      "topics": [
+        "chronic_kidney_disease"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "National Asthma Council Australia – Reshaping Asthma Management",
+      "details": "Free on-demand webinar on asthma management and Australian guidance.",
+      "url": "https://www.nationalasthma.org.au/news/access-reshaping-asthma-management-webinar-recording",
+      "topics": [
+        "asthma"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Lung Foundation Australia – Prevent Deterioration of COPD",
+      "details": "Online module on interventions to reduce deterioration in people with COPD.",
+      "url": "https://lungfoundation.com.au/training/prevent-deterioration-of-copd/",
+      "topics": [
+        "copd"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Mindful – ADHD Introductory",
+      "details": "Self-paced course for health professionals on identifying and supporting children and adolescents with ADHD. Approximately 3 hours.",
+      "url": "https://mindful.org.au/training-and-events/online-on-demand/adhd/",
+      "topics": [
+        "adhd"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Healthscope / Praxhub – Managing Insomnia and Mental Health",
+      "details": "On-demand case-based video on insomnia with co-occurring mental health conditions.",
+      "url": "https://praxhub.com/education/whats-new-in-managing-insomnia-and-mental-health-everyday-scope-of-health-series-3-877",
+      "topics": [
+        "insomnia"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Royal Children's Hospital – Eczema for Health Professionals",
+      "details": "Online education on childhood eczema. No accredited CPD hours advertised.",
+      "url": "https://learn.rch.org.au/course/info.php?id=52",
+      "topics": [
+        "eczema"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Dermatology Australasia – Acne and Rosacea",
+      "details": "Online dermatologist-led course on recognising and managing acne and rosacea in primary care.",
+      "url": "https://www.dermatologyaustralasia.com.au/acne-and-rosacea",
+      "topics": [
+        "acne"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Gout",
+      "details": "Online course on assessment and management of gout.",
+      "url": "https://www.healthcert.com/courses/short-courses/gout",
+      "topics": [
+        "gout"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Praxhub – Osteoporosis Guidelines Update: Calcium, Vitamin D and Protein",
+      "details": "Short video and reflective activity on nutritional guidance for osteoporosis. 0.5 hours reviewing performance.",
+      "url": "https://praxhub.com/education/osteoporosis-guidelines-update-calcium-vitamin-d-protein-for-bone-health-1366",
+      "topics": [
+        "osteoporosis"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Healthscope / Praxhub – Common Shoulder Problems in the Primary Care Setting",
+      "details": "On-demand educational video on investigating, assessing and managing common shoulder problems.",
+      "url": "https://praxhub.com/education/common-shoulder-problems-in-the-primary-care-setting-815",
+      "topics": [
+        "shoulder_pain"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "ANZCA Faculty of Pain Medicine – Better Pain Management",
+      "details": "Online modular program including a module on lower back pain assessment and management in primary care.",
+      "url": "https://www.betterpainmanagement.com/product?catalog=BPM-Complete-Program",
+      "topics": [
+        "low_back_pain"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "ASHM – STI Screening and Management in General Practice: Mini Clinical Audit",
+      "details": "Free on-demand course and audit on STI screening and management. 8 CPD hours, including 5 measuring outcomes hours.",
+      "url": "https://ashm.org.au/education/mini-clinical-audit-sexually-transmissible-infections-sti-screening-and-management-in-general-practice/",
+      "topics": [
+        "chlamydia",
+        "gonorrhoea"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert Education",
+      "details": "Search HealthCert Education by topic",
+      "url": "https://www.healthcert.com/courses/search-results?pathway=&q=&type=courses",
+      "searchUrl": "https://www.healthcert.com/courses/search-results?pathway=&q={topic}&type=courses",
+      "topics": [
+        "hyperlipidaemia",
+        "hypertension",
+        "otitis_media",
+        "copd",
+        "uti",
+        "adhd",
+        "chest_pain",
+        "constipation",
+        "headache",
+        "iron_deficiency",
+        "migraine",
+        "chlamydia",
+        "gonorrhoea",
+        "upper_respiratory_tract_infection",
+        "immunisation",
+        "periorbital_cellulitis",
+        "menopause",
+        "allergic_rhinitis"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "RACGP",
+      "details": "Search RACGP by topic",
+      "url": "https://www.racgp.org.au/racgp-digital-events-calendar/home",
+      "searchUrl": "https://www.racgp.org.au/racgp-digital-events-calendar/search-events?searchmode=anyword&searchtext={topic}",
+      "topics": [],
       "regions": [
         "national"
       ],
