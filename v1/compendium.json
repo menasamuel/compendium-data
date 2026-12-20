@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "e15183fd78f5",
-  "updatedAt": "2026-12-12T09:09:17Z",
+  "version": "86c7850bb416",
+  "updatedAt": "2026-12-20T05:26:14Z",
   "topics": [
     {
       "id": "atrial_fibrillation",
@@ -23,7 +23,7 @@
             ]
           },
           {
-            "name": "HealthPathways - Atrial Fibrillation",
+            "name": "HealthPathways – Atrial Fibrillation",
             "url": "https://sesydney.communityhealthpathways.org/search?q=atrial%20fibrillation",
             "description": "Localised investigation, referral, anticoagulation, and cardiology pathway guidance.",
             "regions": [
@@ -59,9 +59,9 @@
         ],
         "tools": [
           {
-            "name": "CHA₂DS₂-VASc Calculator (MDCalc)",
-            "url": "https://www.mdcalc.com/calc/801/cha2ds2-vasc-score-atrial-fibrillation-stroke-risk",
-            "description": "Stroke risk stratification to guide anticoagulation discussions and prescribing.",
+            "name": "Heart Foundation – CHA₂DS₂-VA Stroke Risk Score",
+            "url": "https://www.heartfoundation.org.au/getmedia/77852b2a-13e0-4030-be19-aa13b436a768/Table_3_Definitions_and_points_in_the_CHA2DS2-VA_score.pdf",
+            "description": "Australian stroke risk scoring reference for atrial fibrillation.",
             "regions": [
               "national"
             ]
@@ -754,7 +754,7 @@
             ]
           },
           {
-            "name": "HealthPathways - Type 2 Diabetes Mellitus",
+            "name": "HealthPathways – Type 2 Diabetes Mellitus",
             "url": "https://sesydney.communityhealthpathways.org/search?q=type%202%20diabetes%20mellitus",
             "description": "Localised referral, insulin initiation, monitoring, and complication management pathways.",
             "regions": [
@@ -762,9 +762,9 @@
             ]
           },
           {
-            "name": "Australian Diabetes Society – Type 2 Diabetes Guidelines",
-            "url": "https://diabetessociety.com.au/guidelines.asp",
-            "description": "Evidence-based Australian guidance for T2DM management and escalation pathways.",
+            "name": "Australian Diabetes Society – Type 2 Diabetes Glycaemic Management Algorithm (November 2026)",
+            "url": "https://www.diabetessociety.com.au/guideline/australian-t2d-glycaemic-management-algorithm/",
+            "description": "Australian algorithm for glycaemic management and medication selection in type 2 diabetes.",
             "regions": [
               "national"
             ]
@@ -796,9 +796,9 @@
             ]
           },
           {
-            "name": "Diabetes Australia – Medication Resources",
-            "url": "https://www.diabetesaustralia.com.au",
-            "description": "Patient-friendly and clinician-supported medication and insulin education resources.",
+            "name": "NDSS – Medications for Type 2 Diabetes",
+            "url": "https://www.ndss.com.au/wp-content/uploads/fact-sheets/fact-sheet-medications-for-type2-diabetes.pdf",
+            "description": "Patient information about medications used to manage type 2 diabetes.",
             "regions": [
               "national"
             ]
@@ -1168,9 +1168,17 @@
             ]
           },
           {
-            "name": "HealthPathways - Hyperlipidaemia",
+            "name": "HealthPathways – Hyperlipidaemia",
             "url": "https://sesydney.communityhealthpathways.org/search?q=hyperlipidaemia",
             "description": "Localised lipid investigation, management, and specialist referral guidance.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Heart Foundation – Australian Guideline for Assessing and Managing Cardiovascular Disease Risk",
+            "url": "https://www.heartfoundation.org.au/for-professionals/guideline-for-managing-cvd",
+            "description": "Australian guidance for cardiovascular risk assessment and management.",
             "regions": [
               "national"
             ]
@@ -1184,22 +1192,6 @@
             "regions": [
               "national"
             ]
-          },
-          {
-            "name": "NPS MedicineWise – Lipid Management",
-            "url": "https://www.nps.org.au/professionals/managing-lipids",
-            "description": "Practical prescribing guidance for statins, ezetimibe, and cardiovascular risk reduction.",
-            "regions": [
-              "national"
-            ]
-          },
-          {
-            "name": "Heart Foundation – Cholesterol Management Resources",
-            "url": "https://www.heartfoundation.org.au",
-            "description": "Clinician and patient resources for cholesterol lowering and cardiovascular prevention.",
-            "regions": [
-              "national"
-            ]
           }
         ],
         "tools": [
@@ -1207,14 +1199,6 @@
             "name": "Australian Absolute CVD Risk Calculator",
             "url": "https://www.cvdcheck.org.au/calculator",
             "description": "Absolute cardiovascular risk assessment tool used to guide lipid-lowering therapy decisions.",
-            "regions": [
-              "national"
-            ]
-          },
-          {
-            "name": "MDCalc – Framingham Risk Score",
-            "url": "https://www.mdcalc.com/calc/38/framingham-risk-score-hard-coronary-heart-disease",
-            "description": "Fast LDL calculation and lipid interpretation support.",
             "regions": [
               "national"
             ]
@@ -1928,7 +1912,7 @@
             ]
           },
           {
-            "name": "HealthPathways - Hypertension",
+            "name": "HealthPathways – Hypertension",
             "url": "https://sesydney.communityhealthpathways.org/search?q=hypertension",
             "description": "Localised investigation, medication escalation, and referral guidance for hypertension management.",
             "regions": [
@@ -1939,6 +1923,14 @@
             "name": "National Heart Foundation – Hypertension Guidelines",
             "url": "https://www.heartfoundation.org.au/for-professionals/hypertension",
             "description": "Australian guidance for hypertension diagnosis, cardiovascular risk assessment, and treatment targets.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Heart Foundation – Australian Guideline for Assessing and Managing Cardiovascular Disease Risk",
+            "url": "https://www.heartfoundation.org.au/for-professionals/guideline-for-managing-cvd",
+            "description": "Australian guidance for cardiovascular risk assessment and management.",
             "regions": [
               "national"
             ]
@@ -1967,6 +1959,14 @@
             "name": "American Heart Association – Blood Pressure Diary",
             "url": "https://www.heart.org/-/media/files/health-topics/high-blood-pressure/my-blood-pressure-log.pdf",
             "description": "Printable home blood pressure diary for patient self-monitoring and review.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Heart Foundation – Home Blood Pressure Monitoring Guide",
+            "url": "https://www.heartfoundation.org.au/getmedia/3ce7d640-12f2-4e03-94f1-96c289877f38/BP-poster-A3.pdf",
+            "description": "Printable home blood pressure measurement guide.",
             "regions": [
               "national"
             ]
@@ -2697,7 +2697,7 @@
             ]
           },
           {
-            "name": "HealthPathways - Asthma",
+            "name": "HealthPathways – Asthma",
             "url": "https://sesydney.communityhealthpathways.org/search?q=asthma",
             "description": "Localised asthma investigation, management, and referral guidance.",
             "regions": [
@@ -2731,9 +2731,9 @@
             ]
           },
           {
-            "name": "Asthma Australia – Medication Resources",
-            "url": "https://asthma.org.au",
-            "description": "Patient and clinician resources covering preventers, relievers, and asthma self-management.",
+            "name": "Asthma Australia – Preventer Medicines",
+            "url": "https://asthma.org.au/medicines/preventers/",
+            "description": "Patient information about preventer inhalers and asthma medicines.",
             "regions": [
               "national"
             ]
@@ -2981,6 +2981,52 @@
           "regions": [
             "bankstown_canterbury"
           ]
+        },
+        {
+          "name": "Dr Kevin Chan",
+          "details": "Respiratory and sleep physician; ASTHMA specialist assessment. Confirm intake.",
+          "url": "https://www.sleepdiagnosticsgroup.com.au/meet-dr-chan/",
+          "sponsored": false,
+          "regions": [
+            "inner_west",
+            "campbelltown"
+          ]
+        },
+        {
+          "name": "Dr Devesh Thakkar",
+          "details": "Respiratory and sleep physician; ASTHMA specialist assessment. Confirm intake.",
+          "url": "https://www.macarthurlungsleep.com.au/copy-of-dr-shiva-subramanyam",
+          "sponsored": false,
+          "regions": [
+            "campbelltown"
+          ]
+        },
+        {
+          "name": "Children’s Acute Review Service (CARS) — The Sutherland Hospital",
+          "details": "Acute paediatric medical review ages 0–15; GP must call 02 9540 8484 or paediatric registrar via 02 9540 7111 to discuss referral. Excludes emergencies and specialty conditions.",
+          "url": "https://www.seslhd.health.nsw.gov.au/sutherland-hospital/childrens-acute-review-service-cars-clinic",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Wyong Paediatric Unit — Acute Review Clinic",
+          "details": "Acute review ages 0–16. GP must call 02 4394 7586 (option 1) to discuss before acceptance. eReferral required. Emergencies require ED assessment.",
+          "url": "https://www.cclhd.health.nsw.gov.au/services/children-services/wyong-paediatric-assessment-unit/accute-and-urgent-services/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
+        },
+        {
+          "name": "St George Hospital — Paediatric Acute Care GP Hotline",
+          "details": "GPs can discuss acute paediatric referrals directly with senior registrar on 02 9113 1925. Confirm acceptance; not an emergency pathway.",
+          "url": "https://www.seslhd.health.nsw.gov.au/st-george-hospital/services-clinics/directory/st-george-paediatrics-department/gp-hotline",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
         }
       ],
       "cpd": [],
@@ -3067,7 +3113,7 @@
             ]
           },
           {
-            "name": "HealthPathways - Croup",
+            "name": "HealthPathways – Croup",
             "url": "https://sesydney.communityhealthpathways.org/search?q=croup",
             "description": "Localised paediatric assessment, referral, and emergency escalation guidance for croup.",
             "regions": [
@@ -3101,16 +3147,7 @@
             ]
           }
         ],
-        "tools": [
-          {
-            "name": "RCH Clinical Practice Guideline – Dehydration",
-            "url": "https://www.rch.org.au/clinicalguide/guideline_index/dehydration/",
-            "description": "Reference guide for differentiating stridor severity and respiratory distress signs.",
-            "regions": [
-              "national"
-            ]
-          }
-        ],
+        "tools": [],
         "factsheets": [
           {
             "name": "RCH Kids Health Info – Croup",
@@ -3132,30 +3169,6 @@
             "name": "Better Health Channel – Croup",
             "url": "https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/croup",
             "description": "Consumer-friendly education resource for croup symptoms and treatment.",
-            "regions": [
-              "national"
-            ]
-          },
-          {
-            "name": "YouTube – Typical Croupy Cough Video",
-            "url": "https://www.youtube.com/results?search_query=croupy+cough+child",
-            "description": "Video examples of the characteristic barking cough useful for parent education.",
-            "regions": [
-              "national"
-            ]
-          },
-          {
-            "name": "YouTube – Stridor in Children Video",
-            "url": "https://www.youtube.com/results?search_query=stridor+child",
-            "description": "Audio/video examples of inspiratory stridor to assist with recognition and severity discussions.",
-            "regions": [
-              "national"
-            ]
-          },
-          {
-            "name": "YouTube – Increase Work of Breathing in Children Video",
-            "url": "https://www.youtube.com/results?search_query=increase+work+of+breathing+in+child",
-            "description": "Audio/video examples of inspiratory stridor to assist with recognition and severity discussions.",
             "regions": [
               "national"
             ]
@@ -3513,6 +3526,33 @@
           "regions": [
             "sutherland_shire"
           ]
+        },
+        {
+          "name": "Children’s Acute Review Service (CARS) — The Sutherland Hospital",
+          "details": "Acute paediatric medical review ages 0–15; GP must call 02 9540 8484 or paediatric registrar via 02 9540 7111 to discuss referral. Excludes emergencies and specialty conditions.",
+          "url": "https://www.seslhd.health.nsw.gov.au/sutherland-hospital/childrens-acute-review-service-cars-clinic",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Wyong Paediatric Unit — Acute Review Clinic",
+          "details": "Acute review ages 0–16. GP must call 02 4394 7586 (option 1) to discuss before acceptance. eReferral required. Emergencies require ED assessment.",
+          "url": "https://www.cclhd.health.nsw.gov.au/services/children-services/wyong-paediatric-assessment-unit/accute-and-urgent-services/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
+        },
+        {
+          "name": "St George Hospital — Paediatric Acute Care GP Hotline",
+          "details": "GPs can discuss acute paediatric referrals directly with senior registrar on 02 9113 1925. Confirm acceptance; not an emergency pathway.",
+          "url": "https://www.seslhd.health.nsw.gov.au/st-george-hospital/services-clinics/directory/st-george-paediatrics-department/gp-hotline",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
         }
       ],
       "cpd": [],
@@ -3542,7 +3582,7 @@
             ]
           },
           {
-            "name": "HealthPathways - Otitis Media",
+            "name": "HealthPathways – Otitis Media",
             "url": "https://sesydney.communityhealthpathways.org/search?q=otitis%20media",
             "description": "Localised referral, hearing assessment, and management guidance for otitis media.",
             "regions": [
@@ -3574,26 +3614,9 @@
             "regions": [
               "national"
             ]
-          },
-          {
-            "name": "Healthdirect – Ear Infection Medicines Information",
-            "url": "https://www.healthdirect.gov.au/ear-infection",
-            "description": "General information regarding symptom management and appropriate antibiotic use in ear infections.",
-            "regions": [
-              "national"
-            ]
           }
         ],
-        "tools": [
-          {
-            "name": "RCH Clinical Practice Guideline – Dehydration",
-            "url": "https://www.rch.org.au/clinicalguide/guideline_index/dehydration/",
-            "description": "Reference guide for differentiating stridor severity and respiratory distress signs.",
-            "regions": [
-              "national"
-            ]
-          }
-        ],
+        "tools": [],
         "factsheets": [
           {
             "name": "RCH Kids Health Info – Ear Infections and Otitis Media",
@@ -3604,9 +3627,9 @@
             ]
           },
           {
-            "name": "Healthdirect – Ear Infection in Children",
-            "url": "https://www.healthdirect.gov.au/ear-infection",
-            "description": "Simple parent-facing overview of ear infections, pain relief, and warning signs.",
+            "name": "Healthdirect – Otitis Media",
+            "url": "https://www.healthdirect.gov.au/conditions/ear-diseases/otitis-media",
+            "description": "Patient information about middle ear infection, management and when to seek care.",
             "regions": [
               "national"
             ]
@@ -3615,6 +3638,14 @@
             "name": "Better Health Channel – Ear Infections",
             "url": "https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/ear-infections",
             "description": "Consumer-friendly resource covering causes, symptoms, and management of ear infections.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Healthdirect – Glue Ear",
+            "url": "https://www.healthdirect.gov.au/conditions/ear-diseases/glue-ear",
+            "description": "Patient information about otitis media with effusion.",
             "regions": [
               "national"
             ]
@@ -3945,6 +3976,33 @@
           "regions": [
             "wagga_wagga"
           ]
+        },
+        {
+          "name": "Children’s Acute Review Service (CARS) — The Sutherland Hospital",
+          "details": "Acute paediatric medical review ages 0–15; GP must call 02 9540 8484 or paediatric registrar via 02 9540 7111 to discuss referral. Excludes emergencies and specialty conditions.",
+          "url": "https://www.seslhd.health.nsw.gov.au/sutherland-hospital/childrens-acute-review-service-cars-clinic",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "St George Hospital — Paediatric Acute Care GP Hotline",
+          "details": "GPs can discuss acute paediatric referrals directly with senior registrar on 02 9113 1925. Confirm acceptance; not an emergency pathway.",
+          "url": "https://www.seslhd.health.nsw.gov.au/st-george-hospital/services-clinics/directory/st-george-paediatrics-department/gp-hotline",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "Wyong Paediatric Unit — Acute Review Clinic",
+          "details": "Acute review ages 0–16. GP must call 02 4394 7586 (option 1) to discuss before acceptance. eReferral required. Emergencies require ED assessment.",
+          "url": "https://www.cclhd.health.nsw.gov.au/services/children-services/wyong-paediatric-assessment-unit/accute-and-urgent-services/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
         }
       ],
       "cpd": [],
@@ -4030,7 +4088,7 @@
             ]
           },
           {
-            "name": "HealthPathways - COPD",
+            "name": "HealthPathways – COPD",
             "url": "https://sesydney.communityhealthpathways.org/search?q=copd",
             "description": "Localised referral, spirometry interpretation, oxygen therapy, and COPD management guidance.",
             "regions": [
@@ -4056,7 +4114,16 @@
             ]
           }
         ],
-        "tools": [],
+        "tools": [
+          {
+            "name": "Lung Foundation Australia – COPD Action Plan",
+            "url": "https://lungfoundation.com.au/support-resources/resource-hub/copd-action-plan-2/",
+            "description": "Printable action plan for COPD flare-ups.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
         "factsheets": [
           {
             "name": "Lung Foundation Australia – COPD Factsheets",
@@ -4271,6 +4338,27 @@
           "regions": [
             "bankstown_canterbury"
           ]
+        },
+        {
+          "name": "Dr Kevin Chan",
+          "details": "Respiratory and sleep physician; COPD specialist assessment. Confirm intake.",
+          "url": "https://www.sleepdiagnosticsgroup.com.au/meet-dr-chan/",
+          "sponsored": false,
+          "regions": [
+            "inner_west",
+            "campbelltown"
+          ]
+        },
+        {
+          "name": "Dr Sameh Samuel",
+          "details": "Respiratory and sleep physician; COPD specialist assessment. Confirm intake.",
+          "url": "https://southernrss.com.au/",
+          "sponsored": false,
+          "regions": [
+            "st_george",
+            "campbelltown",
+            "wollongong_dapto"
+          ]
         }
       ],
       "cpd": [],
@@ -4357,7 +4445,7 @@
             ]
           },
           {
-            "name": "HealthPathways - Anxiety",
+            "name": "HealthPathways – Anxiety",
             "url": "https://sesydney.communityhealthpathways.org/search?q=anxiety",
             "description": "Localised mental health assessment, referral pathways, and escalation guidance for anxiety presentations.",
             "regions": [
@@ -4378,22 +4466,6 @@
             "name": "Australian Medicines Handbook (AMH) - Anxiety",
             "url": "https://amhonline.amh.net.au/search?t=therapeutic&q=anxiety",
             "description": "Dosing, adverse effects, interactions, and comparative prescribing guidance for anxiolytics and antidepressants.",
-            "regions": [
-              "national"
-            ]
-          },
-          {
-            "name": "Black Dog Institute – Anxiety Treatment Resources",
-            "url": "https://www.blackdoginstitute.org.au/resources-support/anxiety/",
-            "description": "Practical information regarding evidence-based treatment options and medication approaches for anxiety disorders.",
-            "regions": [
-              "national"
-            ]
-          },
-          {
-            "name": "Beyond Blue – Anxiety Support Resources",
-            "url": "https://www.beyondblue.org.au/the-facts/anxiety",
-            "description": "Patient and clinician resources supporting anxiety recognition, treatment, and self-management.",
             "regions": [
               "national"
             ]
@@ -4420,6 +4492,14 @@
             "name": "GP Psychiatry Support Line",
             "url": "https://www.gpsupport.org.au",
             "description": "Free Australian psychiatrist hotline for GPs providing advice on diagnosis, medications, risk assessment, and mental health management planning.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "RACGP – GAD-7 Questionnaire",
+            "url": "https://mentalhealth.racgp.org.au/getattachment/4c131ce1-501d-4e83-a96e-3f724b66e0a7/clinical-guideline-for-the-diagnosis-and-management-of-work-related-mental-health-conditions-in-general-practice.pdf#page=124",
+            "description": "Generalised Anxiety Disorder 7-item scale in RACGP guideline appendix.",
             "regions": [
               "national"
             ]
@@ -4658,7 +4738,7 @@
             ]
           },
           {
-            "name": "HealthPathways - UTI",
+            "name": "HealthPathways – UTI",
             "url": "https://sesydney.communityhealthpathways.org/search?q=uti",
             "description": "Localised investigation, antibiotic recommendations, and referral guidance for UTIs.",
             "regions": [
@@ -4707,6 +4787,14 @@
             "name": "RCH Kids Health Info – Urinary Tract Infection",
             "url": "https://www.rch.org.au/kidsinfo/fact_sheets/Urinary_tract_infection_UTI/",
             "description": "High-quality paediatric parent factsheet covering symptoms, antibiotics, and when to seek review.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Healthdirect – Urinary Tract Infection",
+            "url": "https://www.healthdirect.gov.au/conditions/kidney-and-urinary-problems/urinary-tract-infection-uti",
+            "description": "Patient information about urinary tract infections.",
             "regions": [
               "national"
             ]
@@ -4812,6 +4900,33 @@
           "regions": [
             "st_george"
           ]
+        },
+        {
+          "name": "Children’s Acute Review Service (CARS) — The Sutherland Hospital",
+          "details": "Acute paediatric medical review ages 0–15; GP must call 02 9540 8484 or paediatric registrar via 02 9540 7111 to discuss referral. Excludes emergencies and specialty conditions.",
+          "url": "https://www.seslhd.health.nsw.gov.au/sutherland-hospital/childrens-acute-review-service-cars-clinic",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "St George Hospital — Paediatric Acute Care GP Hotline",
+          "details": "GPs can discuss acute paediatric referrals directly with senior registrar on 02 9113 1925. Confirm acceptance; not an emergency pathway.",
+          "url": "https://www.seslhd.health.nsw.gov.au/st-george-hospital/services-clinics/directory/st-george-paediatrics-department/gp-hotline",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "Wyong Paediatric Unit — Acute Review Clinic",
+          "details": "Acute review ages 0–16. GP must call 02 4394 7586 (option 1) to discuss before acceptance. eReferral required. Emergencies require ED assessment.",
+          "url": "https://www.cclhd.health.nsw.gov.au/services/children-services/wyong-paediatric-assessment-unit/accute-and-urgent-services/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
         }
       ],
       "cpd": [],
@@ -4898,7 +5013,7 @@
             ]
           },
           {
-            "name": "HealthPathways - Eczema",
+            "name": "HealthPathways – Eczema",
             "url": "https://sesydney.communityhealthpathways.org/search?q=eczema",
             "description": "Local investigation, management, and referral pathways; requires regional access.",
             "regions": [
@@ -4909,6 +5024,14 @@
             "name": "RCH Clinical Practice Guideline – Eczema",
             "url": "https://www.rch.org.au/clinicalguide/guideline_index/eczema/",
             "description": "Paediatric skin care, flare management, topical therapy, and infection assessment.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "ASCIA – Stepwise Management Plan for Eczema",
+            "url": "https://allergy.org.au/hp/skin/eczema-management-plan/",
+            "description": "Stepwise eczema assessment and management resource for health professionals.",
             "regions": [
               "national"
             ]
@@ -4924,7 +5047,16 @@
             ]
           }
         ],
-        "tools": [],
+        "tools": [
+          {
+            "name": "ASCIA – Eczema Action Plan",
+            "url": "https://allergy.org.au/patients/skin-allergy/eczema-action-plan/",
+            "description": "Printable personalised eczema action plan.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
         "factsheets": [
           {
             "name": "RCH Kids Health Info – Eczema",
@@ -5134,6 +5266,24 @@
           "regions": [
             "sutherland_shire"
           ]
+        },
+        {
+          "name": "Dr Lucinda Berglund",
+          "details": "Clinical immunologist and allergist; allergic rhinitis and eczema.",
+          "url": "https://www.drlucindaberglund.com/",
+          "sponsored": false,
+          "regions": [
+            "parramatta_cumberland"
+          ]
+        },
+        {
+          "name": "Dr Shankar Anand",
+          "details": "Paediatric allergist and immunologist; allergic rhinitis and eczema.",
+          "url": "https://ishc.org.au/our-people/dr-shankar-anand/",
+          "sponsored": false,
+          "regions": [
+            "wollongong_dapto"
+          ]
         }
       ],
       "cpd": [],
@@ -5163,7 +5313,7 @@
             ]
           },
           {
-            "name": "HealthPathways - Hypothyroidism",
+            "name": "HealthPathways – Hypothyroidism",
             "url": "https://sesydney.communityhealthpathways.org/search?q=hypothyroidism",
             "description": "Local investigation, management, and referral pathways; requires regional access.",
             "regions": [
@@ -5203,6 +5353,14 @@
             "name": "Healthdirect – Hashimoto’s Disease",
             "url": "https://www.healthdirect.gov.au/hashimotos-disease",
             "description": "Patient education on autoimmune thyroiditis and its relationship to hypothyroidism.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Healthdirect – Thyroid Function Tests",
+            "url": "https://www.healthdirect.gov.au/procedures/diagnostic-tests-and-scans/blood-tests/thyroid-function-tests",
+            "description": "Patient information about thyroid blood tests.",
             "regions": [
               "national"
             ]
@@ -5438,7 +5596,7 @@
             ]
           },
           {
-            "name": "HealthPathways - Pneumonia",
+            "name": "HealthPathways – Pneumonia",
             "url": "https://sesydney.communityhealthpathways.org/search?q=pneumonia",
             "description": "Local investigation, management, and referral pathways; requires regional access.",
             "regions": [
@@ -5457,7 +5615,7 @@
         "medications": [
           {
             "name": "Australian Medicines Handbook (AMH) - Pneumonia",
-            "url": "https://amhonline.amh.net.au/chapters/anti-infectives/tables/respiratory-infections-table",
+            "url": "https://amhonline.amh.net.au/search?q=pneumonia",
             "description": "Search AMH for prescribing, dosing, contraindications, and interactions.",
             "regions": [
               "national"
@@ -5486,6 +5644,14 @@
             "name": "Healthdirect – Pneumonia",
             "url": "https://www.healthdirect.gov.au/pneumonia",
             "description": "Patient overview of pneumonia symptoms, causes, treatment, and prevention.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Lung Foundation Australia – Pneumonia",
+            "url": "https://lungfoundation.com.au/lung-diseases/respiratory-infections/pneumonia/",
+            "description": "Patient information on pneumonia.",
             "regions": [
               "national"
             ]
@@ -5663,6 +5829,33 @@
           "regions": [
             "bankstown_canterbury"
           ]
+        },
+        {
+          "name": "Children’s Acute Review Service (CARS) — The Sutherland Hospital",
+          "details": "Acute paediatric medical review ages 0–15; GP must call 02 9540 8484 or paediatric registrar via 02 9540 7111 to discuss referral. Excludes emergencies and specialty conditions.",
+          "url": "https://www.seslhd.health.nsw.gov.au/sutherland-hospital/childrens-acute-review-service-cars-clinic",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Wyong Paediatric Unit — Acute Review Clinic",
+          "details": "Acute review ages 0–16. GP must call 02 4394 7586 (option 1) to discuss before acceptance. eReferral required. Emergencies require ED assessment.",
+          "url": "https://www.cclhd.health.nsw.gov.au/services/children-services/wyong-paediatric-assessment-unit/accute-and-urgent-services/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
+        },
+        {
+          "name": "St George Hospital — Paediatric Acute Care GP Hotline",
+          "details": "GPs can discuss acute paediatric referrals directly with senior registrar on 02 9113 1925. Confirm acceptance; not an emergency pathway.",
+          "url": "https://www.seslhd.health.nsw.gov.au/st-george-hospital/services-clinics/directory/st-george-paediatrics-department/gp-hotline",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
         }
       ],
       "cpd": [],
@@ -5691,7 +5884,7 @@
             ]
           },
           {
-            "name": "HealthPathways - Acne",
+            "name": "HealthPathways – Acne",
             "url": "https://sesydney.communityhealthpathways.org/search?q=acne",
             "description": "Local investigation, management, and referral pathways; requires regional access.",
             "regions": [
@@ -5704,6 +5897,14 @@
             "name": "Australian Medicines Handbook (AMH) - Acne",
             "url": "https://amhonline.amh.net.au/search?t=therapeutic&q=acne",
             "description": "Search AMH for acne prescribing, dosing, contraindications, and interactions.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Australian Prescriber – Acne Vulgaris: A Clinical Update",
+            "url": "https://australianprescriber.tg.org.au/articles/acne-vulgaris-a-clinical-update.html",
+            "description": "Clinical update on assessment and pharmacological management of acne.",
             "regions": [
               "national"
             ]
@@ -5928,7 +6129,7 @@
             ]
           },
           {
-            "name": "HealthPathways - ADHD",
+            "name": "HealthPathways – ADHD",
             "url": "https://sesydney.communityhealthpathways.org/search?q=adhd",
             "description": "Local investigation, management, and referral pathways; requires regional access.",
             "regions": [
@@ -5960,6 +6161,14 @@
             "name": "Healthdirect – ADHD",
             "url": "https://www.healthdirect.gov.au/attention-deficit-disorder-add-or-adhd",
             "description": "Patient information on attention deficit hyperactivity disorder, symptoms, assessment, and management.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "AADPA – Australian ADHD Guideline Consumer Companion",
+            "url": "https://adhdguideline.aadpa.com.au/consumer-companion/",
+            "description": "Consumer companion to the Australian ADHD guideline.",
             "regions": [
               "national"
             ]
@@ -6145,7 +6354,7 @@
             ]
           },
           {
-            "name": "HealthPathways - Bronchiolitis",
+            "name": "HealthPathways – Bronchiolitis",
             "url": "https://sesydney.communityhealthpathways.org/search?q=bronchiolitis",
             "description": "Local investigation, management, and referral pathways; requires regional access.",
             "regions": [
@@ -6164,8 +6373,8 @@
         "medications": [
           {
             "name": "Australian Medicines Handbook (AMH) - Bronchiolitis",
-            "url": "https://amhonline.amh.net.au/chapters/anti-infectives/tables/respiratory-infections-table",
-            "description": "Search AMH for prescribing, dosing, contraindications, and interactions.",
+            "url": "https://amhonline.amh.net.au/search?q=bronchiolitis",
+            "description": "Search AMH for medication information and prescribing safety where medicines are clinically indicated.",
             "regions": [
               "national"
             ]
@@ -6182,9 +6391,9 @@
             ]
           },
           {
-            "name": "YouTube – Increase Work of Breathing in Children Video",
-            "url": "https://www.youtube.com/results?search_query=increase+work+of+breathing+in+child",
-            "description": "Audio/video examples of inspiratory stridor to assist with recognition and severity discussions.",
+            "name": "RCH – Bronchiolitis",
+            "url": "https://www.rch.org.au/kidsinfo/fact_sheets/Bronchiolitis/",
+            "description": "Parent information about bronchiolitis and when to seek help.",
             "regions": [
               "national"
             ]
@@ -6533,6 +6742,33 @@
           "regions": [
             "sutherland_shire"
           ]
+        },
+        {
+          "name": "Children’s Acute Review Service (CARS) — The Sutherland Hospital",
+          "details": "Acute paediatric medical review ages 0–15; GP must call 02 9540 8484 or paediatric registrar via 02 9540 7111 to discuss referral. Excludes emergencies and specialty conditions.",
+          "url": "https://www.seslhd.health.nsw.gov.au/sutherland-hospital/childrens-acute-review-service-cars-clinic",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Wyong Paediatric Unit — Acute Review Clinic",
+          "details": "Acute review ages 0–16. GP must call 02 4394 7586 (option 1) to discuss before acceptance. eReferral required. Emergencies require ED assessment.",
+          "url": "https://www.cclhd.health.nsw.gov.au/services/children-services/wyong-paediatric-assessment-unit/accute-and-urgent-services/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
+        },
+        {
+          "name": "St George Hospital — Paediatric Acute Care GP Hotline",
+          "details": "GPs can discuss acute paediatric referrals directly with senior registrar on 02 9113 1925. Confirm acceptance; not an emergency pathway.",
+          "url": "https://www.seslhd.health.nsw.gov.au/st-george-hospital/services-clinics/directory/st-george-paediatrics-department/gp-hotline",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
         }
       ],
       "cpd": [],
@@ -6560,7 +6796,7 @@
             ]
           },
           {
-            "name": "HealthPathways - Cellulitis",
+            "name": "HealthPathways – Cellulitis",
             "url": "https://sesydney.communityhealthpathways.org/search?q=cellulitis",
             "description": "Local investigation, management, and referral pathways; requires regional access.",
             "regions": [
@@ -6579,7 +6815,7 @@
         "medications": [
           {
             "name": "Australian Medicines Handbook (AMH) - Cellulitis",
-            "url": "https://amhonline.amh.net.au/chapters/anti-infectives/tables/skin-soft-tissue-infections-table",
+            "url": "https://amhonline.amh.net.au/search?q=cellulitis",
             "description": "Search AMH for cellulitis prescribing, dosing, contraindications, and interactions.",
             "regions": [
               "national"
@@ -6592,6 +6828,14 @@
             "name": "Healthdirect – Cellulitis",
             "url": "https://www.healthdirect.gov.au/cellulitis",
             "description": "Patient information on cellulitis, symptoms, assessment, and management.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "RCH – Cellulitis in Children",
+            "url": "https://www.rch.org.au/kidsinfo/fact_sheets/Cellulitis/",
+            "description": "Parent information about cellulitis in children.",
             "regions": [
               "national"
             ]
@@ -6689,9 +6933,17 @@
             ]
           },
           {
-            "name": "HealthPathways - Chest Pain",
+            "name": "HealthPathways – Chest Pain",
             "url": "https://sesydney.communityhealthpathways.org/search?q=chest%20pain",
             "description": "Local investigation, management, and referral pathways; requires regional access.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Heart Foundation / CSANZ – Acute Coronary Syndromes Guideline (2025)",
+            "url": "https://www.heartfoundation.org.au/for-professionals/acs-guideline",
+            "description": "Australian guideline for assessment and management of suspected or confirmed acute coronary syndromes.",
             "regions": [
               "national"
             ]
@@ -7296,7 +7548,7 @@
             ]
           },
           {
-            "name": "HealthPathways - Chronic Kidney Disease",
+            "name": "HealthPathways – Chronic Kidney Disease",
             "url": "https://sesydney.communityhealthpathways.org/search?q=chronic%20kidney%20disease",
             "description": "Local investigation, management, and referral pathways; requires regional access.",
             "regions": [
@@ -7304,9 +7556,9 @@
             ]
           },
           {
-            "name": "Kidney Health Australia – Health Professionals",
-            "url": "https://kidney.org.au/health-professionals",
-            "description": "Australian clinician resource hub for CKD detection and management.",
+            "name": "Kidney Health Australia – CKD Management in Primary Care (5th edition)",
+            "url": "https://kidney.org.au/health-professionals/ckd-management-handbook/",
+            "description": "Australian primary care handbook for CKD detection, management and referral.",
             "regions": [
               "national"
             ]
@@ -7551,7 +7803,7 @@
             ]
           },
           {
-            "name": "HealthPathways - Constipation",
+            "name": "HealthPathways – Constipation",
             "url": "https://sesydney.communityhealthpathways.org/search?q=constipation",
             "description": "Local investigation, management, and referral pathways; requires regional access.",
             "regions": [
@@ -7577,12 +7829,29 @@
             ]
           }
         ],
-        "tools": [],
+        "tools": [
+          {
+            "name": "Continence Health Australia – Bristol Stool Chart",
+            "url": "https://www.continence.org.au/about-incontinence/bowel-incontinence/bristol-stool-chart/",
+            "description": "Visual tool for describing stool consistency.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
         "factsheets": [
           {
             "name": "Healthdirect – Constipation",
             "url": "https://www.healthdirect.gov.au/constipation",
             "description": "Patient information on constipation, symptoms, assessment, and management.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "RCH – Constipation in Children",
+            "url": "https://www.rch.org.au/kidsinfo/fact_sheets/Constipation/",
+            "description": "Parent information about childhood constipation.",
             "regions": [
               "national"
             ]
@@ -7944,7 +8213,7 @@
             ]
           },
           {
-            "name": "HealthPathways - Depression",
+            "name": "HealthPathways – Depression",
             "url": "https://sesydney.communityhealthpathways.org/search?q=depression",
             "description": "Local investigation, management, and referral pathways; requires regional access.",
             "regions": [
@@ -7975,6 +8244,14 @@
             "name": "GP Psychiatry Support Line",
             "url": "https://www.gpsupport.org.au",
             "description": "Psychiatrist advice service for GPs on mental health assessment and management.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "MDCalc – PHQ-9 Calculator",
+            "url": "https://www.mdcalc.com/calc/1725/phq9-patient-health-questionnaire9",
+            "description": "Patient Health Questionnaire for depression symptom assessment.",
             "regions": [
               "national"
             ]
@@ -8123,7 +8400,7 @@
             ]
           },
           {
-            "name": "HealthPathways - GORD",
+            "name": "HealthPathways – GORD",
             "url": "https://sesydney.communityhealthpathways.org/search?q=gord",
             "description": "Local investigation, management, and referral pathways; requires regional access.",
             "regions": [
@@ -8136,6 +8413,14 @@
             "name": "Australian Medicines Handbook (AMH) - GORD",
             "url": "https://amhonline.amh.net.au/search?t=class&q=proton%20pump%20inhibitors",
             "description": "Search AMH for proton pump inhibitors prescribing, dosing, contraindications, and interactions.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "AJGP – Deprescribing Proton Pump Inhibitors",
+            "url": "https://www1.racgp.org.au/getattachment/60701ef4-9387-4c31-b5e7-aa7af9bc9e93/Deprescribing-proton-pump-inhibitors.aspx",
+            "description": "Clinical review of PPI indications and deprescribing in general practice.",
             "regions": [
               "national"
             ]
@@ -8497,7 +8782,7 @@
             ]
           },
           {
-            "name": "HealthPathways - Gout",
+            "name": "HealthPathways – Gout",
             "url": "https://sesydney.communityhealthpathways.org/search?q=gout",
             "description": "Local investigation, management, and referral pathways; requires regional access.",
             "regions": [
@@ -8510,6 +8795,14 @@
             "name": "Australian Medicines Handbook (AMH) - Gout",
             "url": "https://amhonline.amh.net.au/search?t=therapeutic&q=gout",
             "description": "Search AMH for gout prescribing, dosing, contraindications, and interactions.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Australian Prescriber – The Management of Gout",
+            "url": "https://australianprescriber.tg.org.au/articles/the-management-of-gout.html",
+            "description": "Review of gout treatment and urate-lowering medicines.",
             "regions": [
               "national"
             ]
@@ -8647,7 +8940,7 @@
             ]
           },
           {
-            "name": "HealthPathways - Headache",
+            "name": "HealthPathways – Headache",
             "url": "https://sesydney.communityhealthpathways.org/search?q=headache",
             "description": "Local investigation, management, and referral pathways; requires regional access.",
             "regions": [
@@ -8673,7 +8966,16 @@
             ]
           }
         ],
-        "tools": [],
+        "tools": [
+          {
+            "name": "Headache Australia – Headache Diary",
+            "url": "https://headacheaustralia.org.au/headache-management/headache-migraine-diaries/",
+            "description": "Printable diary and digital options for tracking headaches.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
         "factsheets": [
           {
             "name": "Healthdirect – Headache",
@@ -8921,9 +9223,17 @@
             ]
           },
           {
-            "name": "HealthPathways - Heart Failure",
+            "name": "HealthPathways – Heart Failure",
             "url": "https://sesydney.communityhealthpathways.org/search?q=heart%20failure",
             "description": "Local investigation, management, and referral pathways; requires regional access.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Heart Foundation – Heart Failure Clinical Guidelines",
+            "url": "https://www.heartfoundation.org.au/for-professionals/heart-failure-clinical-guidelines",
+            "description": "Australian heart failure guideline and related clinical guidance.",
             "regions": [
               "national"
             ]
@@ -8939,12 +9249,29 @@
             ]
           }
         ],
-        "tools": [],
+        "tools": [
+          {
+            "name": "Heart Foundation – Heart Failure Tools and Resources",
+            "url": "https://www.heartfoundation.org.au/for-professionals/heart-failure-tools-and-resources",
+            "description": "Clinical tools supporting implementation of heart failure guidance.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
         "factsheets": [
           {
             "name": "Healthdirect – Heart Failure",
             "url": "https://www.healthdirect.gov.au/heart-failure",
             "description": "Patient information on heart failure, symptoms, assessment, and management.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Heart Foundation – Heart Failure Patient Resources",
+            "url": "https://www.heartfoundation.org.au/for-professionals/heart-failure-resources-for-patients",
+            "description": "Patient education resources for heart failure.",
             "regions": [
               "national"
             ]
@@ -9546,9 +9873,17 @@
             ]
           },
           {
-            "name": "HealthPathways - Iron Deficiency",
+            "name": "HealthPathways – Iron Deficiency",
             "url": "https://sesydney.communityhealthpathways.org/search?q=iron%20deficiency",
             "description": "Local investigation, management, and referral pathways; requires regional access.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Australian Prescriber – Non-anaemic Iron Deficiency",
+            "url": "https://australianprescriber.tg.org.au/articles/non-anaemic-iron-deficiency.html",
+            "description": "Review of investigation and management of iron deficiency without anaemia.",
             "regions": [
               "national"
             ]
@@ -9570,6 +9905,14 @@
             "name": "Healthdirect – Iron Deficiency",
             "url": "https://www.healthdirect.gov.au/iron-deficiency",
             "description": "Patient information on iron deficiency, symptoms, assessment, and management.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "National Blood Authority – Managing My Iron",
+            "url": "https://www.blood.gov.au/sites/default/files/documents/managing-my-iron-factsheet.pdf",
+            "description": "Patient information on iron replacement and iron deficiency.",
             "regions": [
               "national"
             ]
@@ -9751,9 +10094,17 @@
             ]
           },
           {
-            "name": "HealthPathways - Low Back Pain",
+            "name": "HealthPathways – Low Back Pain",
             "url": "https://sesydney.communityhealthpathways.org/search?q=low%20back%20pain",
             "description": "Local investigation, management, and referral pathways; requires regional access.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "ACSQHC – Low Back Pain Clinical Care Standard",
+            "url": "https://www.safetyandquality.gov.au/clinical-care-standards/low-back-pain",
+            "description": "Australian clinical care standard for initial assessment, management and follow-up.",
             "regions": [
               "national"
             ]
@@ -9909,7 +10260,7 @@
             ]
           },
           {
-            "name": "HealthPathways - Migraine",
+            "name": "HealthPathways – Migraine",
             "url": "https://sesydney.communityhealthpathways.org/search?q=migraine",
             "description": "Local investigation, management, and referral pathways; requires regional access.",
             "regions": [
@@ -9925,9 +10276,26 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "Australian Prescriber – Migraine Management",
+            "url": "https://australianprescriber.tg.org.au/articles/migraine-management.html",
+            "description": "Review of acute and preventive migraine treatments.",
+            "regions": [
+              "national"
+            ]
           }
         ],
-        "tools": [],
+        "tools": [
+          {
+            "name": "Headache Australia – Migraine Diary",
+            "url": "https://headacheaustralia.org.au/headache-management/headache-migraine-diaries/",
+            "description": "Diary options for tracking migraine frequency and symptoms.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
         "factsheets": [
           {
             "name": "Healthdirect – Migraine",
@@ -10175,9 +10543,17 @@
             ]
           },
           {
-            "name": "HealthPathways - Osteoarthritis",
+            "name": "HealthPathways – Osteoarthritis",
             "url": "https://sesydney.communityhealthpathways.org/search?q=osteoarthritis",
             "description": "Local investigation, management, and referral pathways; requires regional access.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "ACSQHC – Osteoarthritis of the Knee Clinical Care Standard (2024)",
+            "url": "https://www.safetyandquality.gov.au/clinical-care-standards/osteoarthritis-knee",
+            "description": "Australian clinical care standard for knee osteoarthritis.",
             "regions": [
               "national"
             ]
@@ -10367,7 +10743,7 @@
             ]
           },
           {
-            "name": "HealthPathways - Osteoporosis",
+            "name": "HealthPathways – Osteoporosis",
             "url": "https://sesydney.communityhealthpathways.org/search?q=osteoporosis",
             "description": "Local investigation, management, and referral pathways; requires regional access.",
             "regions": [
@@ -10393,7 +10769,16 @@
             ]
           }
         ],
-        "tools": [],
+        "tools": [
+          {
+            "name": "FRAX – Fracture Risk Assessment Tool",
+            "url": "https://fraxplus.org/calculation-tool/",
+            "description": "Fracture risk assessment calculator; select Australia where applicable.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
         "factsheets": [
           {
             "name": "Healthdirect – Osteoporosis",
@@ -10521,13 +10906,11 @@
             ]
           },
           {
-            "name": "HealthPathways - Chlamydia",
+            "name": "HealthPathways – Chlamydia",
             "url": "https://sesydney.communityhealthpathways.org/search?q=chlamydia",
             "description": "Search local HealthPathways for assessment and referral pathways.",
             "regions": [
-              "sutherland_shire",
-              "st_george",
-              "eastern_suburbs"
+              "national"
             ]
           },
           {
@@ -10671,6 +11054,69 @@
           "regions": [
             "sydney_cbd_inner_south"
           ]
+        },
+        {
+          "name": "Pacific Clinic — Newcastle",
+          "details": "Public sexual health clinic; STI assessment and management subject to service eligibility. Contact clinic for access.",
+          "url": "https://hnesexualhealth.org.au/newcastle",
+          "sponsored": false,
+          "regions": [
+            "newcastle_lake_macquarie"
+          ]
+        },
+        {
+          "name": "Liverpool Sexual Health Clinic",
+          "details": "Public sexual health clinic; STI assessment and management subject to service eligibility. Contact clinic for access.",
+          "url": "https://www.swslhd.health.nsw.gov.au/communityhealth/sexualhealth/about.html",
+          "sponsored": false,
+          "regions": [
+            "liverpool_green_valley"
+          ]
+        },
+        {
+          "name": "Illawarra Shoalhaven Sexual Health Service — Warrawong",
+          "details": "Public sexual health clinic; STI assessment and management subject to service eligibility. Contact clinic for access.",
+          "url": "https://www.health.nsw.gov.au/sexualhealth/Pages/sexual-health-clinics.aspx",
+          "sponsored": false,
+          "regions": [
+            "wollongong_dapto"
+          ]
+        },
+        {
+          "name": "Nepean Sexual Health Clinic",
+          "details": "Public sexual health clinic; STI assessment and management subject to service eligibility. Contact clinic for access.",
+          "url": "https://www.health.nsw.gov.au/sexualhealth/Pages/sexual-health-clinics.aspx",
+          "sponsored": false,
+          "regions": [
+            "penrith_st_marys"
+          ]
+        },
+        {
+          "name": "Western Sydney Sexual Health Centre — Mount Druitt",
+          "details": "Public sexual health clinic; STI assessment and management subject to service eligibility. Contact clinic for access.",
+          "url": "https://www.health.nsw.gov.au/sexualhealth/Pages/sexual-health-clinics.aspx",
+          "sponsored": false,
+          "regions": [
+            "blacktown_mount_druitt"
+          ]
+        },
+        {
+          "name": "Blue Mountains Sexual Health/HIV Clinic",
+          "details": "Public sexual health clinic; STI assessment and management subject to service eligibility. Contact clinic for access.",
+          "url": "https://www.health.nsw.gov.au/sexualhealth/Pages/sexual-health-clinics.aspx",
+          "sponsored": false,
+          "regions": [
+            "blue_mountains"
+          ]
+        },
+        {
+          "name": "Short Street Centre — Caringbah Outreach Clinic",
+          "details": "Sexual health outreach clinic for eligible groups; confirm access and referral criteria.",
+          "url": "https://www.seslhd.health.nsw.gov.au/services-clinics/planning-population-and-equity/short-street-centre/krc-southssc-%E2%80%93-outreach-clinic",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
         }
       ],
       "cpd": [],
@@ -10698,13 +11144,11 @@
             ]
           },
           {
-            "name": "HealthPathways - Gonorrhoea",
+            "name": "HealthPathways – Gonorrhoea",
             "url": "https://sesydney.communityhealthpathways.org/search?q=gonorrhoea",
             "description": "Search local HealthPathways for assessment and referral pathways.",
             "regions": [
-              "sutherland_shire",
-              "st_george",
-              "eastern_suburbs"
+              "national"
             ]
           },
           {
@@ -10840,6 +11284,69 @@
           "regions": [
             "sydney_cbd_inner_south"
           ]
+        },
+        {
+          "name": "Pacific Clinic — Newcastle",
+          "details": "Public sexual health clinic; STI assessment and management subject to service eligibility. Contact clinic for access.",
+          "url": "https://hnesexualhealth.org.au/newcastle",
+          "sponsored": false,
+          "regions": [
+            "newcastle_lake_macquarie"
+          ]
+        },
+        {
+          "name": "Liverpool Sexual Health Clinic",
+          "details": "Public sexual health clinic; STI assessment and management subject to service eligibility. Contact clinic for access.",
+          "url": "https://www.swslhd.health.nsw.gov.au/communityhealth/sexualhealth/about.html",
+          "sponsored": false,
+          "regions": [
+            "liverpool_green_valley"
+          ]
+        },
+        {
+          "name": "Illawarra Shoalhaven Sexual Health Service — Warrawong",
+          "details": "Public sexual health clinic; STI assessment and management subject to service eligibility. Contact clinic for access.",
+          "url": "https://www.health.nsw.gov.au/sexualhealth/Pages/sexual-health-clinics.aspx",
+          "sponsored": false,
+          "regions": [
+            "wollongong_dapto"
+          ]
+        },
+        {
+          "name": "Nepean Sexual Health Clinic",
+          "details": "Public sexual health clinic; STI assessment and management subject to service eligibility. Contact clinic for access.",
+          "url": "https://www.health.nsw.gov.au/sexualhealth/Pages/sexual-health-clinics.aspx",
+          "sponsored": false,
+          "regions": [
+            "penrith_st_marys"
+          ]
+        },
+        {
+          "name": "Western Sydney Sexual Health Centre — Mount Druitt",
+          "details": "Public sexual health clinic; STI assessment and management subject to service eligibility. Contact clinic for access.",
+          "url": "https://www.health.nsw.gov.au/sexualhealth/Pages/sexual-health-clinics.aspx",
+          "sponsored": false,
+          "regions": [
+            "blacktown_mount_druitt"
+          ]
+        },
+        {
+          "name": "Blue Mountains Sexual Health/HIV Clinic",
+          "details": "Public sexual health clinic; STI assessment and management subject to service eligibility. Contact clinic for access.",
+          "url": "https://www.health.nsw.gov.au/sexualhealth/Pages/sexual-health-clinics.aspx",
+          "sponsored": false,
+          "regions": [
+            "blue_mountains"
+          ]
+        },
+        {
+          "name": "Short Street Centre — Caringbah Outreach Clinic",
+          "details": "Sexual health outreach clinic for eligible groups; confirm access and referral criteria.",
+          "url": "https://www.seslhd.health.nsw.gov.au/services-clinics/planning-population-and-equity/short-street-centre/krc-southssc-%E2%80%93-outreach-clinic",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
         }
       ],
       "cpd": [],
@@ -10867,13 +11374,11 @@
             ]
           },
           {
-            "name": "HealthPathways - URTI",
+            "name": "HealthPathways – URTI",
             "url": "https://sesydney.communityhealthpathways.org/search?q=upper%20respiratory%20tract%20infection",
-            "description": "Search South Eastern Sydney HealthPathways for local guidance.",
+            "description": "Search your configured regional HealthPathways site for local assessment, management and referral guidance.",
             "regions": [
-              "sutherland_shire",
-              "st_george",
-              "eastern_suburbs"
+              "national"
             ]
           },
           {
@@ -10912,6 +11417,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "RCH – Cough in Children",
+            "url": "https://www.rch.org.au/kidsinfo/fact_sheets/Cough/",
+            "description": "Parent information about cough and when to seek care.",
+            "regions": [
+              "national"
+            ]
           }
         ]
       },
@@ -10932,6 +11445,33 @@
           "sponsored": false,
           "regions": [
             "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Children’s Acute Review Service (CARS) — The Sutherland Hospital",
+          "details": "Acute paediatric medical review ages 0–15; GP must call 02 9540 8484 or paediatric registrar via 02 9540 7111 to discuss referral. Excludes emergencies and specialty conditions.",
+          "url": "https://www.seslhd.health.nsw.gov.au/sutherland-hospital/childrens-acute-review-service-cars-clinic",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "St George Hospital — Paediatric Acute Care GP Hotline",
+          "details": "GPs can discuss acute paediatric referrals directly with senior registrar on 02 9113 1925. Confirm acceptance; not an emergency pathway.",
+          "url": "https://www.seslhd.health.nsw.gov.au/st-george-hospital/services-clinics/directory/st-george-paediatrics-department/gp-hotline",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "Wyong Paediatric Unit — Acute Review Clinic",
+          "details": "Acute review ages 0–16. GP must call 02 4394 7586 (option 1) to discuss before acceptance. eReferral required. Emergencies require ED assessment.",
+          "url": "https://www.cclhd.health.nsw.gov.au/services/children-services/wyong-paediatric-assessment-unit/accute-and-urgent-services/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
           ]
         }
       ],
@@ -10960,13 +11500,11 @@
             ]
           },
           {
-            "name": "HealthPathways - Immunisation",
+            "name": "HealthPathways – Immunisation",
             "url": "https://sesydney.communityhealthpathways.org/search?q=immunisation",
-            "description": "Search South Eastern Sydney HealthPathways for local guidance.",
+            "description": "Search your configured regional HealthPathways site for local assessment, management and referral guidance.",
             "regions": [
-              "sutherland_shire",
-              "st_george",
-              "eastern_suburbs"
+              "national"
             ]
           },
           {
@@ -10978,9 +11516,9 @@
             ]
           },
           {
-            "name": "National Immunisation Program Schedule",
-            "url": "https://ncirs.org.au/public/immunisation-schedules",
-            "description": "National and jurisdictional immunisation schedule resources.",
+            "name": "Australian Government – National Immunisation Program Schedule",
+            "url": "https://www.health.gov.au/resources/publications/national-immunisation-program-schedule",
+            "description": "National routine immunisation schedule.",
             "regions": [
               "national"
             ]
@@ -11071,13 +11609,11 @@
             ]
           },
           {
-            "name": "HealthPathways - Insomnia",
+            "name": "HealthPathways – Insomnia",
             "url": "https://sesydney.communityhealthpathways.org/search?q=insomnia",
-            "description": "Search South Eastern Sydney HealthPathways for local guidance.",
+            "description": "Search your configured regional HealthPathways site for local assessment, management and referral guidance.",
             "regions": [
-              "sutherland_shire",
-              "st_george",
-              "eastern_suburbs"
+              "national"
             ]
           },
           {
@@ -11125,6 +11661,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "Sleep Health Foundation – Cognitive Behavioural Therapy for Insomnia",
+            "url": "https://www.sleephealthfoundation.org.au/sleep-disorders/cognitive-behavioural-therapy-for-insomnia-cbt-i",
+            "description": "Patient information about CBT-I.",
+            "regions": [
+              "national"
+            ]
           }
         ]
       },
@@ -11146,6 +11690,54 @@
           "sponsored": false,
           "regions": [
             "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Kevin Chan",
+          "details": "Respiratory and sleep physician; insomnia assessment when specialist review is indicated. Confirm intake.",
+          "url": "https://www.sleepdiagnosticsgroup.com.au/meet-dr-chan/",
+          "sponsored": false,
+          "regions": [
+            "inner_west",
+            "campbelltown"
+          ]
+        },
+        {
+          "name": "Dr Devesh Thakkar",
+          "details": "Respiratory and sleep physician; insomnia assessment when specialist review is indicated. Confirm intake.",
+          "url": "https://www.macarthurlungsleep.com.au/copy-of-dr-shiva-subramanyam",
+          "sponsored": false,
+          "regions": [
+            "campbelltown"
+          ]
+        },
+        {
+          "name": "Dr Paul Azzi",
+          "details": "Respiratory and sleep physician; insomnia assessment when specialist review is indicated. Confirm intake.",
+          "url": "https://www.macarthurlungsleep.com.au/copy-of-dr-devesh-thakkar",
+          "sponsored": false,
+          "regions": [
+            "campbelltown"
+          ]
+        },
+        {
+          "name": "Dr Faisal Choudhury",
+          "details": "Respiratory and sleep physician; insomnia assessment when specialist review is indicated. Confirm intake.",
+          "url": "https://www.macarthurlungsleep.com.au/general-clean",
+          "sponsored": false,
+          "regions": [
+            "campbelltown"
+          ]
+        },
+        {
+          "name": "Dr Sameh Samuel",
+          "details": "Respiratory and sleep physician; insomnia assessment when specialist review is indicated. Confirm intake.",
+          "url": "https://southernrss.com.au/",
+          "sponsored": false,
+          "regions": [
+            "st_george",
+            "campbelltown",
+            "wollongong_dapto"
           ]
         }
       ],
@@ -11174,13 +11766,11 @@
             ]
           },
           {
-            "name": "HealthPathways - Acute Gastroenteritis",
+            "name": "HealthPathways – Acute Gastroenteritis",
             "url": "https://sesydney.communityhealthpathways.org/search?q=gastroenteritis",
-            "description": "Search South Eastern Sydney HealthPathways for local guidance.",
+            "description": "Search your configured regional HealthPathways site for local assessment, management and referral guidance.",
             "regions": [
-              "sutherland_shire",
-              "st_george",
-              "eastern_suburbs"
+              "national"
             ]
           },
           {
@@ -11197,6 +11787,14 @@
             "description": "Adult emergency-care assessment and treatment protocol.",
             "regions": [
               "nsw"
+            ]
+          },
+          {
+            "name": "RCH – Dehydration Clinical Practice Guideline",
+            "url": "https://www.rch.org.au/clinicalguide/guideline_index/dehydration/",
+            "description": "Paediatric assessment of dehydration and fluid management.",
+            "regions": [
+              "national"
             ]
           }
         ],
@@ -11266,6 +11864,33 @@
             "sutherland_shire",
             "st_george"
           ]
+        },
+        {
+          "name": "Children’s Acute Review Service (CARS) — The Sutherland Hospital",
+          "details": "Acute paediatric medical review ages 0–15; GP must call 02 9540 8484 or paediatric registrar via 02 9540 7111 to discuss referral. Excludes emergencies and specialty conditions.",
+          "url": "https://www.seslhd.health.nsw.gov.au/sutherland-hospital/childrens-acute-review-service-cars-clinic",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "St George Hospital — Paediatric Acute Care GP Hotline",
+          "details": "GPs can discuss acute paediatric referrals directly with senior registrar on 02 9113 1925. Confirm acceptance; not an emergency pathway.",
+          "url": "https://www.seslhd.health.nsw.gov.au/st-george-hospital/services-clinics/directory/st-george-paediatrics-department/gp-hotline",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "Wyong Paediatric Unit — Acute Review Clinic",
+          "details": "Acute review ages 0–16. GP must call 02 4394 7586 (option 1) to discuss before acceptance. eReferral required. Emergencies require ED assessment.",
+          "url": "https://www.cclhd.health.nsw.gov.au/services/children-services/wyong-paediatric-assessment-unit/accute-and-urgent-services/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
         }
       ],
       "cpd": [],
@@ -11294,13 +11919,11 @@
             ]
           },
           {
-            "name": "HealthPathways - Shoulder Pain",
+            "name": "HealthPathways – Shoulder Pain",
             "url": "https://sesydney.communityhealthpathways.org/search?q=shoulder%20pain",
-            "description": "Search South Eastern Sydney HealthPathways for local guidance.",
+            "description": "Search your configured regional HealthPathways site for local assessment, management and referral guidance.",
             "regions": [
-              "sutherland_shire",
-              "st_george",
-              "eastern_suburbs"
+              "national"
             ]
           },
           {
@@ -11378,6 +12001,54 @@
           "regions": [
             "sutherland_shire"
           ]
+        },
+        {
+          "name": "Dr Minas Petrelis",
+          "details": "Orthopaedic surgeon with shoulder interests; assessment where specialist opinion is indicated.",
+          "url": "https://drminaspetrelis.com/",
+          "sponsored": false,
+          "regions": [
+            "newcastle_lake_macquarie"
+          ]
+        },
+        {
+          "name": "Dr Mark Haber",
+          "details": "Orthopaedic surgeon with shoulder interests; assessment where specialist opinion is indicated.",
+          "url": "https://www.so.com.au/shoulder-team/",
+          "sponsored": false,
+          "regions": [
+            "sydney_cbd_inner_south",
+            "campbelltown",
+            "wollongong_dapto"
+          ]
+        },
+        {
+          "name": "Dr Jehan Hamid",
+          "details": "Orthopaedic surgeon with shoulder interests; assessment where specialist opinion is indicated.",
+          "url": "https://www.wollongongprivate.com.au/Our-Doctors/Specialists/wollongong-private-hospital/orthopaedic-surgery/108179/dr-jehan-hamid",
+          "sponsored": false,
+          "regions": [
+            "wollongong_dapto"
+          ]
+        },
+        {
+          "name": "Dr Jonathan Herald",
+          "details": "Orthopaedic surgeon with shoulder interests; assessment where specialist opinion is indicated.",
+          "url": "https://www.strathfieldprivate.com.au/Our-Doctors/Specialists/strathfield-private-hospital/orthopaedic-surgery---shoulders-and-upper-lim/103102/dr-jonathan-herald",
+          "sponsored": false,
+          "regions": [
+            "inner_west",
+            "campbelltown"
+          ]
+        },
+        {
+          "name": "Dr Phillip Markham",
+          "details": "Orthopaedic surgeon with shoulder interests; assessment where specialist opinion is indicated.",
+          "url": "https://wollongongdaysurgery.com.au/specialists/dr-phillip-markham",
+          "sponsored": false,
+          "regions": [
+            "wollongong_dapto"
+          ]
         }
       ],
       "cpd": [],
@@ -11403,7 +12074,7 @@
             ]
           },
           {
-            "name": "HealthPathways - Periorbital cellulitis",
+            "name": "HealthPathways – Periorbital cellulitis",
             "url": "https://sesydney.communityhealthpathways.org/search?q=periorbital%20cellulitis",
             "description": "Search South Eastern Sydney HealthPathways for local management and referral guidance.",
             "regions": [
@@ -11417,13 +12088,21 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "RCH – Lid Swelling and Pre-referral Guidance",
+            "url": "https://www.rch.org.au/primary-care-liaison/prereferral_guidelines/Lid_swelling/",
+            "description": "Clinical assessment and referral guidance for eyelid swelling.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "medications": [
           {
             "name": "Australian Medicines Handbook (AMH) - Periorbital cellulitis",
-            "url": "https://amhonline.amh.net.au/chapters/anti-infectives/tables/skin-soft-tissue-infections-table",
-            "description": "Prescribing reference for antibiotics used in skin and soft tissue infections.",
+            "url": "https://amhonline.amh.net.au/search?q=periorbital%20cellulitis",
+            "description": "Search AMH for medication prescribing, dosing, contraindications and interactions relevant to periorbital cellulitis.",
             "regions": [
               "national"
             ]
@@ -11503,6 +12182,733 @@
           "sponsored": false,
           "regions": [
             "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Phoebe Williams",
+          "details": "General paediatrician with infectious diseases subspecialty training; selected specialist follow-up after acute assessment.",
+          "url": "https://www.regionalspecialists.com.au/paediatrics/dr-phoebe-williams/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Children’s Hospital at Westmead — Infectious Diseases",
+          "details": "Paediatric infectious diseases advice and specialist follow-up; check referral criteria. Not an emergency service.",
+          "url": "https://www.schn.health.nsw.gov.au/infectious-diseases-and-microbiology-childrens-hospital-westmead",
+          "sponsored": false,
+          "regions": [
+            "parramatta_cumberland"
+          ]
+        }
+      ],
+      "cpd": [],
+      "events": [],
+      "pharma": []
+    },
+    {
+      "id": "febrile_child",
+      "name": "Febrile Child",
+      "speciality": "Paediatrics",
+      "keywords": [
+        "fever in children",
+        "febrile infant",
+        "neonatal fever",
+        "childhood fever",
+        "fever without source"
+      ],
+      "sections": {
+        "guidelines": [
+          {
+            "name": "Therapeutic Guidelines (eTG) – Febrile Child",
+            "url": "https://app.tg.org.au/searchAction/?appendedinputbuttons=fever%20in%20children",
+            "description": "Search Therapeutic Guidelines for febrile child.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "HealthPathways – Febrile Child",
+            "url": "https://sesydney.communityhealthpathways.org/search?q=febrile%20child",
+            "description": "Search HealthPathways for local investigation, management and referral guidance.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "RCH – Febrile Child",
+            "url": "https://www.rch.org.au/clinicalguide/guideline_index/febrile_child/",
+            "description": "Paediatric assessment, risk stratification and management of fever.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "RCH – Febrile Seizure",
+            "url": "https://www.rch.org.au/clinicalguide/guideline_index/Febrile_seizure/",
+            "description": "Assessment and management of febrile seizures.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
+        "medications": [
+          {
+            "name": "Australian Medicines Handbook (AMH) – Febrile Child",
+            "url": "https://amhonline.amh.net.au/search?t=class&q=analgesics%20children",
+            "description": "Search AMH for relevant prescribing information.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
+        "tools": [],
+        "factsheets": [
+          {
+            "name": "RCH – Fever in Children",
+            "url": "https://www.rch.org.au/kidsinfo/fact_sheets/Fever_in_children/",
+            "description": "Parent information about fever and when to seek care.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Healthdirect – Fever in Children",
+            "url": "https://www.healthdirect.gov.au/symptoms/fever-and-high-temperature-in-children",
+            "description": "Patient information about fever in babies and children.",
+            "regions": [
+              "national"
+            ]
+          }
+        ]
+      },
+      "specialists": [
+        {
+          "name": "Dr Eric Coudounaris",
+          "details": "General paediatric review for selected prolonged or recurrent fever following acute assessment. Not an emergency referral pathway.",
+          "url": "https://southsidepaediatrics.com.au/services/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Anthony Epstein",
+          "details": "General paediatric review for selected prolonged or recurrent fever following acute assessment. Not an emergency referral pathway.",
+          "url": "https://southsidepaediatrics.com.au/services/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Patrick Hosie",
+          "details": "General paediatric review for selected prolonged or recurrent fever following acute assessment. Not an emergency referral pathway.",
+          "url": "https://southsidepaediatrics.com.au/team-showcase/dr-patrick-hosie/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Hadley Milne",
+          "details": "General paediatric review for selected prolonged or recurrent fever following acute assessment. Not an emergency referral pathway.",
+          "url": "https://southsidepaediatrics.com.au/the-team/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Doreen Hershco",
+          "details": "General paediatric review for selected prolonged or recurrent fever following acute assessment. Not an emergency referral pathway.",
+          "url": "https://southsidepaediatrics.com.au/the-team/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Yulia Stekhova",
+          "details": "General paediatric review for selected prolonged or recurrent fever following acute assessment. Not an emergency referral pathway.",
+          "url": "https://southsidepaediatrics.com.au/the-team/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Julie Parle",
+          "details": "General paediatric review for selected prolonged or recurrent fever following acute assessment. Not an emergency referral pathway.",
+          "url": "https://www.campsiemedicalanddental.com.au/specialists/specialists-at-our-centre/dr-julie-parle/",
+          "sponsored": false,
+          "regions": [
+            "bankstown_canterbury"
+          ]
+        },
+        {
+          "name": "Dr Phoebe Williams",
+          "details": "General paediatrician with infectious diseases subspecialty training; selected specialist follow-up after acute assessment.",
+          "url": "https://www.regionalspecialists.com.au/paediatrics/dr-phoebe-williams/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Children’s Hospital at Westmead — Infectious Diseases",
+          "details": "Paediatric infectious diseases advice and specialist follow-up; check referral criteria. Not an emergency service.",
+          "url": "https://www.schn.health.nsw.gov.au/infectious-diseases-and-microbiology-childrens-hospital-westmead",
+          "sponsored": false,
+          "regions": [
+            "parramatta_cumberland"
+          ]
+        },
+        {
+          "name": "Sydney Children’s Hospital — Infectious Diseases and Microbiology, Randwick",
+          "details": "Paediatric infectious diseases outpatient assessment for prolonged or recurrent fever where indicated; check intake.",
+          "url": "https://www.schn.health.nsw.gov.au/infectious-diseases-and-microbiology-sydney-childrens-hospital-randwick",
+          "sponsored": false,
+          "regions": [
+            "eastern_suburbs"
+          ]
+        },
+        {
+          "name": "Children’s Acute Review Service (CARS) — The Sutherland Hospital",
+          "details": "Acute paediatric medical review ages 0–15; GP must call 02 9540 8484 or paediatric registrar via 02 9540 7111 to discuss referral. Excludes emergencies and specialty conditions.",
+          "url": "https://www.seslhd.health.nsw.gov.au/sutherland-hospital/childrens-acute-review-service-cars-clinic",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "St George Hospital — Paediatric Acute Care GP Hotline",
+          "details": "GPs can discuss acute paediatric referrals directly with senior registrar on 02 9113 1925. Confirm acceptance; not an emergency pathway.",
+          "url": "https://www.seslhd.health.nsw.gov.au/st-george-hospital/services-clinics/directory/st-george-paediatrics-department/gp-hotline",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "Wyong Paediatric Unit — Acute Review Clinic",
+          "details": "Acute review ages 0–16. GP must call 02 4394 7586 (option 1) to discuss before acceptance. eReferral required. Emergencies require ED assessment.",
+          "url": "https://www.cclhd.health.nsw.gov.au/services/children-services/wyong-paediatric-assessment-unit/accute-and-urgent-services/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
+        }
+      ],
+      "cpd": [],
+      "events": [],
+      "pharma": []
+    },
+    {
+      "id": "menopause",
+      "name": "Menopause",
+      "speciality": "Women's Health",
+      "keywords": [
+        "perimenopause",
+        "postmenopause",
+        "menopausal transition",
+        "early menopause"
+      ],
+      "sections": {
+        "guidelines": [
+          {
+            "name": "Therapeutic Guidelines (eTG) – Menopause",
+            "url": "https://app.tg.org.au/searchAction/?appendedinputbuttons=menopause",
+            "description": "Search Therapeutic Guidelines for menopause.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "HealthPathways – Menopause",
+            "url": "https://sesydney.communityhealthpathways.org/search?q=menopause",
+            "description": "Search HealthPathways for local investigation, management and referral guidance.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Monash University – Practitioner's Menopause Toolkit",
+            "url": "https://www.monash.edu/__data/assets/pdf_file/0011/3476072/menopause-toolkit-update.pdf",
+            "description": "Clinical toolkit for assessment and management of menopause.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Australasian Menopause Society – Clinical Resources",
+            "url": "https://www.menopause.org.au/health-professionals/information-sheets/",
+            "description": "Clinical information sheets on menopause and related management.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
+        "medications": [
+          {
+            "name": "Australian Medicines Handbook (AMH) – Menopause",
+            "url": "https://amhonline.amh.net.au/search?t=therapeutic&q=menopause",
+            "description": "Search AMH for relevant prescribing information.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "AMS – Australian Hormone Therapy Dosing Guide",
+            "url": "https://hub.menopause.org.au/Play?pId=6ecead60-db26-4dfc-a662-794d7b39ef59",
+            "description": "Australian guide to menopausal hormone therapy doses.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
+        "tools": [
+          {
+            "name": "AMS – Menopause Symptom Score Card",
+            "url": "https://www.menopause.org.au/images/stories/infosheets/docs/AMS_Symptom_score_card_2025.pdf",
+            "description": "Symptom score card for assessment and monitoring.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
+        "factsheets": [
+          {
+            "name": "Healthdirect – Menopause",
+            "url": "https://www.healthdirect.gov.au/conditions/female-health/menopause",
+            "description": "Patient information about menopause.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Healthdirect – Perimenopause",
+            "url": "https://www.healthdirect.gov.au/conditions/female-health/perimenopause",
+            "description": "Patient information about perimenopause.",
+            "regions": [
+              "national"
+            ]
+          }
+        ]
+      },
+      "specialists": [
+        {
+          "name": "Dr Ludmilla Collins",
+          "details": "Gynaecologist; menopause assessment and management. Confirm intake.",
+          "url": "https://prod2.ramsayhealth.com.au/en/specialists-and-practitioners/dr-ludmilla-collins/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire",
+            "st_george"
+          ]
+        },
+        {
+          "name": "Dr Jessica Robertson",
+          "details": "Gynaecologist; menopause assessment and management. Confirm intake.",
+          "url": "https://www.drjessicarobertson.au/menopause",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "Dr Karen Harris",
+          "details": "Gynaecologist; menopause assessment and management. Confirm intake.",
+          "url": "https://www.stgeorgeprivate.com.au/Our-Doctors/Specialists/st-george-private-hospital/fertility-ivf/101221/dr-karen-harris",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "Dr Mandy Ding",
+          "details": "Gynaecologist; menopause assessment and management. Confirm intake.",
+          "url": "https://www.drmandyding.com.au/gynaecology",
+          "sponsored": false,
+          "regions": [
+            "campbelltown"
+          ]
+        },
+        {
+          "name": "Dr Amrou Metawa",
+          "details": "Gynaecologist; menopause assessment and management. Confirm intake.",
+          "url": "https://gosfordprivate.com.au/specialists/dr-amrou-metawa",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
+        },
+        {
+          "name": "Dr Kelly Hankins",
+          "details": "Gynaecologist; menopause assessment and management. Confirm intake.",
+          "url": "https://drkellyhankins.com.au/menopause-management/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
+        },
+        {
+          "name": "Dr Vanessa Tatham",
+          "details": "Gynaecologist; menopause assessment and management. Confirm intake.",
+          "url": "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-vanessa-tatham/",
+          "sponsored": false,
+          "regions": [
+            "wollongong_dapto"
+          ]
+        },
+        {
+          "name": "Hunter New England Menopause Hub",
+          "details": "NSW Health specialist menopause service; check eligibility and local referral pathway.",
+          "url": "https://aci.health.nsw.gov.au/networks/menopause/resources/service-directory/hunter-new-england",
+          "sponsored": false,
+          "regions": [
+            "newcastle_lake_macquarie"
+          ]
+        },
+        {
+          "name": "Royal North Shore Hospital Menopause Hub",
+          "details": "NSW Health specialist menopause service; check eligibility and local referral pathway.",
+          "url": "https://aci.health.nsw.gov.au/networks/menopause/resources/service-directory/royal-north-shore-hospital",
+          "sponsored": false,
+          "regions": [
+            "lower_north_shore"
+          ]
+        },
+        {
+          "name": "Royal Hospital for Women Menopause Hub",
+          "details": "NSW Health specialist menopause service; check eligibility and local referral pathway.",
+          "url": "https://aci.health.nsw.gov.au/networks/menopause/resources/service-directory/royal-hospital-for-women",
+          "sponsored": false,
+          "regions": [
+            "eastern_suburbs"
+          ]
+        },
+        {
+          "name": "South West Sydney Specialist Menopause Service Hub",
+          "details": "Virtual specialist menopause service; check local eligibility and referral criteria.",
+          "url": "https://aci.health.nsw.gov.au/networks/menopause/resources/service-directory/south-west-sydney-specialist",
+          "sponsored": false,
+          "regions": [
+            "campbelltown"
+          ]
+        },
+        {
+          "name": "Central Coast Menopause Referral Service",
+          "details": "NSW Health specialist menopause service; check eligibility and local referral pathway.",
+          "url": "https://aci.health.nsw.gov.au/networks/menopause/resources/service-directory/central-coast",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
+        },
+        {
+          "name": "Far West Menopause Service",
+          "details": "NSW Health specialist menopause service; check eligibility and local referral pathway.",
+          "url": "https://aci.health.nsw.gov.au/networks/menopause/resources/service-directory/far-west",
+          "sponsored": false,
+          "regions": [
+            "broken_hill_far_west"
+          ]
+        },
+        {
+          "name": "Illawarra Shoalhaven Menopause Service",
+          "details": "NSW Health specialist menopause service; check eligibility and local referral pathway.",
+          "url": "https://aci.health.nsw.gov.au/networks/menopause/resources/service-directory/illawarra-shoalhaven",
+          "sponsored": false,
+          "regions": [
+            "shellharbour_kiama"
+          ]
+        },
+        {
+          "name": "Mid North Coast Menopause Referral Service",
+          "details": "NSW Health specialist menopause service; check eligibility and local referral pathway.",
+          "url": "https://aci.health.nsw.gov.au/networks/menopause/resources/service-directory/mid-north-coast",
+          "sponsored": false,
+          "regions": [
+            "port_macquarie_kempsey",
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Murrumbidgee Complex Menopause Service",
+          "details": "NSW Health specialist menopause service; check eligibility and local referral pathway.",
+          "url": "https://aci.health.nsw.gov.au/networks/menopause/resources/service-directory/murrumbidgee-complex",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Nepean Blue Mountains Menopause Referral Service",
+          "details": "NSW Health specialist menopause service; check eligibility and local referral pathway.",
+          "url": "https://aci.health.nsw.gov.au/networks/menopause/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "blue_mountains"
+          ]
+        },
+        {
+          "name": "Southern Rural & Community Menopause Service",
+          "details": "NSW Health specialist menopause service; check eligibility and local referral pathway.",
+          "url": "https://aci.health.nsw.gov.au/networks/menopause/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "eurobodalla_bega_valley"
+          ]
+        },
+        {
+          "name": "Sydney Menopause Service",
+          "details": "NSW Health specialist menopause service; check eligibility and local referral pathway.",
+          "url": "https://aci.health.nsw.gov.au/networks/menopause/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "inner_west"
+          ]
+        },
+        {
+          "name": "Western NSW Specialist Menopause Service",
+          "details": "NSW Health specialist menopause service; check eligibility and local referral pathway.",
+          "url": "https://aci.health.nsw.gov.au/networks/menopause/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "lachlan_orange"
+          ]
+        },
+        {
+          "name": "Western Sydney Complex Menopause Service",
+          "details": "NSW Health specialist menopause service; check eligibility and local referral pathway.",
+          "url": "https://aci.health.nsw.gov.au/networks/menopause/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "parramatta_cumberland"
+          ]
+        },
+        {
+          "name": "Northern NSW Menopause Referral Service",
+          "details": "NSW Health specialist menopause service; check eligibility and local referral pathway.",
+          "url": "https://aci.health.nsw.gov.au/networks/menopause/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "lismore_ballina_byron"
+          ]
+        }
+      ],
+      "cpd": [],
+      "events": [],
+      "pharma": []
+    },
+    {
+      "id": "allergic_rhinitis",
+      "name": "Allergic Rhinitis",
+      "speciality": "Allergy and Immunology",
+      "keywords": [
+        "hay fever",
+        "seasonal allergic rhinitis",
+        "perennial allergic rhinitis",
+        "allergic rhinoconjunctivitis",
+        "pollinosis"
+      ],
+      "sections": {
+        "guidelines": [
+          {
+            "name": "Therapeutic Guidelines (eTG) – Allergic Rhinitis",
+            "url": "https://app.tg.org.au/searchAction/?appendedinputbuttons=allergic%20rhinitis",
+            "description": "Search Therapeutic Guidelines for allergic rhinitis.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "HealthPathways – Allergic Rhinitis",
+            "url": "https://sesydney.communityhealthpathways.org/search?q=allergic%20rhinitis",
+            "description": "Search HealthPathways for local investigation, management and referral guidance.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "ASCIA – Allergic Rhinitis Clinical Update",
+            "url": "https://allergy.org.au/hp/allergic-rhinitis/ar/",
+            "description": "Clinical guidance for allergic rhinitis.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
+        "medications": [
+          {
+            "name": "Australian Medicines Handbook (AMH) – Allergic Rhinitis",
+            "url": "https://amhonline.amh.net.au/search?t=therapeutic&q=allergic%20rhinitis",
+            "description": "Search AMH for relevant prescribing information.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
+        "tools": [
+          {
+            "name": "ASCIA – Allergic Rhinitis Treatment Plan",
+            "url": "https://allergy.org.au/hp/ascia-plans-action-and-treatment/ascia-treatment-plan-for-allergic-rhinitis/",
+            "description": "Personalised allergic rhinitis treatment plan.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
+        "factsheets": [
+          {
+            "name": "ASCIA – Allergic Rhinitis and Hay Fever",
+            "url": "https://allergy.org.au/patients/allergic-rhinitis-hay-fever-and-sinusitis/",
+            "description": "Patient information about allergic rhinitis.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Allergy & Anaphylaxis Australia – Management and Nasal Spray Technique",
+            "url": "https://allergyfacts.org.au/allergic-rhinitis-treatment/",
+            "description": "Patient information about allergic rhinitis management and nasal spray technique.",
+            "regions": [
+              "national"
+            ]
+          }
+        ]
+      },
+      "specialists": [
+        {
+          "name": "Dr Lawrence Ong",
+          "details": "Clinical immunologist and allergist; allergic rhinitis (allergy consultations from age 8).",
+          "url": "https://www.drlawrenceong.com.au/about",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire",
+            "inner_west"
+          ]
+        },
+        {
+          "name": "Dr Edward Smith",
+          "details": "ENT surgeon; nasal obstruction and rhinology assessment when indicated.",
+          "url": "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-edward-smith2/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire",
+            "inner_west"
+          ]
+        },
+        {
+          "name": "Dr Justine Millar",
+          "details": "ENT surgeon; nasal allergy and sinus assessment.",
+          "url": "https://drjustinemillar.com.au/about/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Kenneth Howison",
+          "details": "Clinical allergy and immunology; confirm age and referral scope.",
+          "url": "https://allergy.org.au/locate-a-specialist/nsw/dr-kenneth-howison/",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "Prof Connie Katelaris",
+          "details": "Clinical immunology and allergy; confirm intake.",
+          "url": "https://allergy.org.au/locate-a-specialist/nsw/prof-connie-katelaris-2/",
+          "sponsored": false,
+          "regions": [
+            "campbelltown"
+          ]
+        },
+        {
+          "name": "A/Prof Karuna Keat",
+          "details": "Clinical immunology and allergy; confirm intake.",
+          "url": "https://allergy.org.au/locate-a-specialist/nsw/a-prof-karuna-keat-2/",
+          "sponsored": false,
+          "regions": [
+            "campbelltown"
+          ]
+        },
+        {
+          "name": "Dr Monique Lee",
+          "details": "Clinical immunology and allergy; confirm location and intake.",
+          "url": "https://allergy.org.au/locate-a-specialist/nsw/dr-monique-lee/",
+          "sponsored": false,
+          "regions": [
+            "campbelltown",
+            "parramatta_cumberland"
+          ]
+        },
+        {
+          "name": "Dr Lucinda Berglund",
+          "details": "Clinical immunologist and allergist; allergic rhinitis and eczema.",
+          "url": "https://www.drlucindaberglund.com/",
+          "sponsored": false,
+          "regions": [
+            "parramatta_cumberland"
+          ]
+        },
+        {
+          "name": "Dr Odette McNeill",
+          "details": "Paediatric allergy specialist; confirm referral scope.",
+          "url": "https://www.allergynewcastle.com.au/about-us",
+          "sponsored": false,
+          "regions": [
+            "newcastle_lake_macquarie"
+          ]
+        },
+        {
+          "name": "Dr Kathryn Patchett",
+          "details": "Clinical immunology and allergy; adult and paediatric referrals. Confirm intake.",
+          "url": "https://www.allergynewcastle.com.au/dr-kathryn-patchett",
+          "sponsored": false,
+          "regions": [
+            "newcastle_lake_macquarie"
+          ]
+        },
+        {
+          "name": "Dr Jacqueline Loprete",
+          "details": "Clinical immunology and allergy; confirm referral availability.",
+          "url": "https://allergy.org.au/locate-a-specialist/nsw/dr-jacqueline-loprete-2/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
+        },
+        {
+          "name": "Dr Shankar Anand",
+          "details": "Paediatric allergist and immunologist; allergic rhinitis and eczema.",
+          "url": "https://ishc.org.au/our-people/dr-shankar-anand/",
+          "sponsored": false,
+          "regions": [
+            "wollongong_dapto"
+          ]
+        },
+        {
+          "name": "Dr Amruta Trivedi",
+          "details": "Clinical allergy and immunology; confirm intake.",
+          "url": "https://allergy.org.au/locate-a-specialist/nsw/dr-amruta-trivedi-2/",
+          "sponsored": false,
+          "regions": [
+            "dubbo"
+          ]
+        },
+        {
+          "name": "Dr Peter Bradhurst",
+          "details": "Allergy specialist; confirm intake and scope.",
+          "url": "https://allergy.org.au/locate-a-specialist/nsw/dr-peter-bradhurst-3/",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
           ]
         }
       ],
