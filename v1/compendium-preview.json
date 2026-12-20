@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "c88371a75706",
-  "updatedAt": "2026-12-20T08:08:30Z",
+  "version": "a92d6b0d2850",
+  "updatedAt": "2026-12-20T08:24:15Z",
   "topics": [
     {
       "id": "atrial_fibrillation",
@@ -13538,6 +13538,36 @@
       "topics": [
         "chlamydia",
         "gonorrhoea"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert Education",
+      "details": "Search HealthCert Education by topic",
+      "url": "https://www.healthcert.com/courses/search-results?pathway=&q=&type=courses",
+      "searchUrl": "https://www.healthcert.com/courses/search-results?pathway=&q={topic}&type=courses",
+      "topics": [
+        "hyperlipidaemia",
+        "hypertension",
+        "otitis_media",
+        "copd",
+        "uti",
+        "adhd",
+        "chest_pain",
+        "constipation",
+        "headache",
+        "iron_deficiency",
+        "migraine",
+        "chlamydia",
+        "gonorrhoea",
+        "upper_respiratory_tract_infection",
+        "immunisation",
+        "periorbital_cellulitis",
+        "menopause",
+        "allergic_rhinitis"
       ],
       "regions": [
         "national"
