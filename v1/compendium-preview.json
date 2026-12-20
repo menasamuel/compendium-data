@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "a4a67f4b03e1",
-  "updatedAt": "2026-12-20T08:03:36Z",
+  "version": "c88371a75706",
+  "updatedAt": "2026-12-20T08:08:30Z",
   "topics": [
     {
       "id": "atrial_fibrillation",
@@ -12919,17 +12919,6 @@
   ],
   "cpd": [
     {
-      "name": "RACGP",
-      "details": "Search RACGP by topic",
-      "url": "https://www.racgp.org.au/racgp-digital-events-calendar/home",
-      "searchUrl": "https://www.racgp.org.au/racgp-digital-events-calendar/search-events?searchmode=anyword&searchtext={topic}",
-      "topics": [],
-      "regions": [
-        "national"
-      ],
-      "sponsored": false
-    },
-    {
       "name": "ASHM – Clinical Foundations of Sexual Health",
       "details": "Free, on-demand RACGP-approved course covering chlamydia, gonorrhoea, STI testing and contact tracing. 1 CPD hour.",
       "url": "https://ashm.org.au/education/sexual-health-fundamentals/",
@@ -13550,6 +13539,17 @@
         "chlamydia",
         "gonorrhoea"
       ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "RACGP",
+      "details": "Search RACGP by topic",
+      "url": "https://www.racgp.org.au/racgp-digital-events-calendar/home",
+      "searchUrl": "https://www.racgp.org.au/racgp-digital-events-calendar/search-events?searchmode=anyword&searchtext={topic}",
+      "topics": [],
       "regions": [
         "national"
       ],
