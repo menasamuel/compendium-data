@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "a92d6b0d2850",
-  "updatedAt": "2026-12-20T08:24:15Z",
+  "version": "a90c8268716b",
+  "updatedAt": "2026-12-21T09:43:25Z",
   "topics": [
     {
       "id": "atrial_fibrillation",
@@ -669,6 +669,15 @@
           "regions": [
             "eurobodalla_bega_valley"
           ]
+        },
+        {
+          "name": "Shellharbour Hospital – Cardiology",
+          "details": "Cardiology outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.islhd.health.nsw.gov.au/hospitals/shellharbour-hospital",
+          "sponsored": false,
+          "regions": [
+            "shellharbour_kiama"
+          ]
         }
       ],
       "cpd": [],
@@ -1058,6 +1067,169 @@
           "sponsored": false,
           "regions": [
             "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Jeremy Hoang",
+          "details": "Endocrinologist, Hornsby Medical Specialists.",
+          "url": "https://www.hmeds.com.au/",
+          "sponsored": false,
+          "regions": [
+            "upper_north_shore"
+          ]
+        },
+        {
+          "name": "Dr Sarina Lim",
+          "details": "Endocrinologist, Hornsby.",
+          "url": "https://www.sah.org.au/sarinalim",
+          "sponsored": false,
+          "regions": [
+            "upper_north_shore"
+          ]
+        },
+        {
+          "name": "Northern Beaches Hospital – Endocrinology",
+          "details": "Endocrinology service; check referral criteria.",
+          "url": "https://www.nslhd.health.nsw.gov.au/Services/Pages/Endocrinology%20Northern%20Beaches%20Hospital.aspx",
+          "sponsored": false,
+          "regions": [
+            "northern_beaches"
+          ]
+        },
+        {
+          "name": "Dr Lorraine Pereira",
+          "details": "Endocrinologist, Ryde Endocrinology; patients aged 16 and over.",
+          "url": "https://rydeendocrinology.com.au/team/dr-lorraine-pereira/",
+          "sponsored": false,
+          "regions": [
+            "ryde_epping"
+          ]
+        },
+        {
+          "name": "A/Prof Ken Ho",
+          "details": "Endocrinologist, Ryde Endocrinology; patients aged 16 and over.",
+          "url": "https://rydeendocrinology.com.au/ryde-endocrinology-doctors/",
+          "sponsored": false,
+          "regions": [
+            "ryde_epping"
+          ]
+        },
+        {
+          "name": "Dr Suja Padmanabhan",
+          "details": "Endocrinologist, Parramatta and Westmead.",
+          "url": "https://www.drsujapadmanabhan.com.au/",
+          "sponsored": false,
+          "regions": [
+            "parramatta_cumberland"
+          ]
+        },
+        {
+          "name": "Dr Divya Namboodiri",
+          "details": "Endocrinologist, Westmead Specialists.",
+          "url": "https://www.westmeadspecialists.com.au/dr-divya-namboodiri/",
+          "sponsored": false,
+          "regions": [
+            "parramatta_cumberland"
+          ]
+        },
+        {
+          "name": "Dr Ahmed Hussein",
+          "details": "Endocrinologist; consulting location in Windsor. Confirm appointment availability.",
+          "url": "https://specialists.healthscope.com.au/specialist/ahmed-hussein",
+          "sponsored": false,
+          "regions": [
+            "hawkesbury_windsor"
+          ]
+        },
+        {
+          "name": "Blue Mountains Hospital – Diabetes and Endocrine Clinic",
+          "details": "Diabetes and general endocrinology outpatient clinic, Katoomba; referral required.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/nsw-health/service-directory/endocrinology-outpatient-bm",
+          "sponsored": false,
+          "regions": [
+            "blue_mountains"
+          ]
+        },
+        {
+          "name": "Dr Carol Ting",
+          "details": "Endocrinologist, Fairfield Central Medical Centre; adult endocrine and bone disorders.",
+          "url": "https://fairfieldcentralmedical.com.au/specialists/",
+          "sponsored": false,
+          "regions": [
+            "fairfield"
+          ]
+        },
+        {
+          "name": "Dr Ushank Ranasinghe",
+          "details": "Endocrinologist, Maitland Private Hospital; confirm outpatient appointment availability.",
+          "url": "https://maitlandprivatehospital.com.au/specialists/dr-ushank-ranasinghe",
+          "sponsored": false,
+          "regions": [
+            "maitland_lower_hunter"
+          ]
+        },
+        {
+          "name": "Dr Katrin Kosbab-Jackson",
+          "details": "Endocrinologist, Bowral Medical Hub.",
+          "url": "https://www.bupa.com.au/medical/practitioner/dr-katrin-kosbab-jackson",
+          "sponsored": false,
+          "regions": [
+            "southern_highlands"
+          ]
+        },
+        {
+          "name": "Dr Nihal Nanda",
+          "details": "Specialist physician, Armidale Specialist Centre; diabetes and endocrine care. Outreach in Inverell and Tenterfield; confirm availability.",
+          "url": "https://armidalesc.com.au/team/dr-nihal-nanda/",
+          "sponsored": false,
+          "regions": [
+            "armidale",
+            "inverell_tenterfield"
+          ]
+        },
+        {
+          "name": "Dr Yash Gaddi",
+          "details": "General medicine physician with postgraduate training in diabetes and endocrinology, Armidale; confirm referral scope.",
+          "url": "https://www.armidaleprivate.com.au/Our-Doctors/Specialists/armidale-private-hospital/general-medicine/103527/dr-yash-gaddi",
+          "sponsored": false,
+          "regions": [
+            "armidale"
+          ]
+        },
+        {
+          "name": "Shellharbour Hospital – Diabetes",
+          "details": "Diabetes outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.islhd.health.nsw.gov.au/hospitals/shellharbour-hospital",
+          "sponsored": false,
+          "regions": [
+            "shellharbour_kiama"
+          ]
+        },
+        {
+          "name": "Orange Health Service – Endocrinology",
+          "details": "Endocrinology outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wnswlhd/services/electronic-referrals",
+          "sponsored": false,
+          "regions": [
+            "lachlan_orange"
+          ]
+        },
+        {
+          "name": "Bathurst Health Service – Endocrinology",
+          "details": "Endocrinology outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wnswlhd/services/electronic-referrals",
+          "sponsored": false,
+          "regions": [
+            "bathurst_lithgow_mudgee"
+          ]
+        },
+        {
+          "name": "Albury Specialist Medical Clinic – Endocrinology",
+          "details": "Endocrinology outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.awh.org.au/service/specialist-clinics/",
+          "sponsored": false,
+          "regions": [
+            "albury_upper_murray"
           ]
         }
       ],
@@ -2611,6 +2783,24 @@
           "regions": [
             "eurobodalla_bega_valley"
           ]
+        },
+        {
+          "name": "A/Prof Amanda Wang",
+          "details": "Nephrologist, Ryde Endocrinology; patients aged 16 and over.",
+          "url": "https://rydeendocrinology.com.au/ryde-endocrinology-doctors/",
+          "sponsored": false,
+          "regions": [
+            "ryde_epping"
+          ]
+        },
+        {
+          "name": "Shellharbour Hospital – Cardiology",
+          "details": "Cardiology outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.islhd.health.nsw.gov.au/hospitals/shellharbour-hospital",
+          "sponsored": false,
+          "regions": [
+            "shellharbour_kiama"
+          ]
         }
       ],
       "cpd": [],
@@ -3026,6 +3216,105 @@
           "sponsored": false,
           "regions": [
             "st_george"
+          ]
+        },
+        {
+          "name": "Dr Girish Patel",
+          "details": "Respiratory and sleep physician, Hills Specialist Group, Bella Vista.",
+          "url": "https://hsgsydney.com.au/our-team",
+          "sponsored": false,
+          "regions": [
+            "hills_district"
+          ]
+        },
+        {
+          "name": "Dr Yoon Mei Ho",
+          "details": "Paediatrician, Fairfield Central Medical Centre; childhood asthma, eczema and allergies.",
+          "url": "https://fairfieldcentralmedical.com.au/specialists/",
+          "sponsored": false,
+          "regions": [
+            "fairfield"
+          ]
+        },
+        {
+          "name": "Dr Anthony Johnson",
+          "details": "Respiratory and sleep physician, Liverpool.",
+          "url": "https://www.anthonyjohnson.com.au/",
+          "sponsored": false,
+          "regions": [
+            "liverpool_green_valley"
+          ]
+        },
+        {
+          "name": "Dr Manasee Bidarkar",
+          "details": "General paediatrician, Narellan Central Medical Centre; non-emergency referrals for recurrent or complex childhood concerns.",
+          "url": "https://narellancentralmedicalcentre.com.au/public/index.php/team/dr-bidarkar",
+          "sponsored": false,
+          "regions": [
+            "camden_wollondilly"
+          ]
+        },
+        {
+          "name": "Dr Reka Sankar",
+          "details": "General paediatrician, LifeWise Maitland; non-emergency referrals for recurrent or complex childhood concerns.",
+          "url": "https://www.lifewise.com.au/reka",
+          "sponsored": false,
+          "regions": [
+            "maitland_lower_hunter"
+          ]
+        },
+        {
+          "name": "Dr Irshad Ali",
+          "details": "Respiratory and sleep physician, Bowral.",
+          "url": "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-irshad-ali2/",
+          "sponsored": false,
+          "regions": [
+            "southern_highlands"
+          ]
+        },
+        {
+          "name": "Shellharbour Hospital – Respiratory",
+          "details": "Respiratory outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.islhd.health.nsw.gov.au/hospitals/shellharbour-hospital",
+          "sponsored": false,
+          "regions": [
+            "shellharbour_kiama"
+          ]
+        },
+        {
+          "name": "Orange Health Service – Respiratory",
+          "details": "Respiratory outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wnswlhd/services/electronic-referrals",
+          "sponsored": false,
+          "regions": [
+            "lachlan_orange"
+          ]
+        },
+        {
+          "name": "Bathurst Health Service – Respiratory",
+          "details": "Respiratory outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wnswlhd/services/electronic-referrals",
+          "sponsored": false,
+          "regions": [
+            "bathurst_lithgow_mudgee"
+          ]
+        },
+        {
+          "name": "Lismore Base Hospital – Respiratory",
+          "details": "Respiratory outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.integratedcare.nnswlhd.health.nsw.gov.au/hospitals/lismore-base-hospital/specialist-outpatient-clinic",
+          "sponsored": false,
+          "regions": [
+            "lismore_ballina_byron"
+          ]
+        },
+        {
+          "name": "Gosford and Wyong Hospitals – Respiratory",
+          "details": "Respiratory outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.cclhd.health.nsw.gov.au/services/outpatient-clinics/for-gps/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
           ]
         }
       ],
@@ -4003,6 +4292,42 @@
           "regions": [
             "central_coast"
           ]
+        },
+        {
+          "name": "Dr Manasee Bidarkar",
+          "details": "General paediatrician, Narellan Central Medical Centre; non-emergency referrals for recurrent or complex childhood concerns.",
+          "url": "https://narellancentralmedicalcentre.com.au/public/index.php/team/dr-bidarkar",
+          "sponsored": false,
+          "regions": [
+            "camden_wollondilly"
+          ]
+        },
+        {
+          "name": "Dr Reka Sankar",
+          "details": "General paediatrician, LifeWise Maitland; non-emergency referrals for recurrent or complex childhood concerns.",
+          "url": "https://www.lifewise.com.au/reka",
+          "sponsored": false,
+          "regions": [
+            "maitland_lower_hunter"
+          ]
+        },
+        {
+          "name": "Royal North Shore Hospital – ENT Clinic",
+          "details": "Ear, nose and throat outpatient service; check referral criteria.",
+          "url": "https://www.nslhd.health.nsw.gov.au/Services/Pages/ENTClinic-RNS.aspx",
+          "sponsored": false,
+          "regions": [
+            "lower_north_shore"
+          ]
+        },
+        {
+          "name": "Lismore Base Hospital – ENT",
+          "details": "ENT outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.integratedcare.nnswlhd.health.nsw.gov.au/hospitals/lismore-base-hospital/specialist-outpatient-clinic",
+          "sponsored": false,
+          "regions": [
+            "lismore_ballina_byron"
+          ]
         }
       ],
       "cpd": [],
@@ -4359,6 +4684,78 @@
             "campbelltown",
             "wollongong_dapto"
           ]
+        },
+        {
+          "name": "Dr Girish Patel",
+          "details": "Respiratory and sleep physician, Hills Specialist Group, Bella Vista.",
+          "url": "https://hsgsydney.com.au/our-team",
+          "sponsored": false,
+          "regions": [
+            "hills_district"
+          ]
+        },
+        {
+          "name": "Dr Anthony Johnson",
+          "details": "Respiratory and sleep physician, Liverpool.",
+          "url": "https://www.anthonyjohnson.com.au/",
+          "sponsored": false,
+          "regions": [
+            "liverpool_green_valley"
+          ]
+        },
+        {
+          "name": "Dr Irshad Ali",
+          "details": "Respiratory and sleep physician, Bowral.",
+          "url": "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-irshad-ali2/",
+          "sponsored": false,
+          "regions": [
+            "southern_highlands"
+          ]
+        },
+        {
+          "name": "Shellharbour Hospital – Respiratory",
+          "details": "Respiratory outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.islhd.health.nsw.gov.au/hospitals/shellharbour-hospital",
+          "sponsored": false,
+          "regions": [
+            "shellharbour_kiama"
+          ]
+        },
+        {
+          "name": "Orange Health Service – Respiratory",
+          "details": "Respiratory outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wnswlhd/services/electronic-referrals",
+          "sponsored": false,
+          "regions": [
+            "lachlan_orange"
+          ]
+        },
+        {
+          "name": "Bathurst Health Service – Respiratory",
+          "details": "Respiratory outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wnswlhd/services/electronic-referrals",
+          "sponsored": false,
+          "regions": [
+            "bathurst_lithgow_mudgee"
+          ]
+        },
+        {
+          "name": "Lismore Base Hospital – Respiratory",
+          "details": "Respiratory outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.integratedcare.nnswlhd.health.nsw.gov.au/hospitals/lismore-base-hospital/specialist-outpatient-clinic",
+          "sponsored": false,
+          "regions": [
+            "lismore_ballina_byron"
+          ]
+        },
+        {
+          "name": "Gosford and Wyong Hospitals – Respiratory",
+          "details": "Respiratory outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.cclhd.health.nsw.gov.au/services/outpatient-clinics/for-gps/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
         }
       ],
       "cpd": [],
@@ -4638,6 +5035,15 @@
           "sponsored": false,
           "regions": [
             "eastern_suburbs"
+          ]
+        },
+        {
+          "name": "Dr Jenny Young",
+          "details": "Adult psychiatrist, Maitland Private Hospital; mood and anxiety disorders.",
+          "url": "https://maitlandprivatehospital.com.au/specialists/dr-jenny-young",
+          "sponsored": false,
+          "regions": [
+            "maitland_lower_hunter"
           ]
         }
       ],
@@ -5284,6 +5690,42 @@
           "regions": [
             "wollongong_dapto"
           ]
+        },
+        {
+          "name": "Dr Yoon Mei Ho",
+          "details": "Paediatrician, Fairfield Central Medical Centre; childhood asthma, eczema and allergies.",
+          "url": "https://fairfieldcentralmedical.com.au/specialists/",
+          "sponsored": false,
+          "regions": [
+            "fairfield"
+          ]
+        },
+        {
+          "name": "Dr Manasee Bidarkar",
+          "details": "General paediatrician, Narellan Central Medical Centre; non-emergency referrals for recurrent or complex childhood concerns.",
+          "url": "https://narellancentralmedicalcentre.com.au/public/index.php/team/dr-bidarkar",
+          "sponsored": false,
+          "regions": [
+            "camden_wollondilly"
+          ]
+        },
+        {
+          "name": "Dr Reka Sankar",
+          "details": "General paediatrician, LifeWise Maitland; non-emergency referrals for recurrent or complex childhood concerns.",
+          "url": "https://www.lifewise.com.au/reka",
+          "sponsored": false,
+          "regions": [
+            "maitland_lower_hunter"
+          ]
+        },
+        {
+          "name": "Royal North Shore Hospital – Dermatology",
+          "details": "Dermatology outpatient clinic; check referral criteria.",
+          "url": "https://www.nslhd.health.nsw.gov.au/Services/Pages/derma-RNS.aspx",
+          "sponsored": false,
+          "regions": [
+            "lower_north_shore"
+          ]
         }
       ],
       "cpd": [],
@@ -5566,6 +6008,151 @@
           "sponsored": false,
           "regions": [
             "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Jeremy Hoang",
+          "details": "Endocrinologist, Hornsby Medical Specialists.",
+          "url": "https://www.hmeds.com.au/",
+          "sponsored": false,
+          "regions": [
+            "upper_north_shore"
+          ]
+        },
+        {
+          "name": "Dr Sarina Lim",
+          "details": "Endocrinologist, Hornsby.",
+          "url": "https://www.sah.org.au/sarinalim",
+          "sponsored": false,
+          "regions": [
+            "upper_north_shore"
+          ]
+        },
+        {
+          "name": "Northern Beaches Hospital – Endocrinology",
+          "details": "Endocrinology service; check referral criteria.",
+          "url": "https://www.nslhd.health.nsw.gov.au/Services/Pages/Endocrinology%20Northern%20Beaches%20Hospital.aspx",
+          "sponsored": false,
+          "regions": [
+            "northern_beaches"
+          ]
+        },
+        {
+          "name": "Dr Lorraine Pereira",
+          "details": "Endocrinologist, Ryde Endocrinology; patients aged 16 and over.",
+          "url": "https://rydeendocrinology.com.au/team/dr-lorraine-pereira/",
+          "sponsored": false,
+          "regions": [
+            "ryde_epping"
+          ]
+        },
+        {
+          "name": "Dr Suja Padmanabhan",
+          "details": "Endocrinologist, Parramatta and Westmead.",
+          "url": "https://www.drsujapadmanabhan.com.au/",
+          "sponsored": false,
+          "regions": [
+            "parramatta_cumberland"
+          ]
+        },
+        {
+          "name": "Dr Divya Namboodiri",
+          "details": "Endocrinologist, Westmead Specialists.",
+          "url": "https://www.westmeadspecialists.com.au/dr-divya-namboodiri/",
+          "sponsored": false,
+          "regions": [
+            "parramatta_cumberland"
+          ]
+        },
+        {
+          "name": "Dr Ahmed Hussein",
+          "details": "Endocrinologist; consulting location in Windsor. Confirm appointment availability.",
+          "url": "https://specialists.healthscope.com.au/specialist/ahmed-hussein",
+          "sponsored": false,
+          "regions": [
+            "hawkesbury_windsor"
+          ]
+        },
+        {
+          "name": "Blue Mountains Hospital – Diabetes and Endocrine Clinic",
+          "details": "Diabetes and general endocrinology outpatient clinic, Katoomba; referral required.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/nsw-health/service-directory/endocrinology-outpatient-bm",
+          "sponsored": false,
+          "regions": [
+            "blue_mountains"
+          ]
+        },
+        {
+          "name": "Dr Carol Ting",
+          "details": "Endocrinologist, Fairfield Central Medical Centre; adult endocrine and bone disorders.",
+          "url": "https://fairfieldcentralmedical.com.au/specialists/",
+          "sponsored": false,
+          "regions": [
+            "fairfield"
+          ]
+        },
+        {
+          "name": "Dr Ushank Ranasinghe",
+          "details": "Endocrinologist, Maitland Private Hospital; confirm outpatient appointment availability.",
+          "url": "https://maitlandprivatehospital.com.au/specialists/dr-ushank-ranasinghe",
+          "sponsored": false,
+          "regions": [
+            "maitland_lower_hunter"
+          ]
+        },
+        {
+          "name": "Dr Katrin Kosbab-Jackson",
+          "details": "Endocrinologist, Bowral Medical Hub.",
+          "url": "https://www.bupa.com.au/medical/practitioner/dr-katrin-kosbab-jackson",
+          "sponsored": false,
+          "regions": [
+            "southern_highlands"
+          ]
+        },
+        {
+          "name": "Dr Nihal Nanda",
+          "details": "Specialist physician, Armidale Specialist Centre; diabetes and endocrine care. Outreach in Inverell and Tenterfield; confirm availability.",
+          "url": "https://armidalesc.com.au/team/dr-nihal-nanda/",
+          "sponsored": false,
+          "regions": [
+            "armidale",
+            "inverell_tenterfield"
+          ]
+        },
+        {
+          "name": "Dr Yash Gaddi",
+          "details": "General medicine physician with postgraduate training in diabetes and endocrinology, Armidale; confirm referral scope.",
+          "url": "https://www.armidaleprivate.com.au/Our-Doctors/Specialists/armidale-private-hospital/general-medicine/103527/dr-yash-gaddi",
+          "sponsored": false,
+          "regions": [
+            "armidale"
+          ]
+        },
+        {
+          "name": "Orange Health Service – Endocrinology",
+          "details": "Endocrinology outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wnswlhd/services/electronic-referrals",
+          "sponsored": false,
+          "regions": [
+            "lachlan_orange"
+          ]
+        },
+        {
+          "name": "Bathurst Health Service – Endocrinology",
+          "details": "Endocrinology outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wnswlhd/services/electronic-referrals",
+          "sponsored": false,
+          "regions": [
+            "bathurst_lithgow_mudgee"
+          ]
+        },
+        {
+          "name": "Albury Specialist Medical Clinic – Endocrinology",
+          "details": "Endocrinology outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.awh.org.au/service/specialist-clinics/",
+          "sponsored": false,
+          "regions": [
+            "albury_upper_murray"
           ]
         }
       ],
@@ -6102,6 +6689,15 @@
           "sponsored": false,
           "regions": [
             "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Royal North Shore Hospital – Dermatology",
+          "details": "Dermatology outpatient clinic; check referral criteria.",
+          "url": "https://www.nslhd.health.nsw.gov.au/Services/Pages/derma-RNS.aspx",
+          "sponsored": false,
+          "regions": [
+            "lower_north_shore"
           ]
         }
       ],
@@ -7520,6 +8116,15 @@
           "regions": [
             "eurobodalla_bega_valley"
           ]
+        },
+        {
+          "name": "Shellharbour Hospital – Cardiology",
+          "details": "Cardiology outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.islhd.health.nsw.gov.au/hospitals/shellharbour-hospital",
+          "sponsored": false,
+          "regions": [
+            "shellharbour_kiama"
+          ]
         }
       ],
       "cpd": [],
@@ -7774,6 +8379,51 @@
           "sponsored": false,
           "regions": [
             "port_stephens"
+          ]
+        },
+        {
+          "name": "A/Prof Amanda Wang",
+          "details": "Nephrologist, Ryde Endocrinology; patients aged 16 and over.",
+          "url": "https://rydeendocrinology.com.au/ryde-endocrinology-doctors/",
+          "sponsored": false,
+          "regions": [
+            "ryde_epping"
+          ]
+        },
+        {
+          "name": "Shellharbour Hospital – Renal",
+          "details": "Renal outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.islhd.health.nsw.gov.au/hospitals/shellharbour-hospital",
+          "sponsored": false,
+          "regions": [
+            "shellharbour_kiama"
+          ]
+        },
+        {
+          "name": "Dubbo Health Service – Nephrology",
+          "details": "Nephrology outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wnswlhd/services/electronic-referrals",
+          "sponsored": false,
+          "regions": [
+            "dubbo"
+          ]
+        },
+        {
+          "name": "Orange Health Service – Nephrology",
+          "details": "Nephrology outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wnswlhd/services/electronic-referrals",
+          "sponsored": false,
+          "regions": [
+            "lachlan_orange"
+          ]
+        },
+        {
+          "name": "Bathurst Health Service – Nephrology",
+          "details": "Nephrology outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wnswlhd/services/electronic-referrals",
+          "sponsored": false,
+          "regions": [
+            "bathurst_lithgow_mudgee"
           ]
         }
       ],
@@ -8183,6 +8833,51 @@
           "regions": [
             "sutherland_shire"
           ]
+        },
+        {
+          "name": "Dr John Lee",
+          "details": "Gastroenterologist, Fairfield Central Medical Centre.",
+          "url": "https://fairfieldcentralmedical.com.au/specialists/",
+          "sponsored": false,
+          "regions": [
+            "fairfield"
+          ]
+        },
+        {
+          "name": "Dr Manasee Bidarkar",
+          "details": "General paediatrician, Narellan Central Medical Centre; non-emergency referrals for recurrent or complex childhood concerns.",
+          "url": "https://narellancentralmedicalcentre.com.au/public/index.php/team/dr-bidarkar",
+          "sponsored": false,
+          "regions": [
+            "camden_wollondilly"
+          ]
+        },
+        {
+          "name": "Dr Reka Sankar",
+          "details": "General paediatrician, LifeWise Maitland; non-emergency referrals for recurrent or complex childhood concerns.",
+          "url": "https://www.lifewise.com.au/reka",
+          "sponsored": false,
+          "regions": [
+            "maitland_lower_hunter"
+          ]
+        },
+        {
+          "name": "Dubbo Health Service – Gastroenterology",
+          "details": "Gastroenterology outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wnswlhd/services/electronic-referrals",
+          "sponsored": false,
+          "regions": [
+            "dubbo"
+          ]
+        },
+        {
+          "name": "Lismore Base Hospital – Gastroenterology",
+          "details": "Gastroenterology outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.integratedcare.nnswlhd.health.nsw.gov.au/hospitals/lismore-base-hospital/specialist-outpatient-clinic",
+          "sponsored": false,
+          "regions": [
+            "lismore_ballina_byron"
+          ]
         }
       ],
       "cpd": [],
@@ -8357,6 +9052,15 @@
           "sponsored": false,
           "regions": [
             "eastern_suburbs"
+          ]
+        },
+        {
+          "name": "Dr Jenny Young",
+          "details": "Adult psychiatrist, Maitland Private Hospital; mood and anxiety disorders.",
+          "url": "https://maitlandprivatehospital.com.au/specialists/dr-jenny-young",
+          "sponsored": false,
+          "regions": [
+            "maitland_lower_hunter"
           ]
         }
       ],
@@ -8754,6 +9458,33 @@
           "regions": [
             "sutherland_shire"
           ]
+        },
+        {
+          "name": "Dr John Lee",
+          "details": "Gastroenterologist, Fairfield Central Medical Centre.",
+          "url": "https://fairfieldcentralmedical.com.au/specialists/",
+          "sponsored": false,
+          "regions": [
+            "fairfield"
+          ]
+        },
+        {
+          "name": "Dubbo Health Service – Gastroenterology",
+          "details": "Gastroenterology outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wnswlhd/services/electronic-referrals",
+          "sponsored": false,
+          "regions": [
+            "dubbo"
+          ]
+        },
+        {
+          "name": "Lismore Base Hospital – Gastroenterology",
+          "details": "Gastroenterology outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.integratedcare.nnswlhd.health.nsw.gov.au/hospitals/lismore-base-hospital/specialist-outpatient-clinic",
+          "sponsored": false,
+          "regions": [
+            "lismore_ballina_byron"
+          ]
         }
       ],
       "cpd": [],
@@ -8909,6 +9640,42 @@
           "sponsored": false,
           "regions": [
             "port_macquarie_kempsey"
+          ]
+        },
+        {
+          "name": "Dr Nick Benton",
+          "details": "Rheumatologist, Beaches Rheumatology, Frenchs Forest; gout.",
+          "url": "https://www.beachesrheumatology.com/our-specialists",
+          "sponsored": false,
+          "regions": [
+            "northern_beaches"
+          ]
+        },
+        {
+          "name": "Dr Tim Lu",
+          "details": "Rheumatologist, Beaches Rheumatology, Frenchs Forest; osteoporosis.",
+          "url": "https://www.beachesrheumatology.com/our-specialists",
+          "sponsored": false,
+          "regions": [
+            "northern_beaches"
+          ]
+        },
+        {
+          "name": "Orange Health Service – Rheumatology",
+          "details": "Rheumatology outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wnswlhd/services/electronic-referrals",
+          "sponsored": false,
+          "regions": [
+            "lachlan_orange"
+          ]
+        },
+        {
+          "name": "Bathurst Health Service – Rheumatology",
+          "details": "Rheumatology outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wnswlhd/services/electronic-referrals",
+          "sponsored": false,
+          "regions": [
+            "bathurst_lithgow_mudgee"
           ]
         }
       ],
@@ -9193,6 +9960,33 @@
           "sponsored": false,
           "regions": [
             "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Rami Haddad",
+          "details": "Neurologist, The Hills Neurology and Neuromuscular Clinic, Bella Vista; confirm headache referral scope.",
+          "url": "https://hillsneurology.com.au/",
+          "sponsored": false,
+          "regions": [
+            "hills_district"
+          ]
+        },
+        {
+          "name": "Royal North Shore Hospital – Headache Clinic",
+          "details": "Headache clinic, ambulatory care centre; check referral criteria.",
+          "url": "https://www.nslhd.health.nsw.gov.au/Services/Pages/RNSACC.aspx",
+          "sponsored": false,
+          "regions": [
+            "lower_north_shore"
+          ]
+        },
+        {
+          "name": "Gosford and Wyong Hospitals – Neurology",
+          "details": "Neurology outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.cclhd.health.nsw.gov.au/services/outpatient-clinics/for-gps/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
           ]
         }
       ],
@@ -9845,6 +10639,15 @@
           "regions": [
             "eurobodalla_bega_valley"
           ]
+        },
+        {
+          "name": "Shellharbour Hospital – Cardiology",
+          "details": "Cardiology outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.islhd.health.nsw.gov.au/hospitals/shellharbour-hospital",
+          "sponsored": false,
+          "regions": [
+            "shellharbour_kiama"
+          ]
         }
       ],
       "cpd": [],
@@ -10065,6 +10868,42 @@
           "regions": [
             "port_stephens"
           ]
+        },
+        {
+          "name": "Dubbo Health Service – Haematology",
+          "details": "Haematology outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wnswlhd/services/electronic-referrals",
+          "sponsored": false,
+          "regions": [
+            "dubbo"
+          ]
+        },
+        {
+          "name": "Dubbo Health Service – Gastroenterology",
+          "details": "Gastroenterology outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wnswlhd/services/electronic-referrals",
+          "sponsored": false,
+          "regions": [
+            "dubbo"
+          ]
+        },
+        {
+          "name": "Orange Health Service – Haematology",
+          "details": "Haematology outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wnswlhd/services/electronic-referrals",
+          "sponsored": false,
+          "regions": [
+            "lachlan_orange"
+          ]
+        },
+        {
+          "name": "Bathurst Health Service – Haematology",
+          "details": "Haematology outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wnswlhd/services/electronic-referrals",
+          "sponsored": false,
+          "regions": [
+            "bathurst_lithgow_mudgee"
+          ]
         }
       ],
       "cpd": [],
@@ -10230,6 +11069,15 @@
           "sponsored": false,
           "regions": [
             "port_stephens"
+          ]
+        },
+        {
+          "name": "Orange Health Service – Pain",
+          "details": "Pain outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wnswlhd/services/electronic-referrals",
+          "sponsored": false,
+          "regions": [
+            "lachlan_orange"
           ]
         }
       ],
@@ -10514,6 +11362,33 @@
           "regions": [
             "tamworth_gunnedah"
           ]
+        },
+        {
+          "name": "Dr Rami Haddad",
+          "details": "Neurologist, The Hills Neurology and Neuromuscular Clinic, Bella Vista; confirm headache referral scope.",
+          "url": "https://hillsneurology.com.au/",
+          "sponsored": false,
+          "regions": [
+            "hills_district"
+          ]
+        },
+        {
+          "name": "Royal North Shore Hospital – Headache Clinic",
+          "details": "Headache clinic, ambulatory care centre; check referral criteria.",
+          "url": "https://www.nslhd.health.nsw.gov.au/Services/Pages/RNSACC.aspx",
+          "sponsored": false,
+          "regions": [
+            "lower_north_shore"
+          ]
+        },
+        {
+          "name": "Gosford and Wyong Hospitals – Neurology",
+          "details": "Neurology outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.cclhd.health.nsw.gov.au/services/outpatient-clinics/for-gps/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
         }
       ],
       "cpd": [],
@@ -10716,6 +11591,42 @@
           "regions": [
             "sutherland_shire"
           ]
+        },
+        {
+          "name": "Dubbo Health Service – Orthopaedics",
+          "details": "Orthopaedics outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wnswlhd/services/electronic-referrals",
+          "sponsored": false,
+          "regions": [
+            "dubbo"
+          ]
+        },
+        {
+          "name": "Lismore Base Hospital – Orthopaedics",
+          "details": "Orthopaedics outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.integratedcare.nnswlhd.health.nsw.gov.au/hospitals/lismore-base-hospital/specialist-outpatient-clinic",
+          "sponsored": false,
+          "regions": [
+            "lismore_ballina_byron"
+          ]
+        },
+        {
+          "name": "Albury Specialist Medical Clinic – Orthopaedics",
+          "details": "Orthopaedics outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.awh.org.au/service/specialist-clinics/",
+          "sponsored": false,
+          "regions": [
+            "albury_upper_murray"
+          ]
+        },
+        {
+          "name": "Gosford and Wyong Hospitals – Orthopaedics",
+          "details": "Orthopaedics outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.cclhd.health.nsw.gov.au/services/outpatient-clinics/for-gps/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
         }
       ],
       "cpd": [],
@@ -10880,6 +11791,60 @@
           "sponsored": false,
           "regions": [
             "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Tim Lu",
+          "details": "Rheumatologist, Beaches Rheumatology, Frenchs Forest; osteoporosis.",
+          "url": "https://www.beachesrheumatology.com/our-specialists",
+          "sponsored": false,
+          "regions": [
+            "northern_beaches"
+          ]
+        },
+        {
+          "name": "Dr Lorraine Pereira",
+          "details": "Endocrinologist, Ryde Endocrinology; patients aged 16 and over.",
+          "url": "https://rydeendocrinology.com.au/team/dr-lorraine-pereira/",
+          "sponsored": false,
+          "regions": [
+            "ryde_epping"
+          ]
+        },
+        {
+          "name": "Dr Ahmed Hussein",
+          "details": "Endocrinologist; consulting location in Windsor. Confirm appointment availability.",
+          "url": "https://specialists.healthscope.com.au/specialist/ahmed-hussein",
+          "sponsored": false,
+          "regions": [
+            "hawkesbury_windsor"
+          ]
+        },
+        {
+          "name": "Blue Mountains Hospital – Diabetes and Endocrine Clinic",
+          "details": "Diabetes and general endocrinology outpatient clinic, Katoomba; referral required.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/nsw-health/service-directory/endocrinology-outpatient-bm",
+          "sponsored": false,
+          "regions": [
+            "blue_mountains"
+          ]
+        },
+        {
+          "name": "Dr Carol Ting",
+          "details": "Endocrinologist, Fairfield Central Medical Centre; adult endocrine and bone disorders.",
+          "url": "https://fairfieldcentralmedical.com.au/specialists/",
+          "sponsored": false,
+          "regions": [
+            "fairfield"
+          ]
+        },
+        {
+          "name": "Dr Katrin Kosbab-Jackson",
+          "details": "Endocrinologist, Bowral Medical Hub.",
+          "url": "https://www.bupa.com.au/medical/practitioner/dr-katrin-kosbab-jackson",
+          "sponsored": false,
+          "regions": [
+            "southern_highlands"
           ]
         }
       ],
@@ -11117,6 +12082,201 @@
           "regions": [
             "sutherland_shire"
           ]
+        },
+        {
+          "name": "RPA Sexual Health Clinic",
+          "details": "Sexual health service: Camperdown. Check eligibility and appointment availability.",
+          "url": "https://slhd.health.nsw.gov.au/community-health/services/sexual-health",
+          "sponsored": false,
+          "regions": [
+            "inner_west"
+          ]
+        },
+        {
+          "name": "Clinic 16 – St Leonards",
+          "details": "Sexual health service: Royal North Shore Community Health Centre. Check eligibility and appointment availability.",
+          "url": "https://www.health.nsw.gov.au/sexualhealth/Pages/sexual-health-clinics.aspx",
+          "sponsored": false,
+          "regions": [
+            "lower_north_shore"
+          ]
+        },
+        {
+          "name": "Western Sydney Sexual Health Centre – Parramatta",
+          "details": "Sexual health service: Parramatta Health Service. Check eligibility and appointment availability.",
+          "url": "https://www.health.nsw.gov.au/sexualhealth/Pages/sexual-health-clinics.aspx",
+          "sponsored": false,
+          "regions": [
+            "parramatta_cumberland"
+          ]
+        },
+        {
+          "name": "Holden Street Clinic – Gosford",
+          "details": "Sexual health service: Gosford. Check eligibility and appointment availability.",
+          "url": "https://www.health.nsw.gov.au/sexualhealth/Pages/sexual-health-clinics.aspx",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
+        },
+        {
+          "name": "Illawarra Shoalhaven Sexual Health Clinic – Nowra",
+          "details": "Sexual health service: Shoalhaven District Memorial Hospital. Check eligibility and appointment availability.",
+          "url": "https://www.islhd.health.nsw.gov.au/services-clinics/sexual-health-nowra",
+          "sponsored": false,
+          "regions": [
+            "shoalhaven"
+          ]
+        },
+        {
+          "name": "Goulburn Sexual Health Service",
+          "details": "Sexual health service: Goulburn Community Health Centre. Check eligibility and appointment availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/snswlhd/our-services/sexual-health-services",
+          "sponsored": false,
+          "regions": [
+            "goulburn"
+          ]
+        },
+        {
+          "name": "Queanbeyan Sexual Health Service",
+          "details": "Sexual health service: Queanbeyan Community Health Centre. Check eligibility and appointment availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/snswlhd/our-services/sexual-health-services",
+          "sponsored": false,
+          "regions": [
+            "queanbeyan"
+          ]
+        },
+        {
+          "name": "Jindabyne Sexual Health Outreach Clinic",
+          "details": "Sexual health service: Jindabyne; outreach. Check eligibility and appointment availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/snswlhd/our-services/sexual-health-services",
+          "sponsored": false,
+          "regions": [
+            "snowy_mountains"
+          ]
+        },
+        {
+          "name": "Eurobodalla Sexual Health Service",
+          "details": "Sexual health service: Batemans Bay, Moruya and Narooma. Check eligibility and appointment availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/snswlhd/our-services/sexual-health-services",
+          "sponsored": false,
+          "regions": [
+            "eurobodalla_bega_valley"
+          ]
+        },
+        {
+          "name": "Bega Sexual Health and Hepatitis Service",
+          "details": "Sexual health service: South East Regional Hospital. Check eligibility and appointment availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/snswlhd/our-services/sexual-health-services",
+          "sponsored": false,
+          "regions": [
+            "eurobodalla_bega_valley"
+          ]
+        },
+        {
+          "name": "Orange Sexual Health Clinic",
+          "details": "Sexual health service: Orange and outreach in Bathurst, Condobolin, Cowra, Forbes and Parkes. Check eligibility and appointment availability.",
+          "url": "https://www.health.nsw.gov.au/sexualhealth/Pages/sexual-health-clinics.aspx",
+          "sponsored": false,
+          "regions": [
+            "lachlan_orange",
+            "bathurst_lithgow_mudgee"
+          ]
+        },
+        {
+          "name": "Dubbo Sexual Health",
+          "details": "Sexual health service: Dubbo, with outreach in Bourke, Cobar, Coonabarabran and Mudgee. Check eligibility and appointment availability.",
+          "url": "https://www.health.nsw.gov.au/sexualhealth/Pages/sexual-health-clinics.aspx",
+          "sponsored": false,
+          "regions": [
+            "dubbo",
+            "bourke_cobar_coonamble",
+            "bathurst_lithgow_mudgee"
+          ]
+        },
+        {
+          "name": "Clinic 9 – Broken Hill Sexual Health",
+          "details": "Sexual health service: Broken Hill and outreach including Buronga, Wilcannia, Dareton, Wentworth and Balranald. Check eligibility and appointment availability.",
+          "url": "https://www.health.nsw.gov.au/sexualhealth/Pages/sexual-health-clinics.aspx",
+          "sponsored": false,
+          "regions": [
+            "broken_hill_far_west",
+            "lower_murray"
+          ]
+        },
+        {
+          "name": "Griffith Sexual Health Service",
+          "details": "Sexual health service: Griffith Ambulatory Care Hub. Check eligibility and appointment availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/snswlhd/our-services/sexual-health-services",
+          "sponsored": false,
+          "regions": [
+            "griffith_western_riverina"
+          ]
+        },
+        {
+          "name": "Brookong Centre – Sexual Health Service",
+          "details": "Sexual health service: Wagga Wagga Base Hospital. Check eligibility and appointment availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/snswlhd/our-services/sexual-health-services",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Clinic 72 – Albury Sexual Health",
+          "details": "Sexual health service: Albury Community Health Service. Check eligibility and appointment availability.",
+          "url": "https://www.awh.org.au/services-departments/community-health-allied-health-dental-rehabilitation/community-health/albury-sexual-health-service-clinic-72",
+          "sponsored": false,
+          "regions": [
+            "albury_upper_murray"
+          ]
+        },
+        {
+          "name": "Clinic 468 – Tamworth",
+          "details": "Sexual health service: Tamworth. Check eligibility and appointment availability.",
+          "url": "https://hnesexualhealth.org.au/tamworth",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Taree Sexual Health Clinic",
+          "details": "Sexual health service: Taree Community Health Centre. Check eligibility and appointment availability.",
+          "url": "https://hnesexualhealth.org.au/taree",
+          "sponsored": false,
+          "regions": [
+            "taree_great_lakes"
+          ]
+        },
+        {
+          "name": "Clinic 33 – Mid North Coast Sexual Health",
+          "details": "Sexual health service: Port Macquarie, Kempsey, Coffs Harbour and Grafton. Check eligibility and appointment availability.",
+          "url": "https://mnclhd.health.nsw.gov.au/public-health/sexual-health-hiv-and-hepatitis/sexual-health-services/",
+          "sponsored": false,
+          "regions": [
+            "port_macquarie_kempsey",
+            "coffs_harbour",
+            "clarence_valley"
+          ]
+        },
+        {
+          "name": "Lismore Sexual Health Service",
+          "details": "Sexual health service: Lismore. Check eligibility and appointment availability.",
+          "url": "https://nnswlhd.health.nsw.gov.au/services/HIV-and-related-programs/sexual-health",
+          "sponsored": false,
+          "regions": [
+            "lismore_ballina_byron"
+          ]
+        },
+        {
+          "name": "Tweed Valley Sexual Health",
+          "details": "Sexual health service: Tweed Valley Hospital. Check eligibility and appointment availability.",
+          "url": "https://nnswlhd.health.nsw.gov.au/services/HIV-and-related-programs/sexual-health",
+          "sponsored": false,
+          "regions": [
+            "tweed_valley"
+          ]
         }
       ],
       "cpd": [],
@@ -11346,6 +12506,201 @@
           "sponsored": false,
           "regions": [
             "sutherland_shire"
+          ]
+        },
+        {
+          "name": "RPA Sexual Health Clinic",
+          "details": "Sexual health service: Camperdown. Check eligibility and appointment availability.",
+          "url": "https://slhd.health.nsw.gov.au/community-health/services/sexual-health",
+          "sponsored": false,
+          "regions": [
+            "inner_west"
+          ]
+        },
+        {
+          "name": "Clinic 16 – St Leonards",
+          "details": "Sexual health service: Royal North Shore Community Health Centre. Check eligibility and appointment availability.",
+          "url": "https://www.health.nsw.gov.au/sexualhealth/Pages/sexual-health-clinics.aspx",
+          "sponsored": false,
+          "regions": [
+            "lower_north_shore"
+          ]
+        },
+        {
+          "name": "Western Sydney Sexual Health Centre – Parramatta",
+          "details": "Sexual health service: Parramatta Health Service. Check eligibility and appointment availability.",
+          "url": "https://www.health.nsw.gov.au/sexualhealth/Pages/sexual-health-clinics.aspx",
+          "sponsored": false,
+          "regions": [
+            "parramatta_cumberland"
+          ]
+        },
+        {
+          "name": "Holden Street Clinic – Gosford",
+          "details": "Sexual health service: Gosford. Check eligibility and appointment availability.",
+          "url": "https://www.health.nsw.gov.au/sexualhealth/Pages/sexual-health-clinics.aspx",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
+        },
+        {
+          "name": "Illawarra Shoalhaven Sexual Health Clinic – Nowra",
+          "details": "Sexual health service: Shoalhaven District Memorial Hospital. Check eligibility and appointment availability.",
+          "url": "https://www.islhd.health.nsw.gov.au/services-clinics/sexual-health-nowra",
+          "sponsored": false,
+          "regions": [
+            "shoalhaven"
+          ]
+        },
+        {
+          "name": "Goulburn Sexual Health Service",
+          "details": "Sexual health service: Goulburn Community Health Centre. Check eligibility and appointment availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/snswlhd/our-services/sexual-health-services",
+          "sponsored": false,
+          "regions": [
+            "goulburn"
+          ]
+        },
+        {
+          "name": "Queanbeyan Sexual Health Service",
+          "details": "Sexual health service: Queanbeyan Community Health Centre. Check eligibility and appointment availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/snswlhd/our-services/sexual-health-services",
+          "sponsored": false,
+          "regions": [
+            "queanbeyan"
+          ]
+        },
+        {
+          "name": "Jindabyne Sexual Health Outreach Clinic",
+          "details": "Sexual health service: Jindabyne; outreach. Check eligibility and appointment availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/snswlhd/our-services/sexual-health-services",
+          "sponsored": false,
+          "regions": [
+            "snowy_mountains"
+          ]
+        },
+        {
+          "name": "Eurobodalla Sexual Health Service",
+          "details": "Sexual health service: Batemans Bay, Moruya and Narooma. Check eligibility and appointment availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/snswlhd/our-services/sexual-health-services",
+          "sponsored": false,
+          "regions": [
+            "eurobodalla_bega_valley"
+          ]
+        },
+        {
+          "name": "Bega Sexual Health and Hepatitis Service",
+          "details": "Sexual health service: South East Regional Hospital. Check eligibility and appointment availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/snswlhd/our-services/sexual-health-services",
+          "sponsored": false,
+          "regions": [
+            "eurobodalla_bega_valley"
+          ]
+        },
+        {
+          "name": "Orange Sexual Health Clinic",
+          "details": "Sexual health service: Orange and outreach in Bathurst, Condobolin, Cowra, Forbes and Parkes. Check eligibility and appointment availability.",
+          "url": "https://www.health.nsw.gov.au/sexualhealth/Pages/sexual-health-clinics.aspx",
+          "sponsored": false,
+          "regions": [
+            "lachlan_orange",
+            "bathurst_lithgow_mudgee"
+          ]
+        },
+        {
+          "name": "Dubbo Sexual Health",
+          "details": "Sexual health service: Dubbo, with outreach in Bourke, Cobar, Coonabarabran and Mudgee. Check eligibility and appointment availability.",
+          "url": "https://www.health.nsw.gov.au/sexualhealth/Pages/sexual-health-clinics.aspx",
+          "sponsored": false,
+          "regions": [
+            "dubbo",
+            "bourke_cobar_coonamble",
+            "bathurst_lithgow_mudgee"
+          ]
+        },
+        {
+          "name": "Clinic 9 – Broken Hill Sexual Health",
+          "details": "Sexual health service: Broken Hill and outreach including Buronga, Wilcannia, Dareton, Wentworth and Balranald. Check eligibility and appointment availability.",
+          "url": "https://www.health.nsw.gov.au/sexualhealth/Pages/sexual-health-clinics.aspx",
+          "sponsored": false,
+          "regions": [
+            "broken_hill_far_west",
+            "lower_murray"
+          ]
+        },
+        {
+          "name": "Griffith Sexual Health Service",
+          "details": "Sexual health service: Griffith Ambulatory Care Hub. Check eligibility and appointment availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/snswlhd/our-services/sexual-health-services",
+          "sponsored": false,
+          "regions": [
+            "griffith_western_riverina"
+          ]
+        },
+        {
+          "name": "Brookong Centre – Sexual Health Service",
+          "details": "Sexual health service: Wagga Wagga Base Hospital. Check eligibility and appointment availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/snswlhd/our-services/sexual-health-services",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Clinic 72 – Albury Sexual Health",
+          "details": "Sexual health service: Albury Community Health Service. Check eligibility and appointment availability.",
+          "url": "https://www.awh.org.au/services-departments/community-health-allied-health-dental-rehabilitation/community-health/albury-sexual-health-service-clinic-72",
+          "sponsored": false,
+          "regions": [
+            "albury_upper_murray"
+          ]
+        },
+        {
+          "name": "Clinic 468 – Tamworth",
+          "details": "Sexual health service: Tamworth. Check eligibility and appointment availability.",
+          "url": "https://hnesexualhealth.org.au/tamworth",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Taree Sexual Health Clinic",
+          "details": "Sexual health service: Taree Community Health Centre. Check eligibility and appointment availability.",
+          "url": "https://hnesexualhealth.org.au/taree",
+          "sponsored": false,
+          "regions": [
+            "taree_great_lakes"
+          ]
+        },
+        {
+          "name": "Clinic 33 – Mid North Coast Sexual Health",
+          "details": "Sexual health service: Port Macquarie, Kempsey, Coffs Harbour and Grafton. Check eligibility and appointment availability.",
+          "url": "https://mnclhd.health.nsw.gov.au/public-health/sexual-health-hiv-and-hepatitis/sexual-health-services/",
+          "sponsored": false,
+          "regions": [
+            "port_macquarie_kempsey",
+            "coffs_harbour",
+            "clarence_valley"
+          ]
+        },
+        {
+          "name": "Lismore Sexual Health Service",
+          "details": "Sexual health service: Lismore. Check eligibility and appointment availability.",
+          "url": "https://nnswlhd.health.nsw.gov.au/services/HIV-and-related-programs/sexual-health",
+          "sponsored": false,
+          "regions": [
+            "lismore_ballina_byron"
+          ]
+        },
+        {
+          "name": "Tweed Valley Sexual Health",
+          "details": "Sexual health service: Tweed Valley Hospital. Check eligibility and appointment availability.",
+          "url": "https://nnswlhd.health.nsw.gov.au/services/HIV-and-related-programs/sexual-health",
+          "sponsored": false,
+          "regions": [
+            "tweed_valley"
           ]
         }
       ],
@@ -11582,6 +12937,15 @@
           "regions": [
             "eastern_suburbs"
           ]
+        },
+        {
+          "name": "Children’s Hospital at Westmead – Specialist Immunisation Service",
+          "details": "Specialist immunisation assessment for children and adolescents with complex vaccination needs or previous adverse events.",
+          "url": "https://www.schn.health.nsw.gov.au/immunisation-services-childrens-hospital-westmead",
+          "sponsored": false,
+          "regions": [
+            "parramatta_cumberland"
+          ]
         }
       ],
       "cpd": [],
@@ -11738,6 +13102,33 @@
             "st_george",
             "campbelltown",
             "wollongong_dapto"
+          ]
+        },
+        {
+          "name": "Dr Girish Patel",
+          "details": "Respiratory and sleep physician, Hills Specialist Group, Bella Vista.",
+          "url": "https://hsgsydney.com.au/our-team",
+          "sponsored": false,
+          "regions": [
+            "hills_district"
+          ]
+        },
+        {
+          "name": "Dr Anthony Johnson",
+          "details": "Respiratory and sleep physician, Liverpool.",
+          "url": "https://www.anthonyjohnson.com.au/",
+          "sponsored": false,
+          "regions": [
+            "liverpool_green_valley"
+          ]
+        },
+        {
+          "name": "Dr Irshad Ali",
+          "details": "Respiratory and sleep physician, Bowral.",
+          "url": "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-irshad-ali2/",
+          "sponsored": false,
+          "regions": [
+            "southern_highlands"
           ]
         }
       ],
@@ -12048,6 +13439,42 @@
           "sponsored": false,
           "regions": [
             "wollongong_dapto"
+          ]
+        },
+        {
+          "name": "Dubbo Health Service – Orthopaedics",
+          "details": "Orthopaedics outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wnswlhd/services/electronic-referrals",
+          "sponsored": false,
+          "regions": [
+            "dubbo"
+          ]
+        },
+        {
+          "name": "Lismore Base Hospital – Orthopaedics",
+          "details": "Orthopaedics outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.integratedcare.nnswlhd.health.nsw.gov.au/hospitals/lismore-base-hospital/specialist-outpatient-clinic",
+          "sponsored": false,
+          "regions": [
+            "lismore_ballina_byron"
+          ]
+        },
+        {
+          "name": "Albury Specialist Medical Clinic – Orthopaedics",
+          "details": "Orthopaedics outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.awh.org.au/service/specialist-clinics/",
+          "sponsored": false,
+          "regions": [
+            "albury_upper_murray"
+          ]
+        },
+        {
+          "name": "Gosford and Wyong Hospitals – Orthopaedics",
+          "details": "Orthopaedics outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.cclhd.health.nsw.gov.au/services/outpatient-clinics/for-gps/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
           ]
         }
       ],
@@ -12909,6 +14336,42 @@
           "sponsored": false,
           "regions": [
             "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Dr Yoon Mei Ho",
+          "details": "Paediatrician, Fairfield Central Medical Centre; childhood asthma, eczema and allergies.",
+          "url": "https://fairfieldcentralmedical.com.au/specialists/",
+          "sponsored": false,
+          "regions": [
+            "fairfield"
+          ]
+        },
+        {
+          "name": "Royal North Shore Hospital – Clinical Immunology and Allergy",
+          "details": "Specialist allergy and clinical immunology; check clinic referral criteria.",
+          "url": "https://www.nslhd.health.nsw.gov.au/Services/Pages/ImmunologyRNS.aspx",
+          "sponsored": false,
+          "regions": [
+            "lower_north_shore"
+          ]
+        },
+        {
+          "name": "Royal North Shore Hospital – ENT Clinic",
+          "details": "Ear, nose and throat outpatient service; check referral criteria.",
+          "url": "https://www.nslhd.health.nsw.gov.au/Services/Pages/ENTClinic-RNS.aspx",
+          "sponsored": false,
+          "regions": [
+            "lower_north_shore"
+          ]
+        },
+        {
+          "name": "Lismore Base Hospital – ENT",
+          "details": "ENT outpatient clinic; check eligibility, referral criteria and availability.",
+          "url": "https://www.integratedcare.nnswlhd.health.nsw.gov.au/hospitals/lismore-base-hospital/specialist-outpatient-clinic",
+          "sponsored": false,
+          "regions": [
+            "lismore_ballina_byron"
           ]
         }
       ],
