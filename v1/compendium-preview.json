@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "a90c8268716b",
-  "updatedAt": "2026-12-21T09:43:25Z",
+  "version": "40e7d8020466",
+  "updatedAt": "2026-12-23T11:13:08Z",
   "topics": [
     {
       "id": "atrial_fibrillation",
@@ -14378,6 +14378,2260 @@
       "cpd": [],
       "events": [],
       "pharma": []
+    },
+    {
+      "id": "contraception",
+      "name": "Contraception",
+      "speciality": "Women's Health",
+      "keywords": [
+        "birth control",
+        "family planning",
+        "contraceptive pill",
+        "oral contraception",
+        "emergency contraception",
+        "long acting reversible contraception",
+        "contraceptive implant",
+        "intrauterine device",
+        "intrauterine contraception",
+        "contraceptive injection",
+        "vaginal ring",
+        "missed pill"
+      ],
+      "sections": {
+        "guidelines": [
+          {
+            "name": "Therapeutic Guidelines (eTG) – Contraception",
+            "url": "https://app.tg.org.au/searchAction/?appendedinputbuttons=contraception",
+            "description": "Search Therapeutic Guidelines for contraception.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "HealthPathways – Contraception",
+            "url": "https://sesydney.communityhealthpathways.org/search?q=contraception",
+            "description": "Search the selected HealthPathways region for contraception and local referral pathways.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "RANZCOG – Contraception Clinical Guideline",
+            "url": "https://ranzcog.edu.au/wp-content/uploads/Contraception-Clinical-Guideline.pdf",
+            "description": "Clinical guidance on contraceptive methods, eligibility and counselling.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
+        "medications": [
+          {
+            "name": "Australian Medicines Handbook (AMH) – Contraception",
+            "url": "https://amhonline.amh.net.au/search?t=therapeutic&q=contraceptives",
+            "description": "Search AMH for contraceptives and prescribing information.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Australian Prescriber – Long- and short-acting contraceptive methods",
+            "url": "https://australianprescriber.tg.org.au/articles/update-on-long-and-short-acting-contraceptive-methods.html",
+            "description": "Review of contraceptive methods, efficacy and prescribing considerations.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
+        "tools": [
+          {
+            "name": "Healthdirect – Contraception Options Finder",
+            "url": "https://www.healthdirect.gov.au/contraception-options-finder/",
+            "description": "Compare contraceptive methods by preferences and circumstances.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Sexual Health Victoria – Missed pill flowchart",
+            "url": "https://www.shvic.org.au/wp-content/uploads/2026/03/SHV_MissedPill_Flowchart.pdf",
+            "description": "Printable decision aid for missed oral contraceptive pills.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Family Planning Australia – NSW clinic finder",
+            "url": "https://www.fpnsw.org.au/clinics",
+            "description": "Locate fixed and outreach clinics for contraceptive counselling and procedures.",
+            "regions": [
+              "nsw"
+            ]
+          },
+          {
+            "name": "Family Planning Australia – Talkline",
+            "url": "https://www.fpnsw.org.au/talkline",
+            "description": "Nurse advice for patients and health professionals on contraception, including IUDs and implants.",
+            "regions": [
+              "nsw"
+            ]
+          },
+          {
+            "name": "SESLHD – Electronic referrals",
+            "url": "https://www.seslhd.health.nsw.gov.au/electronic-referrals",
+            "description": "GP instructions for submitting and tracking electronic referrals in South Eastern Sydney.",
+            "regions": [
+              "sutherland_shire",
+              "st_george",
+              "eastern_suburbs"
+            ]
+          },
+          {
+            "name": "Murrumbidgee – Women’s health intake",
+            "url": "https://www.nsw.gov.au/departments-and-agencies/mlhd/our-services/womens-health-services",
+            "description": "District intake for contraception, including long-acting methods. Check residency, clinic location and appointment availability.",
+            "regions": [
+              "young_yass",
+              "griffith_western_riverina",
+              "wagga_wagga",
+              "tumut_snowy_valleys",
+              "albury_upper_murray"
+            ]
+          }
+        ],
+        "factsheets": [
+          {
+            "name": "Pregnancy, Birth and Baby – Contraception options",
+            "url": "https://www.pregnancybirthbaby.org.au/womens-health/wellbeing-and-lifestyle/contraception",
+            "description": "Patient guide to methods, effectiveness and access.",
+            "regions": [
+              "national"
+            ]
+          }
+        ]
+      },
+      "specialists": [
+        {
+          "name": "The Sutherland Hospital – Gynaecology Outpatient Clinic",
+          "details": "Caringbah. Contraception including IUD insertion and removal. GP electronic referral required.",
+          "url": "https://www.seslhd.health.nsw.gov.au/sutherland-hospital/gynaecology-outpatient-clinic",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Sonya Jessup",
+          "details": "Gynaecologist, Miranda. Contraception and IUD insertion in rooms or theatre.",
+          "url": "https://drsonyajessup.com.au/gynaecology/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Katrina Mikhail",
+          "details": "GP, Shire Family Medical, Sutherland. IUD insertion, replacement and removal.",
+          "url": "https://shirefamilymedical.com/services/iud-insertion-removal/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Anna Jacobs",
+          "details": "GP, Kirrawee Family Medical Practice. Contraceptive implant and IUD insertion and removal.",
+          "url": "https://www.familymedicalpractices.com.au/team/dr-anna-jacobs",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Molly Ratcliffe",
+          "details": "GP, Kirrawee Family Medical Practice. Contraceptive implant and IUD insertion and removal.",
+          "url": "https://www.familymedicalpractices.com.au/team/dr-molly-ratcliffe",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Emma Chesterman",
+          "details": "Kogarah. Postnatal contraception planning, including long-acting options. Confirm consultation location.",
+          "url": "https://www.dremmachesterman.com.au/obstetrics",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "Bankstown Women’s Health Centre",
+          "details": "Women’s health clinic, Bankstown. Contraception advice and reproductive health consultations.",
+          "url": "https://bwhc.org.au/service/womens-health-medical-clinic/",
+          "sponsored": false,
+          "regions": [
+            "bankstown_canterbury"
+          ]
+        },
+        {
+          "name": "Dr Dhara Karunaratne",
+          "details": "Gynaecologist, Randwick and Sydney CBD. Contraception counselling.",
+          "url": "https://drdhara.com.au/gynaecology/",
+          "sponsored": false,
+          "regions": [
+            "sydney_cbd_inner_south",
+            "eastern_suburbs"
+          ]
+        },
+        {
+          "name": "Sydney Premier Medical & Health Centre",
+          "details": "Sydney CBD. Contraceptive implant procedures and IUD removal.",
+          "url": "https://www.spmh.com.au/medical-services/womens-health-sydney-cbd/",
+          "sponsored": false,
+          "regions": [
+            "sydney_cbd_inner_south"
+          ]
+        },
+        {
+          "name": "Dr Nicole Skarratt",
+          "details": "GP, Inner West Women’s Health, Leichhardt. Contraceptive implant insertion and removal.",
+          "url": "https://www.innerwestwomenshealth.com.au/staff/dr-nicole-skarratt",
+          "sponsored": false,
+          "regions": [
+            "inner_west"
+          ]
+        },
+        {
+          "name": "Key Health – St Leonards",
+          "details": "GP clinic offering contraceptive implant insertion and removal.",
+          "url": "https://www.keyhealth.com.au/st-leonards",
+          "sponsored": false,
+          "regions": [
+            "lower_north_shore"
+          ]
+        },
+        {
+          "name": "Balmoral Street Medical Centre",
+          "details": "Hornsby. Family planning and contraceptive implant insertion and removal.",
+          "url": "https://balmoralmedical.com.au/general-practice/",
+          "sponsored": false,
+          "regions": [
+            "upper_north_shore"
+          ]
+        },
+        {
+          "name": "Dee Why Family Medical Centre",
+          "details": "Dee Why. GP family planning consultations.",
+          "url": "https://qualitashealth.com.au/our-practices/dee-why-family-medical-centre/",
+          "sponsored": false,
+          "regions": [
+            "northern_beaches"
+          ]
+        },
+        {
+          "name": "Dr Donna Lau",
+          "details": "GP, East Ryde Doctors. Contraception consultations.",
+          "url": "https://www.eastrydedoctors.au/dr-donna-lau",
+          "sponsored": false,
+          "regions": [
+            "ryde_epping"
+          ]
+        },
+        {
+          "name": "Family Planning Australia – Newington",
+          "details": "Newington clinic. Contraceptive advice, IUD and implant services.",
+          "url": "https://www.fpnsw.org.au/clinics/newington-clinic",
+          "sponsored": false,
+          "regions": [
+            "parramatta_cumberland"
+          ]
+        },
+        {
+          "name": "Dr Michelle Huang",
+          "details": "GP, Bella Vista. Contraceptive implant consultations.",
+          "url": "https://www.drmichellehuang.com.au/",
+          "sponsored": false,
+          "regions": [
+            "hills_district"
+          ]
+        },
+        {
+          "name": "Kildare Road Medical Centre",
+          "details": "Blacktown women’s health clinic. Implant insertion and removal, and IUD removal.",
+          "url": "https://www.kildaremedical.com.au/womens-health-clinic-blacktown/",
+          "sponsored": false,
+          "regions": [
+            "blacktown_mount_druitt"
+          ]
+        },
+        {
+          "name": "Windsor Family Practice",
+          "details": "Windsor. IUD and contraceptive implant insertion and removal.",
+          "url": "https://www.windsorfamilypractice.com.au/womens-health",
+          "sponsored": false,
+          "regions": [
+            "hawkesbury_windsor"
+          ]
+        },
+        {
+          "name": "Family Planning Australia – Penrith",
+          "details": "Penrith clinic. Contraceptive advice, IUD and implant services.",
+          "url": "https://www.fpnsw.org.au/clinics/penrith-clinic",
+          "sponsored": false,
+          "regions": [
+            "penrith_st_marys"
+          ]
+        },
+        {
+          "name": "Blue Mountains Women’s Health and Resource Centre",
+          "details": "Katoomba. Contraception consultations, including IUD and implant procedures.",
+          "url": "https://www.bmwhrc.org/womens-health-clinic",
+          "sponsored": false,
+          "regions": [
+            "blue_mountains"
+          ]
+        },
+        {
+          "name": "Family Planning Australia – Fairfield",
+          "details": "Fairfield clinic. Contraceptive advice, IUD and implant services.",
+          "url": "https://www.fpnsw.org.au/clinics/fairfield-clinic",
+          "sponsored": false,
+          "regions": [
+            "fairfield"
+          ]
+        },
+        {
+          "name": "Trinity Healthcare Centre",
+          "details": "Liverpool. IUD and contraceptive implant consultations.",
+          "url": "https://www.trinityhealthcarecentre.com.au/our-services/",
+          "sponsored": false,
+          "regions": [
+            "liverpool_green_valley"
+          ]
+        },
+        {
+          "name": "Campbelltown Medical Centre",
+          "details": "Women’s health service in Campbelltown, including contraceptive implant procedures.",
+          "url": "https://www.campbelltownmedicalcentre.com.au/service-womens-health",
+          "sponsored": false,
+          "regions": [
+            "campbelltown"
+          ]
+        },
+        {
+          "name": "Wilton Doctors Medical Centre",
+          "details": "Wilton. Contraceptive implant insertion and removal.",
+          "url": "https://www.teammedcentres.com.au/wilton-doctors-medical-centre/?searchword=5",
+          "sponsored": false,
+          "regions": [
+            "camden_wollondilly"
+          ]
+        },
+        {
+          "name": "GCA Gosford",
+          "details": "Gosford. IUD insertion with sedation. Check availability and fees.",
+          "url": "https://gcaus.com.au/our-locations/gosford/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
+        },
+        {
+          "name": "Family Planning Australia – Newcastle",
+          "details": "Newcastle clinic. Contraceptive advice, IUD and implant services.",
+          "url": "https://www.fpnsw.org.au/clinics/newcastle-clinic",
+          "sponsored": false,
+          "regions": [
+            "newcastle_lake_macquarie"
+          ]
+        },
+        {
+          "name": "George Street Family Medical Centre",
+          "details": "East Maitland. Contraception advice and implant procedures.",
+          "url": "https://www.georgestfamilymedical.com.au/services/",
+          "sponsored": false,
+          "regions": [
+            "maitland_lower_hunter"
+          ]
+        },
+        {
+          "name": "Raymond Terrace Family Practice",
+          "details": "Raymond Terrace. Contraception advice, implant and hormonal IUD insertion.",
+          "url": "https://www.rtfp.com.au/our-services/",
+          "sponsored": false,
+          "regions": [
+            "port_stephens"
+          ]
+        },
+        {
+          "name": "Dr Alex Richardson",
+          "details": "GP, Nelson Plaza Clinic, Nelson Bay. Hormonal IUD and implant insertion and removal.",
+          "url": "https://nelsonplaza.com.au/doctors/",
+          "sponsored": false,
+          "regions": [
+            "port_stephens"
+          ]
+        },
+        {
+          "name": "Muswellbrook Doctors",
+          "details": "Contraception counselling and follow-up. Confirm procedure availability when booking.",
+          "url": "https://www.muswellbrookdoctors.com.au/services/womens-health/",
+          "sponsored": false,
+          "regions": [
+            "upper_hunter"
+          ]
+        },
+        {
+          "name": "Dapto Healthcare Medical Centre",
+          "details": "Dapto. Contraception advice and implant insertion and removal.",
+          "url": "https://daptohealthcare.com.au/our-services-old/antenatal-womens-health",
+          "sponsored": false,
+          "regions": [
+            "wollongong_dapto"
+          ]
+        },
+        {
+          "name": "Shellharbour City General Practice",
+          "details": "Shellharbour City Centre. Implant and hormonal IUD insertion and removal.",
+          "url": "https://scgp.com.au/services/",
+          "sponsored": false,
+          "regions": [
+            "shellharbour_kiama"
+          ]
+        },
+        {
+          "name": "Sanctum Women’s Health",
+          "details": "Nowra. Contraception consultations, implant and hormonal IUD procedures.",
+          "url": "https://sanctumwomenshealth.com.au/fees/",
+          "sponsored": false,
+          "regions": [
+            "shoalhaven"
+          ]
+        },
+        {
+          "name": "Walker Street General Practice",
+          "details": "Bowral. Contraception consultations and contraceptive procedures.",
+          "url": "https://www.wsgp.com.au/services/womens-health-clinic/",
+          "sponsored": false,
+          "regions": [
+            "southern_highlands"
+          ]
+        },
+        {
+          "name": "Bradfordville Family Medical Centre",
+          "details": "Goulburn. GP contraception advice.",
+          "url": "https://bradfordvillemedical.com.au/services",
+          "sponsored": false,
+          "regions": [
+            "goulburn"
+          ]
+        },
+        {
+          "name": "Riverside Medical Centre",
+          "details": "Queanbeyan. Contraceptive implant insertion and removal.",
+          "url": "https://www.riversidemedicalcentre.com.au/minor-procedures/",
+          "sponsored": false,
+          "regions": [
+            "queanbeyan"
+          ]
+        },
+        {
+          "name": "Ochre Medical Centre – Cooma",
+          "details": "Cooma. GP contraception and family planning consultations.",
+          "url": "https://ochrehealth.com.au/medical-centre-cooma/",
+          "sponsored": false,
+          "regions": [
+            "snowy_mountains"
+          ]
+        },
+        {
+          "name": "Sapphire Coast Medical Practice",
+          "details": "Bega and Tathra. GP contraceptive advice.",
+          "url": "https://www.scmp.com.au/bega-tathra-doctor-services/general-family-medicine",
+          "sponsored": false,
+          "regions": [
+            "eurobodalla_bega_valley"
+          ]
+        },
+        {
+          "name": "Dr Mahinthan Yogeswaran",
+          "details": "GP, My Medical Practice, Yass. Contraceptive implant insertion and removal.",
+          "url": "https://www.mymedicalpractice.com.au/dr-mahinthan-yogeswaran-yass",
+          "sponsored": false,
+          "regions": [
+            "young_yass"
+          ]
+        },
+        {
+          "name": "Dr Murshed Monzur",
+          "details": "GP, Busby Medical Practice, Bathurst. Training in IUD insertion. Confirm procedure availability.",
+          "url": "https://www.busbymedicalcentre.com.au/general-practitioner/dr-murshed-monzur/",
+          "sponsored": false,
+          "regions": [
+            "bathurst_lithgow_mudgee"
+          ]
+        },
+        {
+          "name": "Dr Yuka Haraguchi",
+          "details": "GP, The Wellness House, Orange. Contraceptive implant insertion and removal.",
+          "url": "https://thewellnesshouse.com.au/doctors-details",
+          "sponsored": false,
+          "regions": [
+            "lachlan_orange"
+          ]
+        },
+        {
+          "name": "Family Planning Australia – Dubbo",
+          "details": "Dubbo clinic. Contraceptive advice, IUD and implant services.",
+          "url": "https://www.fpnsw.org.au/clinics/dubbo-clinic",
+          "sponsored": false,
+          "regions": [
+            "dubbo"
+          ]
+        },
+        {
+          "name": "Family Planning Australia – Cobar outreach",
+          "details": "Visiting clinic at Cobar District Hospital. Confirm dates and procedures with the service.",
+          "url": "https://www.fpnsw.org.au/clinics/other-clinics",
+          "sponsored": false,
+          "regions": [
+            "bourke_cobar_coonamble"
+          ]
+        },
+        {
+          "name": "Thrive Medical",
+          "details": "Broken Hill. GP family planning consultations.",
+          "url": "https://www.thrivemed.com.au/services/general-medical/",
+          "sponsored": false,
+          "regions": [
+            "broken_hill_far_west"
+          ]
+        },
+        {
+          "name": "Griffith Women’s Health",
+          "details": "Griffith. Contraceptive implant and hormonal IUD consultations.",
+          "url": "https://www.griffithwomenshealth.com.au/our-services-treatments/",
+          "sponsored": false,
+          "regions": [
+            "griffith_western_riverina"
+          ]
+        },
+        {
+          "name": "Peter Street Medical Centre",
+          "details": "Wagga Wagga. Family planning and contraception consultations.",
+          "url": "https://familydoctor.com.au/peterstwagga/medical-services/",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Batlow–Adelong – Women’s health outreach",
+          "details": "Women’s health outreach from Tumut. Ask Murrumbidgee intake about available contraceptive services and clinic dates.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/nsw-health/service-directory/batlow-adelong-multipurpose-service",
+          "sponsored": false,
+          "regions": [
+            "tumut_snowy_valleys"
+          ]
+        },
+        {
+          "name": "Care Gynaecology",
+          "details": "Albury. Contraception and implant procedures.",
+          "url": "https://www.caregynaecology.com.au/our-services/general-gynecologic-services/",
+          "sponsored": false,
+          "regions": [
+            "albury_upper_murray"
+          ]
+        },
+        {
+          "name": "Deniliquin Clinic",
+          "details": "Deniliquin. Family planning and contraception advice.",
+          "url": "https://www.deniliquinclinic.com/general-practice",
+          "sponsored": false,
+          "regions": [
+            "albury_upper_murray"
+          ]
+        },
+        {
+          "name": "Dr Fadi Abouzeid",
+          "details": "GP, Northwest Health, Tamworth. Hormonal IUD and implant insertion and removal.",
+          "url": "https://www.northwesthealth.com.au/team-members/dr-fadi-abouzeid-",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Armidale Medical Centre",
+          "details": "Armidale. GP contraception and family planning consultations.",
+          "url": "https://www.armidalemedical.com.au/practice-information/",
+          "sponsored": false,
+          "regions": [
+            "armidale"
+          ]
+        },
+        {
+          "name": "St Elmo Medical Practice",
+          "details": "Inverell. GP family planning consultations. Check which procedures are available.",
+          "url": "https://semp.com.au/",
+          "sponsored": false,
+          "regions": [
+            "inverell_tenterfield"
+          ]
+        },
+        {
+          "name": "Gwydir Medical",
+          "details": "Moree. Contraceptive implant insertion and removal.",
+          "url": "https://gwydirmedical.com.au/services/",
+          "sponsored": false,
+          "regions": [
+            "moree_narrabri"
+          ]
+        },
+        {
+          "name": "Hiraya MidCoast Women’s Health Clinic",
+          "details": "Taree. Contraceptive implants and IUD insertion.",
+          "url": "https://www.hirayawomenshealth.com.au/services",
+          "sponsored": false,
+          "regions": [
+            "taree_great_lakes"
+          ]
+        },
+        {
+          "name": "The Circle Women’s Health",
+          "details": "Port Macquarie. Contraception and family planning advice.",
+          "url": "https://thecirclewomenshealth.com.au/general-medical/",
+          "sponsored": false,
+          "regions": [
+            "port_macquarie_kempsey"
+          ]
+        },
+        {
+          "name": "Saige Health and Wellness",
+          "details": "Coffs Harbour. Contraceptive options and implant information.",
+          "url": "https://www.saigehealthandwellness.com.au/services/contraception",
+          "sponsored": false,
+          "regions": [
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Ochre Medical Centre – Grafton",
+          "details": "Grafton. GP contraception advice and prescriptions.",
+          "url": "https://ochrehealth.com.au/medical-centre-grafton/services/?service=contraception",
+          "sponsored": false,
+          "regions": [
+            "clarence_valley"
+          ]
+        },
+        {
+          "name": "WHNR – Women’s Health Clinic",
+          "details": "Lismore. Contraception advice by telephone or in person.",
+          "url": "https://whnr.org.au/womens-health-clinic/",
+          "sponsored": false,
+          "regions": [
+            "lismore_ballina_byron"
+          ]
+        },
+        {
+          "name": "Tweed City Family Practice",
+          "details": "Tweed Heads. GP contraception consultations.",
+          "url": "https://tweedcityfamilypractice.com.au/womens-health/",
+          "sponsored": false,
+          "regions": [
+            "tweed_valley"
+          ]
+        },
+        {
+          "name": "Lord Howe Island General Practice",
+          "details": "Island GP service. Contraceptive advice and implant insertion and removal.",
+          "url": "https://lordhowegp.com.au/services/",
+          "sponsored": false,
+          "regions": [
+            "lord_howe_island"
+          ]
+        }
+      ],
+      "cpd": [],
+      "events": [
+        {
+          "title": "Praxhub – Oral Contraception, From Evidence to Practice",
+          "details": "Online • 12 January 2027, 7.30 pm AEDT • Live webinar on oral contraception.",
+          "tags": [
+            "Webinar",
+            "Contraception"
+          ],
+          "url": "https://praxhub.com/education/oral-contraception-from-evidence-to-practice-1475",
+          "sponsored": false,
+          "regions": [
+            "national"
+          ]
+        },
+        {
+          "title": "Australasian Menopause Society – Contraception and bleeding control",
+          "details": "Online • 16 June 2027, 7–8 pm AEST • Contraception and bleeding in perimenopause.",
+          "tags": [
+            "Webinar",
+            "Perimenopause"
+          ],
+          "url": "https://www.menopause.org.au/eventdetails/44413/webinar-challenges-in-perimenopause-contraception-and-bleeding-control",
+          "sponsored": false,
+          "regions": [
+            "national"
+          ]
+        }
+      ],
+      "pharma": []
+    },
+    {
+      "id": "obesity",
+      "name": "Obesity",
+      "speciality": "Endocrinology",
+      "keywords": [
+        "weight management",
+        "overweight",
+        "medical weight loss",
+        "weight loss medication",
+        "bariatric surgery",
+        "metabolic surgery",
+        "adiposity"
+      ],
+      "sections": {
+        "guidelines": [
+          {
+            "name": "Therapeutic Guidelines (eTG) – Obesity",
+            "url": "https://app.tg.org.au/searchAction/?appendedinputbuttons=obesity",
+            "description": "Search Therapeutic Guidelines for obesity.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "HealthPathways – Obesity",
+            "url": "https://sesydney.communityhealthpathways.org/search?q=obesity",
+            "description": "Search the selected HealthPathways region for obesity and local referral pathways.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Australian Diabetes Society – Australian Obesity Management Algorithm",
+            "url": "https://www.diabetessociety.com.au/guideline/obesity/",
+            "description": "Assessment and management options for adults with obesity in primary care.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
+        "medications": [
+          {
+            "name": "Australian Medicines Handbook (AMH) – Obesity",
+            "url": "https://amhonline.amh.net.au/search?t=therapeutic&q=obesity",
+            "description": "Search AMH for obesity and prescribing information.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Healthdirect – Weight loss medicines",
+            "url": "https://www.healthdirect.gov.au/medicines/weight-loss-medicine",
+            "description": "Patient information about prescription options, side effects and questions for a prescriber.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
+        "tools": [
+          {
+            "name": "Healthdirect – BMI calculator",
+            "url": "https://www.healthdirect.gov.au/bmi-calculator",
+            "description": "Adult body mass index and waist measurement tool.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "NSW Health – Get Healthy Service referral",
+            "url": "https://www.nsw.gov.au/health-and-wellbeing/healthy-living/gethealthyservice/health-professionals",
+            "description": "Health professional referral options for telephone coaching on nutrition, activity and weight management.",
+            "regions": [
+              "nsw"
+            ]
+          },
+          {
+            "name": "NSW Health – Murrumbidgee Metabolic Obesity Service",
+            "url": "https://www.nsw.gov.au/departments-and-agencies/mlhd/our-services/metabolic-obesity-service",
+            "description": "GP referral pathway for eligible rural and remote NSW residents considering surgery. Check criteria and travel requirements.",
+            "regions": [
+              "regional_nsw"
+            ]
+          },
+          {
+            "name": "Hunter New England – Nutrition and dietetics",
+            "url": "https://www.nsw.gov.au/departments-and-agencies/hnelhd/services/allied-health",
+            "description": "District information about dietitian services and weight management groups. Confirm the local delivery site.",
+            "regions": [
+              "inverell_tenterfield"
+            ]
+          }
+        ],
+        "factsheets": [
+          {
+            "name": "Healthdirect – Obesity",
+            "url": "https://www.healthdirect.gov.au/conditions/metabolic-diseases/obesity",
+            "description": "Patient information on assessment, health effects and treatment options.",
+            "regions": [
+              "national"
+            ]
+          }
+        ]
+      },
+      "specialists": [
+        {
+          "name": "Dr Su Win Htike",
+          "details": "Endocrinologist, Southern Endocrine, Sutherland. Weight management and metabolic assessment.",
+          "url": "https://www.southernendocrine.com.au/su-win-htike/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Bobby Chan",
+          "details": "Endocrinologist, South Sydney Medical Specialists, Miranda and Kogarah. Weight management and insulin resistance.",
+          "url": "https://drbobbychan.com.au/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire",
+            "st_george"
+          ]
+        },
+        {
+          "name": "Dr Michael Reyes",
+          "details": "Endocrinologist, Miranda and Kogarah. Obesity and metabolic syndrome.",
+          "url": "https://www.theendocrinologyspecialist.com.au/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire",
+            "st_george"
+          ]
+        },
+        {
+          "name": "Dr Mark Magdy",
+          "details": "Bariatric and general surgeon, Miranda. Weight loss surgery assessment.",
+          "url": "https://www.stgeorgeprivate.com.au/Our-Doctors/Specialists/st-george-private-hospital/bariatric---obesity-surgery/107098/dr-mark-magdy",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Qiuye Cheng",
+          "details": "Bariatric surgeon with consulting rooms in Miranda, Kogarah, Sydney CBD and Tamworth.",
+          "url": "https://drqiuyecheng.com.au/contact-us/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire",
+            "st_george",
+            "sydney_cbd_inner_south",
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Integrated Specialist Medical Care",
+          "details": "Endocrinology and weight management. Randwick and Kogarah. Confirm clinic when booking.",
+          "url": "https://www.integratedspecialistmedicalcare.com.au/endocrinology-sydney/endocrinologist-weight-loss/",
+          "sponsored": false,
+          "regions": [
+            "st_george",
+            "eastern_suburbs"
+          ]
+        },
+        {
+          "name": "Dr Manjunath Siddaiah-Subramanya",
+          "details": "Bariatric surgeon, Precision Upper GI Surgery. Consulting rooms in Bankstown and Strathfield.",
+          "url": "https://precisionuppergisurgery.com.au/upper-gi-surgeon-inner-west-sydney/",
+          "sponsored": false,
+          "regions": [
+            "bankstown_canterbury",
+            "inner_west"
+          ]
+        },
+        {
+          "name": "Dr Soji Swaraj",
+          "details": "Endocrinologist. Weight management consultations in Burwood, Moore Park and Campbelltown.",
+          "url": "https://www.drsojiswaraj.com.au/",
+          "sponsored": false,
+          "regions": [
+            "inner_west",
+            "eastern_suburbs",
+            "campbelltown"
+          ]
+        },
+        {
+          "name": "Royal North Shore Hospital – Endocrinology",
+          "details": "St Leonards. Endocrinology clinic including obesity assessment. Check referral and catchment criteria.",
+          "url": "https://www.nslhd.health.nsw.gov.au/Services/Pages/DiabetesEndoMetabolism-RNS.aspx",
+          "sponsored": false,
+          "regions": [
+            "lower_north_shore"
+          ]
+        },
+        {
+          "name": "Diane Munns",
+          "details": "Dietitian, Northern Beaches Diabetes & Weight Management. Dee Why and St Leonards.",
+          "url": "https://www.diabetesweight.com.au/",
+          "sponsored": false,
+          "regions": [
+            "lower_north_shore",
+            "northern_beaches"
+          ]
+        },
+        {
+          "name": "Balmoral Street Medical Centre",
+          "details": "Hornsby. GP consultations for weight reduction and preventive care.",
+          "url": "https://balmoralmedical.com.au/general-practice/",
+          "sponsored": false,
+          "regions": [
+            "upper_north_shore"
+          ]
+        },
+        {
+          "name": "Dr Donna Lau",
+          "details": "GP, East Ryde Doctors. Weight management and metabolic health.",
+          "url": "https://www.eastrydedoctors.au/dr-donna-lau",
+          "sponsored": false,
+          "regions": [
+            "ryde_epping"
+          ]
+        },
+        {
+          "name": "Ryde Endocrinology",
+          "details": "Eastwood. Specialist weight management consultations.",
+          "url": "https://rydeendocrinology.com.au/weight/",
+          "sponsored": false,
+          "regions": [
+            "ryde_epping"
+          ]
+        },
+        {
+          "name": "Dr Suja Padmanabhan",
+          "details": "Endocrinologist, Parramatta. Weight management consultations.",
+          "url": "https://www.drsujapadmanabhan.com.au/endocrinology",
+          "sponsored": false,
+          "regions": [
+            "parramatta_cumberland"
+          ]
+        },
+        {
+          "name": "Western Sydney – Metabolic and obesity services",
+          "details": "Blacktown and Westmead hospitals. Public programs for severe obesity. Check eligibility and use the service referral template.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wslhd/services/metabolic-weight-loss-obesity",
+          "sponsored": false,
+          "regions": [
+            "parramatta_cumberland",
+            "blacktown_mount_druitt"
+          ]
+        },
+        {
+          "name": "BV Circa Medical Centre",
+          "details": "Bella Vista. GP preventive care and weight management.",
+          "url": "https://www.bvcircamedicalcentre.com.au/gp-services/",
+          "sponsored": false,
+          "regions": [
+            "hills_district"
+          ]
+        },
+        {
+          "name": "KB Nutrition Solutions",
+          "details": "Richmond. Dietitian consultations for weight management.",
+          "url": "https://www.kbnutritionsolutions.com.au/",
+          "sponsored": false,
+          "regions": [
+            "hawkesbury_windsor"
+          ]
+        },
+        {
+          "name": "Dr Sulman Ahmed",
+          "details": "Nepean Weight Loss, Kingswood. Surgical weight management consultations.",
+          "url": "https://nepeanweightloss.com.au/my-practice/",
+          "sponsored": false,
+          "regions": [
+            "penrith_st_marys"
+          ]
+        },
+        {
+          "name": "OnePointHealth – Katoomba",
+          "details": "Katoomba dietetics service. Weight management and nutrition support.",
+          "url": "https://onepointhealth.com.au/dietitian-katoomba/",
+          "sponsored": false,
+          "regions": [
+            "blue_mountains"
+          ]
+        },
+        {
+          "name": "Fairfield Medical Centre",
+          "details": "Fairfield. Weight management and nutritional support.",
+          "url": "https://fairfieldmedical.com.au/services/",
+          "sponsored": false,
+          "regions": [
+            "fairfield"
+          ]
+        },
+        {
+          "name": "Trinity Healthcare Centre",
+          "details": "Liverpool. GP weight management consultations.",
+          "url": "https://www.trinityhealthcarecentre.com.au/our-services/",
+          "sponsored": false,
+          "regions": [
+            "liverpool_green_valley"
+          ]
+        },
+        {
+          "name": "Wilton Doctors Medical Centre",
+          "details": "Wilton. GP weight management consultations.",
+          "url": "https://www.teammedcentres.com.au/wilton-doctors-medical-centre/?searchword=5",
+          "sponsored": false,
+          "regions": [
+            "camden_wollondilly"
+          ]
+        },
+        {
+          "name": "Dr Divya Namboodiri",
+          "details": "Endocrinologist, Coasties Diabetes, Gosford. Weight and metabolic health.",
+          "url": "https://www.coastiesdiabetes.com.au/drdivyanamboodiri",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
+        },
+        {
+          "name": "Dr Mark Gately",
+          "details": "Bariatric surgeon, Sea Change Weight Loss Clinic, Newcastle.",
+          "url": "https://seachangeclinic.com.au/",
+          "sponsored": false,
+          "regions": [
+            "newcastle_lake_macquarie"
+          ]
+        },
+        {
+          "name": "Dr Martin McLeod",
+          "details": "Bariatric surgeon, Sea Change Weight Loss Clinic, Newcastle.",
+          "url": "https://seachangeclinic.com.au/",
+          "sponsored": false,
+          "regions": [
+            "newcastle_lake_macquarie"
+          ]
+        },
+        {
+          "name": "George Street Family Medical Centre",
+          "details": "East Maitland. GP weight management consultations.",
+          "url": "https://www.georgestfamilymedical.com.au/services/",
+          "sponsored": false,
+          "regions": [
+            "maitland_lower_hunter"
+          ]
+        },
+        {
+          "name": "Emma Butler",
+          "details": "Dietitian, Nelson Plaza Clinic, Nelson Bay. Weight management and dietetic assessment.",
+          "url": "https://nelsonplaza.com.au/allied-health/dietetics/",
+          "sponsored": false,
+          "regions": [
+            "port_stephens"
+          ]
+        },
+        {
+          "name": "Muswellbrook Doctors",
+          "details": "Muswellbrook. GP weight and lifestyle assessment.",
+          "url": "https://www.muswellbrookdoctors.com.au/services/weight-and-lifestyle/",
+          "sponsored": false,
+          "regions": [
+            "upper_hunter"
+          ]
+        },
+        {
+          "name": "EM Medical",
+          "details": "Wollongong. GP consultations for obesity and weight management.",
+          "url": "https://emmedical.com.au/services/chronic-disease.html",
+          "sponsored": false,
+          "regions": [
+            "wollongong_dapto"
+          ]
+        },
+        {
+          "name": "Shellharbour City General Practice",
+          "details": "Shellharbour City Centre. GP weight management.",
+          "url": "https://scgp.com.au/services/",
+          "sponsored": false,
+          "regions": [
+            "shellharbour_kiama"
+          ]
+        },
+        {
+          "name": "Aimee Boidin",
+          "details": "Accredited practising dietitian, South Coast Specialist Healthcare, Nowra. Weight management and bariatric nutrition.",
+          "url": "https://www.scshc.com.au/doctors/aimee-boidin/",
+          "sponsored": false,
+          "regions": [
+            "shoalhaven"
+          ]
+        },
+        {
+          "name": "Walker Street General Practice",
+          "details": "Bowral women’s health clinic. Weight management and dietary advice.",
+          "url": "https://www.wsgp.com.au/services/womens-health-clinic/",
+          "sponsored": false,
+          "regions": [
+            "southern_highlands"
+          ]
+        },
+        {
+          "name": "Bradfordville Family Medical Centre",
+          "details": "Goulburn. GP weight management assessment and lifestyle support.",
+          "url": "https://bradfordvillemedical.com.au/services",
+          "sponsored": false,
+          "regions": [
+            "goulburn"
+          ]
+        },
+        {
+          "name": "Brad Tarrant",
+          "details": "Accredited practising dietitian, Riverside Medical Centre, Queanbeyan. Obesity and weight management.",
+          "url": "https://www.riversidemedicalcentre.com.au/doctors/",
+          "sponsored": false,
+          "regions": [
+            "queanbeyan"
+          ]
+        },
+        {
+          "name": "Fleur Diprose",
+          "details": "Accredited practising dietitian, Compleat Health and Dietetics, Jindabyne. Weight management support.",
+          "url": "https://www.compleathealth.com.au/services/",
+          "sponsored": false,
+          "regions": [
+            "snowy_mountains"
+          ]
+        },
+        {
+          "name": "Capital to Coast GP",
+          "details": "Moruya. GP consultations for weight management and preventive care.",
+          "url": "https://capitaltocoastgp.com.au/",
+          "sponsored": false,
+          "regions": [
+            "eurobodalla_bega_valley"
+          ]
+        },
+        {
+          "name": "Medcirc Young",
+          "details": "Young. GP preventive health and weight management.",
+          "url": "https://medcircyoung.com.au/",
+          "sponsored": false,
+          "regions": [
+            "young_yass"
+          ]
+        },
+        {
+          "name": "Ward Nutrition – Bathurst",
+          "details": "Dietitian appointments for weight management at the Bathurst clinic on selected days.",
+          "url": "https://www.wardnutrition.health/about/our-bathurst-clinic/",
+          "sponsored": false,
+          "regions": [
+            "bathurst_lithgow_mudgee"
+          ]
+        },
+        {
+          "name": "Claire Ward",
+          "details": "Accredited practising dietitian, Ward Nutrition. Weight management and bariatric nutrition. Orange and telehealth.",
+          "url": "https://www.wardnutrition.health/about/meet-our-team/claire-ward/",
+          "sponsored": false,
+          "regions": [
+            "lachlan_orange"
+          ]
+        },
+        {
+          "name": "Helen Barnett",
+          "details": "Dietitian, Orange and Dubbo. Weight management, eating behaviours and body image support.",
+          "url": "https://www.helenbarnett.com.au/work-with-me/weightloss/",
+          "sponsored": false,
+          "regions": [
+            "lachlan_orange",
+            "dubbo"
+          ]
+        },
+        {
+          "name": "Marathon Health – Nutrition advice",
+          "details": "Nutrition support including weight concerns through local Aboriginal Medical Services in Coonamble, Dubbo and Wellington. Check eligibility.",
+          "url": "https://www.marathonhealth.com.au/service/nutrition-advice-and-support/",
+          "sponsored": false,
+          "regions": [
+            "dubbo",
+            "bourke_cobar_coonamble"
+          ]
+        },
+        {
+          "name": "Broken Hill GP Super Clinic",
+          "details": "Broken Hill. Weight management clinic with dietitian support. Confirm referral arrangements.",
+          "url": "https://bhgpsc.com.au/services.html",
+          "sponsored": false,
+          "regions": [
+            "broken_hill_far_west"
+          ]
+        },
+        {
+          "name": "Griffith Aboriginal Medical Service – Dietetics",
+          "details": "Griffith. Dietitian support for weight management. Check service eligibility.",
+          "url": "https://www.griffithams.org.au/alliedhealth",
+          "sponsored": false,
+          "regions": [
+            "griffith_western_riverina"
+          ]
+        },
+        {
+          "name": "Peter Street Medical Centre",
+          "details": "Wagga Wagga. GP weight management consultations.",
+          "url": "https://familydoctor.com.au/peterstwagga/medical-services/",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Ingrained Nutrition",
+          "details": "Dietitians offering weight management support. Wagga Wagga, Tumut and Tocumwal. Confirm current clinic days.",
+          "url": "https://ingrainednutrition.com.au/find-a-dietitian-our-locations/",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga",
+            "tumut_snowy_valleys",
+            "albury_upper_murray"
+          ]
+        },
+        {
+          "name": "Happy Apple Nutrition",
+          "details": "Albury–Wodonga. Dietitian consultations on weight management and bariatric nutrition.",
+          "url": "https://www.happyapplenutrition.com.au/about-dietitian-albury-wodonga.html",
+          "sponsored": false,
+          "regions": [
+            "albury_upper_murray"
+          ]
+        },
+        {
+          "name": "HealthWISE – Dietetics and nutrition",
+          "details": "Dietitian support for weight management and bariatric care in Armidale, Moree and Narrabri. Check eligibility.",
+          "url": "https://healthwise.org.au/health-professionals/allied-and-primary-health/dietetics-and-nutrition/",
+          "sponsored": false,
+          "regions": [
+            "armidale",
+            "moree_narrabri"
+          ]
+        },
+        {
+          "name": "Inverell Community Health Service – Dietetics",
+          "details": "Inverell. Local nutrition and dietetics contact. Ask about district weight management education, eligibility and delivery location.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/nsw-health/service-directory/inverell-community-health-service",
+          "sponsored": false,
+          "regions": [
+            "inverell_tenterfield"
+          ]
+        },
+        {
+          "name": "HealthHub Taree – Dietetics",
+          "details": "Taree. Dietitian consultations including bariatric surgery nutrition care.",
+          "url": "https://www.manninghealthhub.com.au/dietitian",
+          "sponsored": false,
+          "regions": [
+            "taree_great_lakes"
+          ]
+        },
+        {
+          "name": "Dr Nandini Subbiah",
+          "details": "GP, Optimal Weight Clinic, Port Macquarie. Medical weight management.",
+          "url": "https://optimalweightclinic.com.au/",
+          "sponsored": false,
+          "regions": [
+            "port_macquarie_kempsey"
+          ]
+        },
+        {
+          "name": "Effective Dietetics",
+          "details": "Weight management and nutrition consultations in Coffs Harbour, Macksville and Grafton.",
+          "url": "https://effectivedietetics.com/services/",
+          "sponsored": false,
+          "regions": [
+            "port_macquarie_kempsey",
+            "coffs_harbour",
+            "clarence_valley"
+          ]
+        },
+        {
+          "name": "Great Ideas in Nutrition",
+          "details": "Dietitian consultations for weight management and bariatric nutrition in Lismore and Tweed Heads.",
+          "url": "https://www.greatideas.net.au/our-practice/tweed-heads",
+          "sponsored": false,
+          "regions": [
+            "lismore_ballina_byron",
+            "tweed_valley"
+          ]
+        }
+      ],
+      "cpd": [],
+      "events": [
+        {
+          "title": "Healthed – Webcast including medical management of obesity",
+          "details": "Online • 2 February 2027, 7–9 pm AEDT • Multi-topic webcast including oral weight management therapies.",
+          "tags": [
+            "Webinar",
+            "Obesity"
+          ],
+          "url": "https://www.healthed.com.au/webcasts/htw270202/",
+          "sponsored": false,
+          "regions": [
+            "national"
+          ]
+        },
+        {
+          "title": "Australasian Menopause Society – Weight and midlife metabolic health",
+          "details": "Online • 14 April 2027, 7–8 pm AEST • Weight and metabolic health during menopause.",
+          "tags": [
+            "Webinar",
+            "Weight management"
+          ],
+          "url": "https://www.menopause.org.au/eventdetails/44432/webinar-navigating-menopause-weight-and-midlife-metabolic-health",
+          "sponsored": false,
+          "regions": [
+            "national"
+          ]
+        }
+      ],
+      "pharma": []
+    },
+    {
+      "id": "antenatal_care",
+      "name": "Antenatal Care",
+      "speciality": "Obstetrics",
+      "keywords": [
+        "pregnancy care",
+        "prenatal care",
+        "pregnancy booking",
+        "antenatal shared care",
+        "antenatal screening",
+        "pregnancy tests and scans",
+        "antenatal visits",
+        "maternity care"
+      ],
+      "sections": {
+        "guidelines": [
+          {
+            "name": "Therapeutic Guidelines (eTG) – Antenatal Care",
+            "url": "https://app.tg.org.au/searchAction/?appendedinputbuttons=antenatal%20care",
+            "description": "Search Therapeutic Guidelines for antenatal care.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "HealthPathways – Antenatal Care",
+            "url": "https://sesydney.communityhealthpathways.org/search?q=antenatal%20care",
+            "description": "Search the selected HealthPathways region for antenatal care and local referral pathways.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "LEAPP – Australian Pregnancy Care Guidelines",
+            "url": "https://livingevidence.org.au/living-guidelines/leapp/",
+            "description": "Living national guidance on pregnancy visits, screening, assessments and models of care.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "CESPHN – St George and Sutherland GP antenatal shared care",
+            "url": "https://cesphn.org.au/general-practice/help-my-patients-with/child-and-maternal-health/st-george-sutherland-hospital",
+            "description": "Shared care program, hospital bookings, referral information and resources for GPs.",
+            "regions": [
+              "sutherland_shire",
+              "st_george"
+            ]
+          }
+        ],
+        "medications": [
+          {
+            "name": "Australian Medicines Handbook (AMH) – Antenatal Care",
+            "url": "https://amhonline.amh.net.au/search?t=therapeutic&q=pregnancy",
+            "description": "Search AMH for pregnancy and prescribing information.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "TGA – Prescribing medicines in pregnancy database",
+            "url": "https://www.tga.gov.au/resources/health-professional-information-and-resources/australian-categorisation-system-prescribing-medicines-pregnancy/prescribing-medicines-pregnancy-database",
+            "description": "Search medicines by name for Australian pregnancy categories and safety information.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "MotherSafe – Pregnancy and breastfeeding advice",
+            "url": "https://www.seslhd.health.nsw.gov.au/taxonomy/term/350",
+            "description": "NSW telephone advice and information on medicines and other exposures.",
+            "regions": [
+              "nsw"
+            ]
+          }
+        ],
+        "tools": [
+          {
+            "name": "Pregnancy, Birth and Baby – Due date calculator",
+            "url": "https://www.pregnancybirthbaby.org.au/due-date-calculator",
+            "description": "Estimate a due date using the pregnancy calculator.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "NSW Health – Public maternity hospital finder",
+            "url": "https://www.health.nsw.gov.au/kidsfamilies/MCFhealth/pregnancy/Pages/maternity-hospital-locations-map.aspx",
+            "description": "Find public maternity hospitals, contacts and local service pages by suburb or postcode.",
+            "regions": [
+              "nsw"
+            ]
+          },
+          {
+            "name": "The Sutherland Hospital – Pregnancy care options",
+            "url": "https://www.seslhd.health.nsw.gov.au/sutherland-hospital/services-clinics/directory/pregnancy-and-parenting-information/pregnancy-information/pregnancy-care-at-sutherland-hospital",
+            "description": "Compare midwifery, GP shared care and hospital pathways at The Sutherland Hospital.",
+            "regions": [
+              "sutherland_shire"
+            ]
+          },
+          {
+            "name": "SESLHD – Electronic referrals",
+            "url": "https://www.seslhd.health.nsw.gov.au/electronic-referrals",
+            "description": "GP instructions for submitting and tracking electronic referrals in South Eastern Sydney.",
+            "regions": [
+              "sutherland_shire",
+              "st_george",
+              "eastern_suburbs"
+            ]
+          }
+        ],
+        "factsheets": [
+          {
+            "name": "Pregnancy, Birth and Baby – First antenatal visit",
+            "url": "https://www.pregnancybirthbaby.org.au/pregnancy/antenatal-care-and-tests/your-first-antenatal-visit",
+            "description": "What to bring, what to expect and questions to ask at the first visit.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Pregnancy, Birth and Baby – Check-ups, tests and scans",
+            "url": "https://www.pregnancybirthbaby.org.au/pregnancy/antenatal-care-and-tests/checkups-and-scans-during-your-pregnancy",
+            "description": "A patient guide to appointments and investigations during pregnancy.",
+            "regions": [
+              "national"
+            ]
+          }
+        ]
+      },
+      "specialists": [
+        {
+          "name": "The Sutherland Hospital – Antenatal Clinic",
+          "details": "Public antenatal care, Caringbah. GP electronic referral required. See the clinic page for booking instructions.",
+          "url": "https://www.seslhd.health.nsw.gov.au/sutherland-hospital/services-clinics/directory/antenatal-clinic",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Greta Sears",
+          "details": "GP, Kirrawee Family Medical Practice. Antenatal shared care with The Sutherland Hospital.",
+          "url": "https://www.familymedicalpractices.com.au/team/dr-greta-sears",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Emma Chesterman",
+          "details": "Obstetrician, Caringbah and Kogarah. Private pregnancy care and birth planning.",
+          "url": "https://www.dremmachesterman.com.au/obstetrics",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire",
+            "st_george"
+          ]
+        },
+        {
+          "name": "Dr Monique Damasco",
+          "details": "Obstetrician, Miranda and Kogarah. Pregnancy and birth care. Consultations in English or Portuguese.",
+          "url": "https://www.drdamasco.com.au/pregnancy",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire",
+            "st_george"
+          ]
+        },
+        {
+          "name": "Dr Norman Chan",
+          "details": "Obstetrician, Miranda. Antenatal care, including shared care with the patient’s GP.",
+          "url": "https://www.drnormanchan.com.au/philosophy_%26_services.html",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "St George Hospital – Maternity",
+          "details": "Kogarah. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.seslhd.health.nsw.gov.au/st-george-hospital/services-clinics/women-children-health",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "Dr Nurangini Rahman",
+          "details": "GP, Advanced Health Medical Centre, Bankstown. Antenatal care.",
+          "url": "https://www.advancedhealthmedical.com.au/doctors/dr-nurangini-rahman/",
+          "sponsored": false,
+          "regions": [
+            "bankstown_canterbury"
+          ]
+        },
+        {
+          "name": "Bankstown-Lidcombe Hospital – Maternity",
+          "details": "Bankstown. Find this service in the NSW Health maternity directory by suburb. Confirm local booking criteria and scope of care.",
+          "url": "https://www.health.nsw.gov.au/kidsfamilies/MCFhealth/pregnancy/Pages/maternity-hospital-locations-map.aspx",
+          "sponsored": false,
+          "regions": [
+            "bankstown_canterbury"
+          ]
+        },
+        {
+          "name": "Canterbury Hospital – Maternity",
+          "details": "Campsie. Find this service in the NSW Health maternity directory by suburb. Confirm local booking criteria and scope of care.",
+          "url": "https://www.health.nsw.gov.au/kidsfamilies/MCFhealth/pregnancy/Pages/maternity-hospital-locations-map.aspx",
+          "sponsored": false,
+          "regions": [
+            "bankstown_canterbury"
+          ]
+        },
+        {
+          "name": "Sydney Premier Medical & Health Centre",
+          "details": "Sydney CBD. GP antenatal care.",
+          "url": "https://www.spmh.com.au/medical-services/womens-health-sydney-cbd/",
+          "sponsored": false,
+          "regions": [
+            "sydney_cbd_inner_south"
+          ]
+        },
+        {
+          "name": "Dr Nicole Skarratt",
+          "details": "GP, Leichhardt. Antenatal shared care with RPA and Canterbury hospitals.",
+          "url": "https://www.innerwestwomenshealth.com.au/staff/dr-nicole-skarratt",
+          "sponsored": false,
+          "regions": [
+            "inner_west"
+          ]
+        },
+        {
+          "name": "Royal Prince Alfred Hospital – Maternity",
+          "details": "Camperdown. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://slhd.health.nsw.gov.au/rpa/women-babies",
+          "sponsored": false,
+          "regions": [
+            "inner_west"
+          ]
+        },
+        {
+          "name": "Royal Hospital for Women – Maternity",
+          "details": "Randwick. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.seslhd.health.nsw.gov.au/royal-hospital-for-women/services-clinics/directory/pregnancy",
+          "sponsored": false,
+          "regions": [
+            "eastern_suburbs"
+          ]
+        },
+        {
+          "name": "Key Health – St Leonards",
+          "details": "GP antenatal care in St Leonards.",
+          "url": "https://www.keyhealth.com.au/st-leonards",
+          "sponsored": false,
+          "regions": [
+            "lower_north_shore"
+          ]
+        },
+        {
+          "name": "Royal North Shore Hospital – Maternity",
+          "details": "St Leonards. Find this service in the NSW Health maternity directory by suburb. Confirm local booking criteria and scope of care.",
+          "url": "https://www.health.nsw.gov.au/kidsfamilies/MCFhealth/pregnancy/Pages/maternity-hospital-locations-map.aspx",
+          "sponsored": false,
+          "regions": [
+            "lower_north_shore"
+          ]
+        },
+        {
+          "name": "The Madison Medical Practice – Hornsby",
+          "details": "Hornsby. GP pregnancy and antenatal shared care.",
+          "url": "https://hornsby.themadisonmedicalpractice.com.au/service/pregnancy-care",
+          "sponsored": false,
+          "regions": [
+            "upper_north_shore"
+          ]
+        },
+        {
+          "name": "Hornsby Ku-ring-gai Hospital – Maternity",
+          "details": "Hornsby. Find this service in the NSW Health maternity directory by suburb. Confirm local booking criteria and scope of care.",
+          "url": "https://www.health.nsw.gov.au/kidsfamilies/MCFhealth/pregnancy/Pages/maternity-hospital-locations-map.aspx",
+          "sponsored": false,
+          "regions": [
+            "upper_north_shore"
+          ]
+        },
+        {
+          "name": "Dee Why Family Medical Centre",
+          "details": "Dee Why. GP antenatal shared care.",
+          "url": "https://qualitashealth.com.au/our-practices/dee-why-family-medical-centre/",
+          "sponsored": false,
+          "regions": [
+            "northern_beaches"
+          ]
+        },
+        {
+          "name": "Northern Beaches Hospital – Maternity",
+          "details": "Frenchs Forest. Find this service in the NSW Health maternity directory by suburb. Confirm local booking criteria and scope of care.",
+          "url": "https://www.health.nsw.gov.au/kidsfamilies/MCFhealth/pregnancy/Pages/maternity-hospital-locations-map.aspx",
+          "sponsored": false,
+          "regions": [
+            "northern_beaches"
+          ]
+        },
+        {
+          "name": "Dr Donna Lau",
+          "details": "GP, East Ryde Doctors. Accredited antenatal shared care.",
+          "url": "https://www.eastrydedoctors.au/dr-donna-lau",
+          "sponsored": false,
+          "regions": [
+            "ryde_epping"
+          ]
+        },
+        {
+          "name": "Auburn Hospital – Maternity",
+          "details": "Auburn. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wslhd/services/pregnancy-birth-baby/pregnancy-services-auburn",
+          "sponsored": false,
+          "regions": [
+            "parramatta_cumberland"
+          ]
+        },
+        {
+          "name": "Westmead Hospital – Maternity",
+          "details": "Westmead. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wslhd/services/pregnancy-birth-baby/pregnancy-services-westmead",
+          "sponsored": false,
+          "regions": [
+            "parramatta_cumberland"
+          ]
+        },
+        {
+          "name": "BV Circa Medical Centre",
+          "details": "Bella Vista. GP antenatal consultations.",
+          "url": "https://www.bvcircamedicalcentre.com.au/gp-services/",
+          "sponsored": false,
+          "regions": [
+            "hills_district"
+          ]
+        },
+        {
+          "name": "Blacktown Hospital – Maternity",
+          "details": "Blacktown. Find this service in the NSW Health maternity directory by suburb. Confirm local booking criteria and scope of care.",
+          "url": "https://www.health.nsw.gov.au/kidsfamilies/MCFhealth/pregnancy/Pages/maternity-hospital-locations-map.aspx",
+          "sponsored": false,
+          "regions": [
+            "blacktown_mount_druitt"
+          ]
+        },
+        {
+          "name": "Hawkesbury District Hospital – Maternity",
+          "details": "Windsor. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/nbmlhd/services/women-maternity-children",
+          "sponsored": false,
+          "regions": [
+            "hawkesbury_windsor"
+          ]
+        },
+        {
+          "name": "Nepean Hospital – Maternity",
+          "details": "Kingswood. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/nbmlhd/services/women-maternity-children",
+          "sponsored": false,
+          "regions": [
+            "penrith_st_marys"
+          ]
+        },
+        {
+          "name": "Blue Mountains Hospital – Maternity",
+          "details": "Katoomba. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/nbmlhd/services/women-maternity-children",
+          "sponsored": false,
+          "regions": [
+            "blue_mountains"
+          ]
+        },
+        {
+          "name": "Fairfield Medical Centre",
+          "details": "Fairfield. Pregnancy care and antenatal support.",
+          "url": "https://fairfieldmedical.com.au/services/",
+          "sponsored": false,
+          "regions": [
+            "fairfield"
+          ]
+        },
+        {
+          "name": "Fairfield Hospital – Maternity",
+          "details": "Prairiewood. Find this service in the NSW Health maternity directory by suburb. Confirm local booking criteria and scope of care.",
+          "url": "https://www.health.nsw.gov.au/kidsfamilies/MCFhealth/pregnancy/Pages/maternity-hospital-locations-map.aspx",
+          "sponsored": false,
+          "regions": [
+            "fairfield"
+          ]
+        },
+        {
+          "name": "Trinity Healthcare Centre",
+          "details": "Liverpool. GP antenatal shared care with Liverpool Hospital.",
+          "url": "https://www.trinityhealthcarecentre.com.au/our-services/",
+          "sponsored": false,
+          "regions": [
+            "liverpool_green_valley"
+          ]
+        },
+        {
+          "name": "Liverpool Hospital – Maternity",
+          "details": "Liverpool. Find this service in the NSW Health maternity directory by suburb. Confirm local booking criteria and scope of care.",
+          "url": "https://www.health.nsw.gov.au/kidsfamilies/MCFhealth/pregnancy/Pages/maternity-hospital-locations-map.aspx",
+          "sponsored": false,
+          "regions": [
+            "liverpool_green_valley"
+          ]
+        },
+        {
+          "name": "Campbelltown Medical Centre",
+          "details": "Campbelltown. GP antenatal care and shared obstetric care.",
+          "url": "https://www.campbelltownmedicalcentre.com.au/service-womens-health",
+          "sponsored": false,
+          "regions": [
+            "campbelltown"
+          ]
+        },
+        {
+          "name": "Campbelltown Hospital – Maternity",
+          "details": "Campbelltown. Find this service in the NSW Health maternity directory by suburb. Confirm local booking criteria and scope of care.",
+          "url": "https://www.health.nsw.gov.au/kidsfamilies/MCFhealth/pregnancy/Pages/maternity-hospital-locations-map.aspx",
+          "sponsored": false,
+          "regions": [
+            "campbelltown"
+          ]
+        },
+        {
+          "name": "Wilton Doctors Medical Centre",
+          "details": "Wilton. GP pregnancy shared care.",
+          "url": "https://www.teammedcentres.com.au/wilton-doctors-medical-centre/?searchword=5",
+          "sponsored": false,
+          "regions": [
+            "camden_wollondilly"
+          ]
+        },
+        {
+          "name": "Gosford Doctors",
+          "details": "Gosford. Antenatal shared care with hospital services.",
+          "url": "https://gosforddoctors.com.au/services/antenatal-postnatal-care/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
+        },
+        {
+          "name": "John Hunter Hospital – Maternity",
+          "details": "New Lambton Heights. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/hnelhd/services/pregnancy-birth-baby",
+          "sponsored": false,
+          "regions": [
+            "newcastle_lake_macquarie"
+          ]
+        },
+        {
+          "name": "Maitland Hospital – Maternity",
+          "details": "Metford. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/hnelhd/services/pregnancy-birth-baby",
+          "sponsored": false,
+          "regions": [
+            "maitland_lower_hunter"
+          ]
+        },
+        {
+          "name": "Singleton Hospital – Maternity",
+          "details": "Singleton. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/hnelhd/services/pregnancy-birth-baby",
+          "sponsored": false,
+          "regions": [
+            "maitland_lower_hunter"
+          ]
+        },
+        {
+          "name": "Raymond Terrace Family Practice",
+          "details": "Raymond Terrace. GP antenatal care.",
+          "url": "https://www.rtfp.com.au/our-services/",
+          "sponsored": false,
+          "regions": [
+            "port_stephens"
+          ]
+        },
+        {
+          "name": "Muswellbrook Hospital – Maternity",
+          "details": "Muswellbrook. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/hnelhd/services/pregnancy-birth-baby",
+          "sponsored": false,
+          "regions": [
+            "upper_hunter"
+          ]
+        },
+        {
+          "name": "Scott Memorial Hospital – Maternity",
+          "details": "Scone. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/hnelhd/services/pregnancy-birth-baby",
+          "sponsored": false,
+          "regions": [
+            "upper_hunter"
+          ]
+        },
+        {
+          "name": "Wollongong Hospital – Maternity",
+          "details": "Wollongong. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.islhd.health.nsw.gov.au/services-clinics/welcome-division-maternity-and-womens-health/maternity-care-wollongong",
+          "sponsored": false,
+          "regions": [
+            "wollongong_dapto"
+          ]
+        },
+        {
+          "name": "Shellharbour City General Practice",
+          "details": "Shellharbour City Centre. GP antenatal care.",
+          "url": "https://scgp.com.au/services/",
+          "sponsored": false,
+          "regions": [
+            "shellharbour_kiama"
+          ]
+        },
+        {
+          "name": "Shoalhaven Hospital – Maternity",
+          "details": "Nowra. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.islhd.health.nsw.gov.au/services-clinics/welcome-division-maternity-and-womens-health/maternity-care-shoalhaven",
+          "sponsored": false,
+          "regions": [
+            "shoalhaven"
+          ]
+        },
+        {
+          "name": "Milton Ulladulla Hospital – Maternity",
+          "details": "Milton. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.islhd.health.nsw.gov.au/services-clinics/welcome-division-maternity-and-womens-health/milton-ulladulla-hospital",
+          "sponsored": false,
+          "regions": [
+            "shoalhaven"
+          ]
+        },
+        {
+          "name": "Bowral and District Hospital – Maternity",
+          "details": "Bowral. Find this service in the NSW Health maternity directory by suburb. Confirm local booking criteria and scope of care.",
+          "url": "https://www.health.nsw.gov.au/kidsfamilies/MCFhealth/pregnancy/Pages/maternity-hospital-locations-map.aspx",
+          "sponsored": false,
+          "regions": [
+            "southern_highlands"
+          ]
+        },
+        {
+          "name": "Goulburn Base Hospital – Maternity",
+          "details": "Goulburn. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/snswlhd/our-services/pregnancy-birth-and-baby",
+          "sponsored": false,
+          "regions": [
+            "goulburn"
+          ]
+        },
+        {
+          "name": "Queanbeyan District Hospital – Maternity",
+          "details": "Queanbeyan. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/snswlhd/our-services/pregnancy-birth-and-baby",
+          "sponsored": false,
+          "regions": [
+            "queanbeyan"
+          ]
+        },
+        {
+          "name": "Cooma Hospital and Health Service – Maternity",
+          "details": "Cooma. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/snswlhd/our-services/pregnancy-birth-and-baby",
+          "sponsored": false,
+          "regions": [
+            "snowy_mountains"
+          ]
+        },
+        {
+          "name": "Bega South East Regional Hospital – Maternity",
+          "details": "Bega. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/snswlhd/our-services/pregnancy-birth-and-baby",
+          "sponsored": false,
+          "regions": [
+            "eurobodalla_bega_valley"
+          ]
+        },
+        {
+          "name": "Moruya Hospital and Health Service – Maternity",
+          "details": "Moruya. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/snswlhd/our-services/pregnancy-birth-and-baby",
+          "sponsored": false,
+          "regions": [
+            "eurobodalla_bega_valley"
+          ]
+        },
+        {
+          "name": "Young Health Service – Maternity",
+          "details": "Young. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/mlhd/our-services/pregnancy-birth-and-baby",
+          "sponsored": false,
+          "regions": [
+            "young_yass"
+          ]
+        },
+        {
+          "name": "Lithgow Hospital – Maternity",
+          "details": "Lithgow. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/nbmlhd/services/women-maternity-children",
+          "sponsored": false,
+          "regions": [
+            "bathurst_lithgow_mudgee"
+          ]
+        },
+        {
+          "name": "Bathurst Base Hospital – Maternity",
+          "details": "Bathurst. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wnswlhd/services/pregnancy-birth-and-baby",
+          "sponsored": false,
+          "regions": [
+            "bathurst_lithgow_mudgee"
+          ]
+        },
+        {
+          "name": "Mudgee Health Service – Maternity",
+          "details": "Mudgee. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wnswlhd/services/pregnancy-birth-and-baby",
+          "sponsored": false,
+          "regions": [
+            "bathurst_lithgow_mudgee"
+          ]
+        },
+        {
+          "name": "Cowra Health Service – Maternity",
+          "details": "Cowra. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wnswlhd/services/pregnancy-birth-and-baby",
+          "sponsored": false,
+          "regions": [
+            "lachlan_orange"
+          ]
+        },
+        {
+          "name": "Forbes Hospital – Maternity",
+          "details": "Forbes. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wnswlhd/services/pregnancy-birth-and-baby",
+          "sponsored": false,
+          "regions": [
+            "lachlan_orange"
+          ]
+        },
+        {
+          "name": "Orange Health Service – Maternity",
+          "details": "Orange. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wnswlhd/services/pregnancy-birth-and-baby",
+          "sponsored": false,
+          "regions": [
+            "lachlan_orange"
+          ]
+        },
+        {
+          "name": "Dubbo Base Hospital – Maternity",
+          "details": "Dubbo. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wnswlhd/services/pregnancy-birth-and-baby",
+          "sponsored": false,
+          "regions": [
+            "dubbo"
+          ]
+        },
+        {
+          "name": "Bourke Health Service",
+          "details": "Bourke. Antenatal and postnatal services. Check local booking arrangements.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/nsw-health/service-directory/bourke-health-service",
+          "sponsored": false,
+          "regions": [
+            "bourke_cobar_coonamble"
+          ]
+        },
+        {
+          "name": "Broken Hill Base Hospital – Maternity",
+          "details": "Broken Hill. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/fwlhd/services/pregnancy-and-maternity-care",
+          "sponsored": false,
+          "regions": [
+            "broken_hill_far_west"
+          ]
+        },
+        {
+          "name": "Griffith Base Hospital – Maternity",
+          "details": "Griffith. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/mlhd/our-services/pregnancy-birth-and-baby",
+          "sponsored": false,
+          "regions": [
+            "griffith_western_riverina"
+          ]
+        },
+        {
+          "name": "Leeton District Hospital – Maternity",
+          "details": "Leeton. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/mlhd/our-services/pregnancy-birth-and-baby",
+          "sponsored": false,
+          "regions": [
+            "griffith_western_riverina"
+          ]
+        },
+        {
+          "name": "Wagga Wagga Base Hospital – Maternity",
+          "details": "Wagga Wagga. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/mlhd/our-services/pregnancy-birth-and-baby",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Tumut District Hospital – Maternity",
+          "details": "Tumut. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/mlhd/our-services/pregnancy-birth-and-baby",
+          "sponsored": false,
+          "regions": [
+            "tumut_snowy_valleys"
+          ]
+        },
+        {
+          "name": "Sarkon Medical Centre – Midwife Care Clinic",
+          "details": "Albury. Midwife care and antenatal appointments. Confirm clinic availability.",
+          "url": "https://www.sarkonmedicalcentre.com/services/midwife-care-clinic/",
+          "sponsored": false,
+          "regions": [
+            "albury_upper_murray"
+          ]
+        },
+        {
+          "name": "Deniliquin Hospital – Maternity",
+          "details": "Deniliquin. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/mlhd/our-services/pregnancy-birth-and-baby",
+          "sponsored": false,
+          "regions": [
+            "albury_upper_murray"
+          ]
+        },
+        {
+          "name": "Buronga HealthOne – Maternity",
+          "details": "Buronga. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/fwlhd/services/pregnancy-and-maternity-care",
+          "sponsored": false,
+          "regions": [
+            "lower_murray"
+          ]
+        },
+        {
+          "name": "Gunnedah Hospital and Health Service – Maternity",
+          "details": "Gunnedah. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/hnelhd/services/pregnancy-birth-baby",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Tamworth Hospital – Maternity",
+          "details": "Tamworth. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/hnelhd/services/pregnancy-birth-baby",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Armidale Hospital – Maternity",
+          "details": "Armidale. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/hnelhd/services/pregnancy-birth-baby",
+          "sponsored": false,
+          "regions": [
+            "armidale"
+          ]
+        },
+        {
+          "name": "Glen Innes Hospital – Maternity",
+          "details": "Glen Innes. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/hnelhd/services/pregnancy-birth-baby",
+          "sponsored": false,
+          "regions": [
+            "inverell_tenterfield"
+          ]
+        },
+        {
+          "name": "Inverell District Hospital – Maternity",
+          "details": "Inverell. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/hnelhd/services/pregnancy-birth-baby",
+          "sponsored": false,
+          "regions": [
+            "inverell_tenterfield"
+          ]
+        },
+        {
+          "name": "Moree District Hospital – Maternity",
+          "details": "Moree. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/hnelhd/services/pregnancy-birth-baby",
+          "sponsored": false,
+          "regions": [
+            "moree_narrabri"
+          ]
+        },
+        {
+          "name": "Narrabri District Hospital – Maternity",
+          "details": "Narrabri. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/hnelhd/services/pregnancy-birth-baby",
+          "sponsored": false,
+          "regions": [
+            "moree_narrabri"
+          ]
+        },
+        {
+          "name": "Manning Base Hospital – Maternity",
+          "details": "Taree. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/hnelhd/services/pregnancy-birth-baby",
+          "sponsored": false,
+          "regions": [
+            "taree_great_lakes"
+          ]
+        },
+        {
+          "name": "Kempsey District Hospital – Maternity",
+          "details": "Kempsey. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://mnclhd.health.nsw.gov.au/maternity-services/maternity-services-contacts/",
+          "sponsored": false,
+          "regions": [
+            "port_macquarie_kempsey"
+          ]
+        },
+        {
+          "name": "Macksville District Hospital – Maternity",
+          "details": "North Macksville. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://mnclhd.health.nsw.gov.au/maternity-services/maternity-services-contacts/",
+          "sponsored": false,
+          "regions": [
+            "port_macquarie_kempsey"
+          ]
+        },
+        {
+          "name": "Port Macquarie Base Hospital – Maternity",
+          "details": "Port Macquarie. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://mnclhd.health.nsw.gov.au/maternity-services/maternity-services-contacts/",
+          "sponsored": false,
+          "regions": [
+            "port_macquarie_kempsey"
+          ]
+        },
+        {
+          "name": "Coffs Harbour Base Hospital – Maternity",
+          "details": "Coffs Harbour. Public maternity service. See the hospital or district page for access information. Confirm local booking criteria and scope of care.",
+          "url": "https://mnclhd.health.nsw.gov.au/maternity-services/maternity-services-contacts/",
+          "sponsored": false,
+          "regions": [
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Grafton Base Hospital – Maternity",
+          "details": "Grafton. Find this service in the NSW Health maternity directory by suburb. Confirm local booking criteria and scope of care.",
+          "url": "https://www.health.nsw.gov.au/kidsfamilies/MCFhealth/pregnancy/Pages/maternity-hospital-locations-map.aspx",
+          "sponsored": false,
+          "regions": [
+            "clarence_valley"
+          ]
+        },
+        {
+          "name": "Byron Central Hospital – Maternity",
+          "details": "Ewingsdale. Find this service in the NSW Health maternity directory by suburb. Confirm local booking criteria and scope of care.",
+          "url": "https://www.health.nsw.gov.au/kidsfamilies/MCFhealth/pregnancy/Pages/maternity-hospital-locations-map.aspx",
+          "sponsored": false,
+          "regions": [
+            "lismore_ballina_byron"
+          ]
+        },
+        {
+          "name": "Lismore Base Hospital – Maternity",
+          "details": "Lismore. Find this service in the NSW Health maternity directory by suburb. Confirm local booking criteria and scope of care.",
+          "url": "https://www.health.nsw.gov.au/kidsfamilies/MCFhealth/pregnancy/Pages/maternity-hospital-locations-map.aspx",
+          "sponsored": false,
+          "regions": [
+            "lismore_ballina_byron"
+          ]
+        },
+        {
+          "name": "Murwillumbah District Hospital – Maternity",
+          "details": "Murwillumbah. Find this service in the NSW Health maternity directory by suburb. Confirm local booking criteria and scope of care.",
+          "url": "https://www.health.nsw.gov.au/kidsfamilies/MCFhealth/pregnancy/Pages/maternity-hospital-locations-map.aspx",
+          "sponsored": false,
+          "regions": [
+            "tweed_valley"
+          ]
+        },
+        {
+          "name": "Tweed Valley Hospital – Maternity",
+          "details": "Cudgen. Find this service in the NSW Health maternity directory by suburb. Confirm local booking criteria and scope of care.",
+          "url": "https://www.health.nsw.gov.au/kidsfamilies/MCFhealth/pregnancy/Pages/maternity-hospital-locations-map.aspx",
+          "sponsored": false,
+          "regions": [
+            "tweed_valley"
+          ]
+        },
+        {
+          "name": "Lord Howe Island General Practice",
+          "details": "Island GP service. Shared pregnancy care.",
+          "url": "https://lordhowegp.com.au/services/",
+          "sponsored": false,
+          "regions": [
+            "lord_howe_island"
+          ]
+        }
+      ],
+      "cpd": [],
+      "events": [
+        {
+          "title": "South Western Sydney PHN – Preeclampsia for GPs",
+          "details": "Online • 21 April 2027, 7–8.30 pm Sydney time • Save the date. Check registration and eligibility with the organiser.",
+          "tags": [
+            "Webinar",
+            "Antenatal care"
+          ],
+          "url": "https://swsphn.com.au/event/preeclampsia-for-gps-prevent-it-spot-it-refer-it-follow-it/",
+          "sponsored": false,
+          "regions": [
+            "nsw"
+          ]
+        }
+      ],
+      "pharma": []
     }
   ],
   "cpd": [
@@ -15001,6 +17255,78 @@
       "topics": [
         "chlamydia",
         "gonorrhoea"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Family planning, part 1",
+      "details": "Self-paced course on contraceptive methods and patient counselling.",
+      "url": "https://www.healthcert.com/courses/short-courses/family-planning-1",
+      "topics": [
+        "contraception"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Sexual Health Victoria – Contraception",
+      "details": "Online modules on contraception options for doctors, nurses and midwives.",
+      "url": "https://www.shvic.org.au/courses/222-contraception/",
+      "topics": [
+        "contraception"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Obesity in women’s health",
+      "details": "Self-paced course covering lifestyle, medication and bariatric management.",
+      "url": "https://www.healthcert.com/courses/short-courses/womens-health-obesity-lifestyle-medication-and-bariatric-management",
+      "topics": [
+        "obesity"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "The Obesity Collective – Understanding obesity",
+      "details": "Online module on the science of obesity, lived experience and consultations.",
+      "url": "https://theobesitycollective.org.au/elearning/",
+      "topics": [
+        "obesity"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Pregnancy, part 1",
+      "details": "Self-paced course covering preconception, antenatal and postnatal care.",
+      "url": "https://www.healthcert.com/courses/short-courses/pregnancy-1",
+      "topics": [
+        "antenatal_care"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Prenatal Screening – Prenatal screening for GPs",
+      "details": "Online learning for GPs on discussing prenatal screening with prospective parents.",
+      "url": "https://prenatalscreening.org.au/resources/online-learning-prenatal-screening/",
+      "topics": [
+        "antenatal_care"
       ],
       "regions": [
         "national"
