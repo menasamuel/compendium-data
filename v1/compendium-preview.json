@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "40e7d8020466",
-  "updatedAt": "2026-12-23T11:13:08Z",
+  "version": "722638aca4da",
+  "updatedAt": "2026-12-26T00:13:08Z",
   "topics": [
     {
       "id": "atrial_fibrillation",
@@ -37,6 +37,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "NSW Health – Atrial fibrillation and flutter referral criteria",
+            "url": "https://www.health.nsw.gov.au/outpatients/referrals/Pages/atrial-fibrillation-adult.aspx",
+            "description": "Adult public cardiology referral criteria, urgency categories, emergency exclusions and information to include.",
+            "regions": [
+              "nsw"
+            ]
           }
         ],
         "medications": [
@@ -55,6 +63,22 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "Australian Prescriber – Oral anticoagulation in adults with AF",
+            "url": "https://australianprescriber.tg.org.au/articles/oral-anticoagulation-for-adults-with-atrial-fibrillation-or-venous-thromboembolism.html",
+            "description": "Selecting and monitoring oral anticoagulation for atrial fibrillation, including renal considerations and bleeding management.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "NSW Clinical Excellence Commission – Direct oral anticoagulants",
+            "url": "https://www.cec.health.nsw.gov.au/__data/assets/pdf_file/0005/917807/DOAC-guidelines.pdf",
+            "description": "Prescribing and monitoring guide for apixaban, dabigatran and rivaroxaban, including atrial fibrillation, renal function and bleeding risk.",
+            "regions": [
+              "nsw"
+            ]
           }
         ],
         "tools": [
@@ -70,6 +94,14 @@
             "name": "HAS-BLED Calculator (MDCalc)",
             "url": "https://www.mdcalc.com/calc/807/has-bled-score-major-bleeding-risk",
             "description": "Bleeding risk estimation during anticoagulation assessment and counselling.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "MDCalc – Cockcroft–Gault creatinine clearance",
+            "url": "https://www.mdcalc.com/calc/43/creatinine-clearance-cockcroft-gault-equation",
+            "description": "Estimate creatinine clearance for medicines requiring this measure. Check weight selection and the drug-specific recommendation before applying the result.",
             "regions": [
               "national"
             ]
@@ -793,6 +825,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "NSW Health – Type 2 diabetes referral criteria",
+            "url": "https://www.health.nsw.gov.au/outpatients/referrals/Pages/type-two-diabetes-adult.aspx",
+            "description": "Adult outpatient eligibility, clinical urgency and investigations to include in a diabetes referral.",
+            "regions": [
+              "nsw"
+            ]
           }
         ],
         "medications": [
@@ -811,6 +851,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "TGA – GLP-1 and dual GIP/GLP-1 medicines",
+            "url": "https://www.tga.gov.au/news/safety-updates/medicines-containing-glp-1-and-dual-gipglp-1-receptor-agonists",
+            "description": "Australian safety information for prescribers discussing GLP-1 and dual GIP/GLP-1 receptor agonists with patients.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "tools": [
@@ -818,6 +866,14 @@
             "name": "AUSDRISK Calculator",
             "url": "https://www.health.gov.au/resources/apps-and-tools/the-australian-type-2-diabetes-risk-assessment-tool-ausdrisk",
             "description": "Validated Australian diabetes risk assessment tool for screening and prevention.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "NDSS – Sick day action plans",
+            "url": "https://www.ndss.com.au/managing-diabetes/sick-days-and-hospital-stays/sick-day-action-plans/",
+            "description": "Printable plans for managing diabetes during illness, with separate options for people with type 2 diabetes using insulin and those using other treatments.",
             "regions": [
               "national"
             ]
@@ -1231,6 +1287,89 @@
           "regions": [
             "albury_upper_murray"
           ]
+        },
+        {
+          "name": "Deniliquin Community Health Centre – Diabetes Service",
+          "details": "Community diabetes support and visiting diabetes nurse practitioner. Confirm appointment and outreach availability with the centre.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/nsw-health/service-directory/deniliquin-community-health-centre",
+          "sponsored": false,
+          "regions": [
+            "lower_murray"
+          ]
+        },
+        {
+          "name": "Dr Asma Ziad – Armidale Specialist Centre",
+          "details": "Nephrologist listing hypertension and diabetes among her services. Particularly relevant where renal impairment complicates management. Check referral scope.",
+          "url": "https://armidalesc.com.au/team/dr-asma-ziad/",
+          "sponsored": false,
+          "regions": [
+            "armidale"
+          ]
+        },
+        {
+          "name": "Illawarra Shoalhaven Diabetes Service – Community clinics",
+          "details": "Diabetes nurse education and dietetics. See Shellharbour and Shoalhaven clinic contacts. Check the service offered at each site before referral.",
+          "url": "https://www.islhd.health.nsw.gov.au/services-clinics/welcome-illawarra-shoalhaven-diabetes-service/diabetes-service-clinic-locations",
+          "sponsored": false,
+          "regions": [
+            "shellharbour_kiama",
+            "shoalhaven"
+          ]
+        },
+        {
+          "name": "Inverell Community Health Service – Diabetes educators",
+          "details": "Local diabetes education service. Contact the centre for appointments, eligibility and availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/nsw-health/service-directory/inverell-community-health-service",
+          "sponsored": false,
+          "regions": [
+            "inverell_tenterfield"
+          ]
+        },
+        {
+          "name": "Murrumbidgee – Diabetes education service",
+          "details": "Community diabetes nurse and dietitian support. Check the local service through Community Care Intake. In Young–Yass this covers the Young area.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/mlhd/our-services/chronic-disease-management",
+          "sponsored": false,
+          "regions": [
+            "young_yass",
+            "griffith_western_riverina",
+            "wagga_wagga",
+            "tumut_snowy_valleys"
+          ]
+        },
+        {
+          "name": "Northern Beaches Diabetes Service – Mona Vale and Brookvale",
+          "details": "Adult multidisciplinary diabetes service with specialist consultations, nurse education and dietetics. Check clinic location and HealthLink referral instructions.",
+          "url": "https://www.nslhd.health.nsw.gov.au/Services/Pages/Northern-Beaches-Diabetes-Service-Mona-Vale.aspx",
+          "sponsored": false,
+          "regions": [
+            "northern_beaches"
+          ]
+        },
+        {
+          "name": "Southern NSW – Diabetes Nurse Practitioner Service",
+          "details": "Queanbeyan-based outreach for complex diabetes across Southern NSW. Refer through Central Intake and confirm the visiting site. In Young–Yass this covers Yass Valley.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/snswlhd/our-services/chronic-disease-management",
+          "sponsored": false,
+          "regions": [
+            "goulburn",
+            "queanbeyan",
+            "snowy_mountains",
+            "eurobodalla_bega_valley",
+            "young_yass"
+          ]
+        },
+        {
+          "name": "Western NSW – Diabetes educator services",
+          "details": "GP referral for higher-level diabetes support. Listed locations include Bathurst, Mudgee, Orange, Dubbo and Bourke. Confirm staffing and current clinic dates.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wnswlhd/services/chronic-disease-management",
+          "sponsored": false,
+          "regions": [
+            "bathurst_lithgow_mudgee",
+            "lachlan_orange",
+            "dubbo",
+            "bourke_cobar_coonamble"
+          ]
         }
       ],
       "cpd": [],
@@ -1354,6 +1493,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "NSW Health – Lipid disorder referral criteria",
+            "url": "https://www.health.nsw.gov.au/outpatients/referrals/Pages/lipid-disorders-adult.aspx",
+            "description": "Adult outpatient referral criteria for severe lipid disorders and suspected familial hypercholesterolaemia.",
+            "regions": [
+              "nsw"
+            ]
           }
         ],
         "medications": [
@@ -1364,6 +1511,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "Heart Foundation – Practical guide to lipid-lowering therapy",
+            "url": "https://www.heartfoundation.org.au/heart-health-check-toolkit/pharmacological-lipid",
+            "description": "Prescribing flowchart and practical guidance for choosing and reviewing lipid-lowering medicines.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "tools": [
@@ -1371,6 +1526,14 @@
             "name": "Australian Absolute CVD Risk Calculator",
             "url": "https://www.cvdcheck.org.au/calculator",
             "description": "Absolute cardiovascular risk assessment tool used to guide lipid-lowering therapy decisions.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "FH Australasia – Dutch Lipid Clinic Network Score",
+            "url": "https://www.athero.org.au/fh/calculator/",
+            "description": "Calculator for assessing the likelihood of familial hypercholesterolaemia using clinical, family and lipid findings.",
             "regions": [
               "national"
             ]
@@ -2106,6 +2269,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "NSW Health – Hypertension referral to cardiology",
+            "url": "https://www.health.nsw.gov.au/outpatients/referrals/Pages/hypertension-adult-cardiology.aspx",
+            "description": "Adult cardiology criteria for hypertension, including emergency features and documentation for triage.",
+            "regions": [
+              "nsw"
+            ]
           }
         ],
         "medications": [
@@ -2113,6 +2284,14 @@
             "name": "Australian Medicines Handbook (AMH) - Hypertension",
             "url": "https://amhonline.amh.net.au/search?t=class&q=antihypertensives",
             "description": "Dosing, contraindications, interactions, and comparison of antihypertensive medication classes.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Healthdirect – Blood pressure medicines",
+            "url": "https://www.healthdirect.gov.au/medicines/blood-pressure-medicines",
+            "description": "Patient guide to antihypertensive classes, how they work and what to discuss when taking them.",
             "regions": [
               "national"
             ]
@@ -2801,6 +2980,24 @@
           "regions": [
             "shellharbour_kiama"
           ]
+        },
+        {
+          "name": "Dr Asma Ziad – Armidale Specialist Centre",
+          "details": "Nephrologist listing hypertension and diabetes among her services. Particularly relevant where renal impairment complicates management. Check referral scope.",
+          "url": "https://armidalesc.com.au/team/dr-asma-ziad/",
+          "sponsored": false,
+          "regions": [
+            "armidale"
+          ]
+        },
+        {
+          "name": "Dr Jack Heron – Border Physicians Group",
+          "details": "Nephrologist at Border Physicians Group, West Albury. Kidney impairment, proteinuria and early-onset or resistant hypertension. See the profile for public and private referral contacts.",
+          "url": "https://borderphysicians.com.au/physicians.html",
+          "sponsored": false,
+          "regions": [
+            "albury_upper_murray"
+          ]
         }
       ],
       "cpd": [],
@@ -2901,6 +3098,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "NSW Health – Adult asthma referral criteria",
+            "url": "https://www.health.nsw.gov.au/outpatients/referrals/Pages/asthma-adult.aspx",
+            "description": "Adult respiratory outpatient criteria and information required for referral.",
+            "regions": [
+              "nsw"
+            ]
           }
         ],
         "medications": [
@@ -2927,6 +3132,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "National Asthma Council – Asthma and COPD medications chart",
+            "url": "https://www.nationalasthma.org.au/resources/asthma-copd-medications-chart",
+            "description": "Australian inhaler chart for identifying devices, active ingredients and medication classes during an asthma review.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "tools": [
@@ -2934,6 +3147,14 @@
             "name": "Asthma Action Plan Generator",
             "url": "https://www.nationalasthma.org.au/health-professionals/asthma-action-plans/asthma-action-plan-library",
             "description": "Customisable Australian asthma action plans for patient management.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Lung Foundation Australia – Inhaler technique checklists",
+            "url": "https://lungfoundation.com.au/support-resources/resource-hub/inhaler-technique-device-specific-checklists/",
+            "description": "Device-specific checklists for observing inhaler technique and correcting missed steps.",
             "regions": [
               "national"
             ]
@@ -3316,6 +3537,71 @@
           "regions": [
             "central_coast"
           ]
+        },
+        {
+          "name": "Central Coast – Paediatric Asthma Education Clinic",
+          "details": "Family asthma education. The clinic lists family self-referral or emergency department referral. Separate from acute review.",
+          "url": "https://www.cclhd.health.nsw.gov.au/services/children-services/wyong-paediatric-assessment-unit/routine-paediatric-outpatient-clinics/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
+        },
+        {
+          "name": "Dr James Robertson – Border Physicians Group",
+          "details": "Respiratory and sleep physician at Border Physicians Group, West Albury. Clinic services include asthma and COPD assessment. See the practice’s referral information.",
+          "url": "https://borderphysicians.com.au/physicians.html",
+          "sponsored": false,
+          "regions": [
+            "albury_upper_murray"
+          ]
+        },
+        {
+          "name": "Hunter New England – Respiratory outreach clinics",
+          "details": "John Hunter respiratory service lists outreach in Maitland, Muswellbrook, Moree and Narrabri. Confirm the clinic’s scope for complex airways disease and the local referral pathway.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/hnelhd/services/lung-health",
+          "sponsored": false,
+          "regions": [
+            "maitland_lower_hunter",
+            "upper_hunter",
+            "moree_narrabri"
+          ]
+        },
+        {
+          "name": "John Hunter Children’s Hospital – Paediatric Asthma Clinic",
+          "details": "Nurse consultant clinic for asthma and preschool wheeze. In-person or telehealth appointments. Families can book directly and GP referrals are accepted.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/hnelhd/services/child-and-family-health/child-lung-health",
+          "sponsored": false,
+          "regions": [
+            "newcastle_lake_macquarie"
+          ]
+        },
+        {
+          "name": "Shellharbour Hospital – Asthma Service",
+          "details": "Illawarra asthma education and self-management support at Mount Warrigal. Contact the service to confirm the intake pathway.",
+          "url": "https://www.islhd.health.nsw.gov.au/hospitals/shellharbour-hospital/services-clinics/asthma-services-adults-shellharbour-hospital",
+          "sponsored": false,
+          "regions": [
+            "shellharbour_kiama"
+          ]
+        },
+        {
+          "name": "Southwest Pulmonary & Sleep Centre – Oran Park",
+          "details": "Respiratory clinic for difficult-to-control asthma and COPD. On-site lung function testing. GP referrals accepted.",
+          "url": "https://swcpc.com.au/lung-specialist/",
+          "sponsored": false,
+          "regions": [
+            "camden_wollondilly"
+          ]
+        },
+        {
+          "name": "The Sutherland Hospital – Respiratory and Sleep Medicine",
+          "details": "Respiratory outpatient service in Caringbah covering asthma and COPD. The department lists electronic GP referrals. Review clinic criteria before referral.",
+          "url": "https://www.seslhd.health.nsw.gov.au/sutherland-hospital/services-clinics/directory/respiratory-and-sleep-medicine-department",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
         }
       ],
       "cpd": [],
@@ -3436,7 +3722,24 @@
             ]
           }
         ],
-        "tools": [],
+        "tools": [
+          {
+            "name": "Children’s Health Queensland – Croup severity and assessment flowchart",
+            "url": "https://www.childrens.health.qld.gov.au/__data/assets/pdf_file/0026/177218/CHQ-GDL-60004-Croup.pdf#page=11",
+            "description": "Paediatric emergency flowchart and severity table. Opens at the assessment pathway. Apply local escalation protocols.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "SCHN – virtualKIDS urgent care access",
+            "url": "https://www.schn.health.nsw.gov.au/services/virtualkids",
+            "description": "NSW family access for urgent, non-life-threatening illness in children up to 16 years. Entry via 1800MEDICARE triage. No direct paediatric booking. Do not delay emergency assessment.",
+            "regions": [
+              "nsw"
+            ]
+          }
+        ],
         "factsheets": [
           {
             "name": "RCH Kids Health Info – Croup",
@@ -3903,9 +4206,26 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "Children’s Health Queensland – Pain relief at home",
+            "url": "https://www.childrens.health.qld.gov.au/health-a-to-z/pain-relief-at-home",
+            "description": "Parent guide to paracetamol and ibuprofen for childhood pain and discomfort. Includes a dose record for use after clinical review.",
+            "regions": [
+              "national"
+            ]
           }
         ],
-        "tools": [],
+        "tools": [
+          {
+            "name": "Australian Commission – Middle ear infection antibiotic decision aid",
+            "url": "https://www.safetyandquality.gov.au/resources/middle-ear-infection-should-my-child-take-antibiotics",
+            "description": "Parent and clinician decision aid for discussing the likely benefits and harms of antibiotics for acute middle ear infection.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
         "factsheets": [
           {
             "name": "RCH Kids Health Info – Ear Infections and Otitis Media",
@@ -4427,6 +4747,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "NSW Health – COPD referral criteria",
+            "url": "https://www.health.nsw.gov.au/outpatients/referrals/Pages/chronic-obstructive-pulmonary-adult.aspx",
+            "description": "Adult public respiratory clinic thresholds, emergency exclusions and referral information.",
+            "regions": [
+              "nsw"
+            ]
           }
         ],
         "medications": [
@@ -4437,6 +4765,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "National Asthma Council – Asthma and COPD medications chart",
+            "url": "https://www.nationalasthma.org.au/resources/asthma-copd-medications-chart",
+            "description": "Visual reference to Australian COPD inhalers, combinations, active ingredients and device types.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "tools": [
@@ -4444,6 +4780,14 @@
             "name": "Lung Foundation Australia – COPD Action Plan",
             "url": "https://lungfoundation.com.au/support-resources/resource-hub/copd-action-plan-2/",
             "description": "Printable action plan for COPD flare-ups.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Lung Foundation Australia – Inhaler technique checklists",
+            "url": "https://lungfoundation.com.au/support-resources/resource-hub/inhaler-technique-device-specific-checklists/",
+            "description": "Device-by-device steps for checking inhaler technique at a COPD review.",
             "regions": [
               "national"
             ]
@@ -4756,6 +5100,84 @@
           "regions": [
             "central_coast"
           ]
+        },
+        {
+          "name": "Dr James Robertson – Border Physicians Group",
+          "details": "Respiratory and sleep physician at Border Physicians Group, West Albury. Clinic services include asthma and COPD assessment. See the practice’s referral information.",
+          "url": "https://borderphysicians.com.au/physicians.html",
+          "sponsored": false,
+          "regions": [
+            "albury_upper_murray"
+          ]
+        },
+        {
+          "name": "Hunter New England – Respiratory outreach clinics",
+          "details": "John Hunter respiratory service lists outreach in Maitland, Muswellbrook, Moree and Narrabri. Confirm the clinic’s scope for complex airways disease and the local referral pathway.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/hnelhd/services/lung-health",
+          "sponsored": false,
+          "regions": [
+            "maitland_lower_hunter",
+            "upper_hunter",
+            "moree_narrabri"
+          ]
+        },
+        {
+          "name": "Nelson Bay Community Health – Cardiopulmonary rehabilitation",
+          "details": "Port Stephens rehabilitation program. Referral required. Contact the service to check COPD suitability, intake and availability.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/nsw-health/service-directory/nelson-bay-community-health-service",
+          "sponsored": false,
+          "regions": [
+            "port_stephens"
+          ]
+        },
+        {
+          "name": "Southwest Pulmonary & Sleep Centre – Oran Park",
+          "details": "Respiratory clinic for difficult-to-control asthma and COPD. On-site lung function testing. GP referrals accepted.",
+          "url": "https://swcpc.com.au/lung-specialist/",
+          "sponsored": false,
+          "regions": [
+            "camden_wollondilly"
+          ]
+        },
+        {
+          "name": "Sydney LHD – Hospital in the Home",
+          "details": "GPs can discuss selected stable patients with the HITH doctor. Clinics at Canterbury, Balmain, Concord and RPA. Confirm catchment and acceptance. Unstable patients require emergency assessment.",
+          "url": "https://slhd.health.nsw.gov.au/hith",
+          "sponsored": false,
+          "regions": [
+            "bankstown_canterbury",
+            "inner_west"
+          ]
+        },
+        {
+          "name": "The Sutherland Hospital – Respiratory and Sleep Medicine",
+          "details": "Respiratory outpatient service in Caringbah covering asthma and COPD. The department lists electronic GP referrals. Review clinic criteria before referral.",
+          "url": "https://www.seslhd.health.nsw.gov.au/sutherland-hospital/services-clinics/directory/respiratory-and-sleep-medicine-department",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Western NSW – Cardiac and pulmonary rehabilitation",
+          "details": "GP referral is required. The district directory includes Bathurst, Mudgee, Orange, Dubbo, Bourke, Cobar and Coonamble. Confirm suitability and program dates locally.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wnswlhd/services/chronic-disease-management",
+          "sponsored": false,
+          "regions": [
+            "bathurst_lithgow_mudgee",
+            "lachlan_orange",
+            "dubbo",
+            "bourke_cobar_coonamble"
+          ]
+        },
+        {
+          "name": "Wollongong Hospital – Pulmonary Rehabilitation",
+          "details": "Exercise and education program for people with COPD and other chronic lung disease. Check eligibility and assessment arrangements.",
+          "url": "https://www.islhd.health.nsw.gov.au/hospitals/wollongong-hospital/services-clinics/pulmonary-rehabilitation-wollongong-hospital",
+          "sponsored": false,
+          "regions": [
+            "wollongong_dapto"
+          ]
         }
       ],
       "cpd": [],
@@ -4897,6 +5319,22 @@
             "name": "RACGP – GAD-7 Questionnaire",
             "url": "https://mentalhealth.racgp.org.au/getattachment/4c131ce1-501d-4e83-a96e-3f724b66e0a7/clinical-guideline-for-the-diagnosis-and-management-of-work-related-mental-health-conditions-in-general-practice.pdf#page=124",
             "description": "Generalised Anxiety Disorder 7-item scale in RACGP guideline appendix.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "NSW Health – Perinatal and Infant Mental Health Services",
+            "url": "https://www.health.nsw.gov.au/mentalhealth/services/parents/Pages/perinatal-infant-mental-health-services.aspx",
+            "description": "Statewide specialist care pathway for severe or complex perinatal mental illness or risk of recurrence during pregnancy and early parenthood. Check local eligibility.",
+            "regions": [
+              "nsw"
+            ]
+          },
+          {
+            "name": "THIS WAY UP – Generalised anxiety program",
+            "url": "https://thiswayup.org.au/what-we-treat/generalised-anxiety",
+            "description": "Online cognitive behavioural therapy for excessive worry. Check eligibility and enrolment options with the provider.",
             "regions": [
               "national"
             ]
@@ -5045,6 +5483,165 @@
           "regions": [
             "maitland_lower_hunter"
           ]
+        },
+        {
+          "name": "Bankstown Community Mental Health Service",
+          "details": "Adult team for complex mental health needs in the Bankstown area. Check catchment and intake criteria.",
+          "url": "https://www.swslhd.health.nsw.gov.au/MentalHealth/chBnk.html",
+          "sponsored": false,
+          "regions": [
+            "bankstown_canterbury"
+          ]
+        },
+        {
+          "name": "Bowral Community Mental Health Services",
+          "details": "Assessment and treatment for people in Wingecarribee Shire. Includes child, adolescent and adult services.",
+          "url": "https://www.swslhd.health.nsw.gov.au/bowral/mentalhealth.html",
+          "sponsored": false,
+          "regions": [
+            "southern_highlands"
+          ]
+        },
+        {
+          "name": "Broken Hill – Community mental health and drug and alcohol teams",
+          "details": "Integrated teams for complex mental health presentations. Check current referral arrangements with the Broken Hill service.",
+          "url": "https://www.nslhd.health.nsw.gov.au/ptc/Pages/Broken-Hill-MHDA-Services.aspx",
+          "sponsored": false,
+          "regions": [
+            "broken_hill_far_west"
+          ]
+        },
+        {
+          "name": "Central Coast – Adult Mental Health",
+          "details": "Specialist community and hospital care for adults with moderate to severe mental health problems. Check age and intake criteria.",
+          "url": "https://www.cclhd.health.nsw.gov.au/services/mental-health/adults/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
+        },
+        {
+          "name": "Illawarra Community Mental Health – Wollongong",
+          "details": "Adult community mental health assessment, triage and treatment in Wollongong. Check catchment and service thresholds.",
+          "url": "https://www.islhd.health.nsw.gov.au/hospitals/wollongong-hospital/services-clinics/illawarra-community-mental-health",
+          "sponsored": false,
+          "regions": [
+            "wollongong_dapto"
+          ]
+        },
+        {
+          "name": "Katoomba Community Mental Health",
+          "details": "Community mental health service in the Blue Mountains. Check intake arrangements for complex presentations.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/nsw-health/service-directory/mental-health-katoomba",
+          "sponsored": false,
+          "regions": [
+            "blue_mountains"
+          ]
+        },
+        {
+          "name": "Mid North Coast – Community mental health teams",
+          "details": "Community mental health assessment and support in Port Macquarie, Kempsey and Coffs Harbour. Intake is usually through the Mental Health Line.",
+          "url": "https://mnclhd.health.nsw.gov.au/mental-health-services/support-in-the-community/",
+          "sponsored": false,
+          "regions": [
+            "port_macquarie_kempsey",
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Murrumbidgee – Specialist community mental health teams",
+          "details": "GP referrals for complex mental health care. See the catchment table for Young, Griffith, Wagga Wagga and Tumut. Young coverage only in Young–Yass.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/mlhd/our-services/mental-health-services",
+          "sponsored": false,
+          "regions": [
+            "young_yass",
+            "griffith_western_riverina",
+            "wagga_wagga",
+            "tumut_snowy_valleys"
+          ]
+        },
+        {
+          "name": "Northern NSW – Community mental health teams",
+          "details": "Community assessment and treatment services with contacts for Grafton, Lismore, Byron and Tweed Valley. Check catchment and age stream.",
+          "url": "https://nnswlhd.health.nsw.gov.au/services/mental-health-services/community-mental-health",
+          "sponsored": false,
+          "regions": [
+            "clarence_valley",
+            "lismore_ballina_byron",
+            "tweed_valley"
+          ]
+        },
+        {
+          "name": "Nowra Community Mental Health",
+          "details": "Adult assessment and treatment for people in the Nowra catchment. Check eligibility with the mental health intake team.",
+          "url": "https://www.islhd.health.nsw.gov.au/services-clinics/nowra-community-mental-health",
+          "sponsored": false,
+          "regions": [
+            "shoalhaven"
+          ]
+        },
+        {
+          "name": "Penrith Adult Community Mental Health",
+          "details": "Adult community assessment and support for complex mental illness. Referrals via the NSW Mental Health Line.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/nsw-health/service-directory/community-mental-health-penrith",
+          "sponsored": false,
+          "regions": [
+            "penrith_st_marys"
+          ]
+        },
+        {
+          "name": "Perinatal and Infant Mental Health Service – Randwick",
+          "details": "Specialist support for severe, complex mental illness in pregnancy and early parenthood. Prince of Wales Hospital catchment. Check age, eligibility and intake criteria.",
+          "url": "https://www.seslhd.health.nsw.gov.au/perinatal-infant-mental-health-service-pimhs",
+          "sponsored": false,
+          "regions": [
+            "eastern_suburbs"
+          ]
+        },
+        {
+          "name": "Southern NSW – Specialist community mental health",
+          "details": "District service for complex mental health needs in Goulburn, Queanbeyan, Snowy Monaro, Eurobodalla, Bega Valley and Yass Valley. Confirm the local team through intake. Yass coverage only in Young–Yass.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/snswlhd/our-services/mental-health-services",
+          "sponsored": false,
+          "regions": [
+            "goulburn",
+            "queanbeyan",
+            "snowy_mountains",
+            "eurobodalla_bega_valley",
+            "young_yass"
+          ]
+        },
+        {
+          "name": "Sydney LHD – Community mental health teams",
+          "details": "Community mental health assessment and referral for complex presentations. Teams include Canterbury, Redfern, Camperdown, Marrickville, Croydon and Concord. Check the patient's catchment.",
+          "url": "https://slhd.health.nsw.gov.au/mental-health/community",
+          "sponsored": false,
+          "regions": [
+            "bankstown_canterbury",
+            "sydney_cbd_inner_south",
+            "inner_west"
+          ]
+        },
+        {
+          "name": "Western NSW – Community mental health teams",
+          "details": "Local teams include Bathurst, Mudgee, Orange, Dubbo and Bourke. The directory lists contact points by town. Check age stream and visiting schedules.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wnswlhd/services/mental-health-drug-alcohol/community-mental-health-services",
+          "sponsored": false,
+          "regions": [
+            "bathurst_lithgow_mudgee",
+            "lachlan_orange",
+            "dubbo",
+            "bourke_cobar_coonamble"
+          ]
+        },
+        {
+          "name": "Windsor Community Mental Health",
+          "details": "Community assessment and ongoing support for complex mental health needs. Referral via the NSW Mental Health Line.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/nsw-health/service-directory/community-mental-health-windsor",
+          "sponsored": false,
+          "regions": [
+            "hawkesbury_windsor"
+          ]
         }
       ],
       "cpd": [],
@@ -5158,6 +5755,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "NSW Health – Recurrent UTI referral criteria for nephrology",
+            "url": "https://www.health.nsw.gov.au/outpatients/referrals/Pages/kidney-stones-uti-adult.aspx",
+            "description": "Adult renal referral pathway for recurrent infections after other relevant causes are considered. Includes exclusions.",
+            "regions": [
+              "nsw"
+            ]
           }
         ],
         "medications": [
@@ -5175,6 +5780,14 @@
             "name": "Urine Dipstick Interpretation Guide",
             "url": "https://bpac.org.nz/bt/2013/june/urine-tests.aspx",
             "description": "Quick interpretation guide for urine dipstick findings in primary care.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "AJGP – Recurrent UTI assessment flowchart",
+            "url": "https://www1.racgp.org.au/getmedia/7d2f6272-0ac8-454b-8cf5-9d9a7895e8d9/AJGP-05-24-7004-FO-Wynn-Recurrent-UTI-Fig-1.pdf.aspx",
+            "description": "One-page clinical pathway for the history, examination and investigation of recurrent urinary tract infections.",
             "regions": [
               "national"
             ]
@@ -5333,6 +5946,37 @@
           "regions": [
             "central_coast"
           ]
+        },
+        {
+          "name": "Nepean Blue Mountains – Hospital in the Home",
+          "details": "GP referrals for eligible, clinically stable patients with skin infections or UTI requiring IV treatment. Check catchment and exclusions. In Bathurst–Lithgow–Mudgee only specified Lithgow localities are covered.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/nbmlhd/services/nbmlhd-hith/referring-clinicians/patient-eligibility",
+          "sponsored": false,
+          "regions": [
+            "hawkesbury_windsor",
+            "penrith_st_marys",
+            "blue_mountains",
+            "bathurst_lithgow_mudgee"
+          ]
+        },
+        {
+          "name": "St George Hospital – Hospital in the Home",
+          "details": "Hospital-level care for selected adults in the St George catchment, including complicated UTI, pneumonia, cellulitis and heart failure. Check eligibility and admission process. Unstable patients require emergency assessment.",
+          "url": "https://www.seslhd.health.nsw.gov.au/st-george-hospital/hospital-home-hith",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "Sydney LHD – Hospital in the Home",
+          "details": "GPs can discuss selected stable patients with the HITH doctor. Clinics at Canterbury, Balmain, Concord and RPA. Confirm catchment and acceptance. Unstable patients require emergency assessment.",
+          "url": "https://slhd.health.nsw.gov.au/hith",
+          "sponsored": false,
+          "regions": [
+            "bankstown_canterbury",
+            "inner_west"
+          ]
         }
       ],
       "cpd": [],
@@ -5448,6 +6092,14 @@
             "name": "Australian Medicines Handbook (AMH) - Eczema",
             "url": "https://amhonline.amh.net.au/search?t=therapeutic&q=atopic%20dermatitis",
             "description": "Search AMH for prescribing, dosing, contraindications, and interactions.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Royal Children’s Hospital – Topical corticosteroids for eczema",
+            "url": "https://www.rch.org.au/uploadedFiles/Main/Content/derm/knowing-your-childs-eczema-booklet%281%29.pdf#page=22",
+            "description": "Illustrated instructions for parents on applying topical corticosteroids. Opens at the relevant section of the eczema booklet.",
             "regions": [
               "national"
             ]
@@ -5726,6 +6378,24 @@
           "regions": [
             "lower_north_shore"
           ]
+        },
+        {
+          "name": "Concord Hospital – Clinical Immunology and Allergy",
+          "details": "Allergy service covering atopic dermatitis and allergic rhinitis. Check referral criteria and desensitisation assessment options.",
+          "url": "https://www.slhd.nsw.gov.au/concord/department-immunology-doctors.html",
+          "sponsored": false,
+          "regions": [
+            "inner_west"
+          ]
+        },
+        {
+          "name": "Westmead Hospital – Severe Eczema Clinic",
+          "details": "Specialist dermatology for severe or treatment-resistant eczema. Review the service’s triage criteria and referral requirements.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wslhd/services/dermatology",
+          "sponsored": false,
+          "regions": [
+            "parramatta_cumberland"
+          ]
         }
       ],
       "cpd": [],
@@ -5769,6 +6439,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "NSW Health – Thyroid referral criteria",
+            "url": "https://www.health.nsw.gov.au/outpatients/referrals/Pages/thyroid-parathyroid-adult.aspx",
+            "description": "Adult endocrine referral criteria, including when primary hypothyroidism is outside the usual outpatient scope.",
+            "regions": [
+              "nsw"
+            ]
           }
         ],
         "medications": [
@@ -5781,7 +6459,16 @@
             ]
           }
         ],
-        "tools": [],
+        "tools": [
+          {
+            "name": "RCPA Manual – Hypothyroidism test selection",
+            "url": "https://www.rcpa.edu.au/pathology-resources/rcpa-manual/clinical-presentations-and-diagnoses/h/hypothyroidism",
+            "description": "Test selection and monitoring reference for suspected hypothyroidism, including TSH and free T4.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
         "factsheets": [
           {
             "name": "Healthdirect – Hypothyroidism",
@@ -6217,7 +6904,16 @@
             ]
           }
         ],
-        "tools": [],
+        "tools": [
+          {
+            "name": "MDCalc – CRB-65 for community-acquired pneumonia",
+            "url": "https://www.mdcalc.com/calc/10604/crb-65-score-for-pneumonia-severity-crb-65",
+            "description": "Adult pneumonia severity score using four bedside observations. Use alongside clinical judgement and local escalation criteria.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
         "factsheets": [
           {
             "name": "RCH Kids Health Info – Pneumonia",
@@ -6443,6 +7139,25 @@
           "regions": [
             "st_george"
           ]
+        },
+        {
+          "name": "St George Hospital – Hospital in the Home",
+          "details": "Hospital-level care for selected adults in the St George catchment, including complicated UTI, pneumonia, cellulitis and heart failure. Check eligibility and admission process. Unstable patients require emergency assessment.",
+          "url": "https://www.seslhd.health.nsw.gov.au/st-george-hospital/hospital-home-hith",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "Sydney LHD – Hospital in the Home",
+          "details": "GPs can discuss selected stable patients with the HITH doctor. Clinics at Canterbury, Balmain, Concord and RPA. Confirm catchment and acceptance. Unstable patients require emergency assessment.",
+          "url": "https://slhd.health.nsw.gov.au/hith",
+          "sponsored": false,
+          "regions": [
+            "bankstown_canterbury",
+            "inner_west"
+          ]
         }
       ],
       "cpd": [],
@@ -6497,12 +7212,29 @@
             ]
           }
         ],
-        "tools": [],
+        "tools": [
+          {
+            "name": "DermNet – Visual guide to grading acne",
+            "url": "https://dermnetnz.org/topics/acne-vulgaris",
+            "description": "Clinical photographs and grading examples to distinguish mild, moderate and severe acne. See the acne grading section.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
         "factsheets": [
           {
             "name": "Healthdirect – Acne",
             "url": "https://www.healthdirect.gov.au/acne",
             "description": "Patient information on acne, symptoms, assessment, and management.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "All About Acne – Isotretinoin patient guide",
+            "url": "https://acne.org.au/treatments/acne-medication/isotretinoin/",
+            "description": "Patient information about oral isotretinoin, adverse effects and precautions to discuss with the prescriber.",
             "regions": [
               "national"
             ]
@@ -6699,6 +7431,15 @@
           "regions": [
             "lower_north_shore"
           ]
+        },
+        {
+          "name": "Westmead Hospital – Dermatology",
+          "details": "Public dermatology assessment for severe acne meeting the hospital’s referral criteria. See prior therapy and severity requirements.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wslhd/services/dermatology",
+          "sponsored": false,
+          "regions": [
+            "parramatta_cumberland"
+          ]
         }
       ],
       "cpd": [],
@@ -6749,9 +7490,26 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "NSW Health – Psychostimulant prescribing approvals",
+            "url": "https://www.health.nsw.gov.au/pharmaceutical/prescribers/Pages/prescribe-psychostimulant.aspx",
+            "description": "Current NSW prescriber pathways, including GP continuation and endorsed prescribing, application requirements and exceptions.",
+            "regions": [
+              "nsw"
+            ]
           }
         ],
-        "tools": [],
+        "tools": [
+          {
+            "name": "MDCalc – Adult ADHD Self-Report Scale (ASRS v1.1)",
+            "url": "https://www.mdcalc.com/calc/1730/adult-self-report-scale-asrs-adhd",
+            "description": "Adult ADHD symptom screening questionnaire. A positive screen requires a full clinical assessment.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
         "factsheets": [
           {
             "name": "Healthdirect – ADHD",
@@ -6924,6 +7682,26 @@
           "regions": [
             "sutherland_shire"
           ]
+        },
+        {
+          "name": "Dr Bijender Gautam – Macarthur Paediatrics",
+          "details": "Paediatric assessment of ADHD and developmental concerns. The practice lists Campbelltown and Camden rooms. Confirm the clinician’s site and intake status.",
+          "url": "https://macarthurpaediatrics.com.au/dr-bijender-gautam/",
+          "sponsored": false,
+          "regions": [
+            "campbelltown",
+            "camden_wollondilly"
+          ]
+        },
+        {
+          "name": "Dr Martina Popelkova – Macarthur Paediatrics",
+          "details": "Consultant paediatrician with an interest in ADHD. The practice lists Campbelltown and Camden rooms. Confirm the clinician’s location and new assessment availability.",
+          "url": "https://macarthurpaediatrics.com.au/dr-martina/",
+          "sponsored": false,
+          "regions": [
+            "campbelltown",
+            "camden_wollondilly"
+          ]
         }
       ],
       "cpd": [],
@@ -6976,7 +7754,24 @@
             ]
           }
         ],
-        "tools": [],
+        "tools": [
+          {
+            "name": "Children’s Health Queensland – Bronchiolitis assessment flowchart",
+            "url": "https://www.childrens.health.qld.gov.au/__data/assets/pdf_file/0038/176879/CHQ-GDL-60012-bronchiolitis.pdf#page=11",
+            "description": "Infant bronchiolitis assessment and escalation pathway for emergency settings. Opens at the flowchart.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "SCHN – virtualKIDS urgent care access",
+            "url": "https://www.schn.health.nsw.gov.au/services/virtualkids",
+            "description": "NSW family access for urgent, non-life-threatening illness in children up to 16 years. Entry via 1800MEDICARE triage. No direct paediatric booking. Do not delay emergency assessment.",
+            "regions": [
+              "nsw"
+            ]
+          }
+        ],
         "factsheets": [
           {
             "name": "Healthdirect – Bronchiolitis",
@@ -7418,7 +8213,16 @@
             ]
           }
         ],
-        "tools": [],
+        "tools": [
+          {
+            "name": "Queensland Health – Cellulitis pathway for residential aged care",
+            "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0029/1138871/23.Cellulitis.pdf",
+            "description": "Assessment and escalation flowchart specifically for residential aged care. Use local transfer and prescribing protocols.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
         "factsheets": [
           {
             "name": "Healthdirect – Cellulitis",
@@ -7432,6 +8236,14 @@
             "name": "RCH – Cellulitis in Children",
             "url": "https://www.rch.org.au/kidsinfo/fact_sheets/Cellulitis/",
             "description": "Parent information about cellulitis in children.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "NSW Emergency Care Institute – Cellulitis aftercare",
+            "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/ed-factsheets/cellulitis",
+            "description": "Patient guide to monitoring skin changes, treatment and when to return for urgent assessment.",
             "regions": [
               "national"
             ]
@@ -7501,6 +8313,37 @@
           "regions": [
             "sutherland_shire"
           ]
+        },
+        {
+          "name": "Nepean Blue Mountains – Hospital in the Home",
+          "details": "GP referrals for eligible, clinically stable patients with skin infections or UTI requiring IV treatment. Check catchment and exclusions. In Bathurst–Lithgow–Mudgee only specified Lithgow localities are covered.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/nbmlhd/services/nbmlhd-hith/referring-clinicians/patient-eligibility",
+          "sponsored": false,
+          "regions": [
+            "hawkesbury_windsor",
+            "penrith_st_marys",
+            "blue_mountains",
+            "bathurst_lithgow_mudgee"
+          ]
+        },
+        {
+          "name": "St George Hospital – Hospital in the Home",
+          "details": "Hospital-level care for selected adults in the St George catchment, including complicated UTI, pneumonia, cellulitis and heart failure. Check eligibility and admission process. Unstable patients require emergency assessment.",
+          "url": "https://www.seslhd.health.nsw.gov.au/st-george-hospital/hospital-home-hith",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "Sydney LHD – Hospital in the Home",
+          "details": "GPs can discuss selected stable patients with the HITH doctor. Clinics at Canterbury, Balmain, Concord and RPA. Confirm catchment and acceptance. Unstable patients require emergency assessment.",
+          "url": "https://slhd.health.nsw.gov.au/hith",
+          "sponsored": false,
+          "regions": [
+            "bankstown_canterbury",
+            "inner_west"
+          ]
         }
       ],
       "cpd": [],
@@ -7555,12 +8398,37 @@
             ]
           }
         ],
-        "tools": [],
+        "tools": [
+          {
+            "name": "Lord Howe Island – Gower Wilson Memorial Hospital contact",
+            "url": "https://www.seslhd.health.nsw.gov.au/gower-wilson/hospitals/gower-wilson-memorial-hospital",
+            "description": "Local hospital contact for clinicians arranging acute care. Complex cases transfer to the mainland. Use emergency services for suspected acute coronary syndrome.",
+            "regions": [
+              "lord_howe_island"
+            ]
+          },
+          {
+            "name": "NSW Health – Chest pain red flags and referral checklist",
+            "url": "https://www.health.nsw.gov.au/outpatients/referrals/Pages/chest-pain-tightness-adult.aspx",
+            "description": "Adult emergency exclusions, outpatient criteria and required referral information. Acute suspected coronary syndromes require emergency assessment.",
+            "regions": [
+              "nsw"
+            ]
+          }
+        ],
         "factsheets": [
           {
             "name": "Healthdirect – Chest Pain",
             "url": "https://www.healthdirect.gov.au/chest-pain",
             "description": "Patient information on chest pain, symptoms, assessment, and management.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Heart Foundation – Heart attack warning signs and action plan",
+            "url": "https://www.heartfoundation.org.au/your-heart/heart-attack-warning-signs",
+            "description": "Downloadable patient action plans and videos on recognising and responding to possible heart attack symptoms.",
             "regions": [
               "national"
             ]
@@ -8167,6 +9035,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "NSW Health – Chronic kidney disease referral criteria",
+            "url": "https://www.health.nsw.gov.au/outpatients/referrals/Pages/chronic-kidney-disease-adult.aspx",
+            "description": "Adult nephrology criteria, urgency categories and required pathology results.",
+            "regions": [
+              "nsw"
+            ]
           }
         ],
         "medications": [
@@ -8179,7 +9055,24 @@
             ]
           }
         ],
-        "tools": [],
+        "tools": [
+          {
+            "name": "Kidney Health Australia – CKD sick day action plan",
+            "url": "https://kidney.org.au/wp-content/uploads/2025/12/KHA-How-To-Sick-Day-Action-Plan-single.pdf",
+            "description": "Printable template for the clinician and patient to document individual medication instructions and contacts during illness.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Kidney Health Australia – eGFR calculator",
+            "url": "https://kidney.org.au/health-professionals/egfr-calculator/",
+            "description": "Estimate adult glomerular filtration rate from serum creatinine, age and sex. Check the calculator’s limitations.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
         "factsheets": [
           {
             "name": "Healthdirect – Chronic Kidney Disease",
@@ -8425,6 +9318,28 @@
           "regions": [
             "bathurst_lithgow_mudgee"
           ]
+        },
+        {
+          "name": "Dr Jack Heron – Border Physicians Group",
+          "details": "Nephrologist at Border Physicians Group, West Albury. Kidney impairment, proteinuria and early-onset or resistant hypertension. See the profile for public and private referral contacts.",
+          "url": "https://borderphysicians.com.au/physicians.html",
+          "sponsored": false,
+          "regions": [
+            "albury_upper_murray"
+          ]
+        },
+        {
+          "name": "Murrumbidgee – Renal Stream Service",
+          "details": "District kidney care for diagnosed kidney disease. Referral through Community Care Intake. Check local eligibility and review location. In Young–Yass this covers the Young area.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/mlhd/our-services/chronic-disease-management",
+          "sponsored": false,
+          "regions": [
+            "young_yass",
+            "griffith_western_riverina",
+            "wagga_wagga",
+            "tumut_snowy_valleys",
+            "lower_murray"
+          ]
         }
       ],
       "cpd": [],
@@ -8467,6 +9382,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "NSW Health – Altered bowel habit in children",
+            "url": "https://www.health.nsw.gov.au/outpatients/referrals/Pages/bowel-habits-paediatric.aspx",
+            "description": "Paediatric gastroenterology exclusions, red flags and referral information for persistent constipation and other altered bowel habits.",
+            "regions": [
+              "nsw"
+            ]
           }
         ],
         "medications": [
@@ -8474,6 +9397,14 @@
             "name": "Australian Medicines Handbook (AMH) - Constipation",
             "url": "https://amhonline.amh.net.au/search?t=class&q=laxatives",
             "description": "Search AMH for laxatives prescribing, dosing, contraindications, and interactions.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Children’s Health Queensland – Paediatric constipation medication chart",
+            "url": "https://www.childrens.health.qld.gov.au/__data/assets/pdf_file/0021/174162/constipation-flowchart-and-medications.pdf#page=2",
+            "description": "Paediatric disimpaction and maintenance treatment tables. Opens at the medication chart.",
             "regions": [
               "national"
             ]
@@ -8924,6 +9855,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "Healthdirect – Antidepressant medicines",
+            "url": "https://www.healthdirect.gov.au/medicines/antidepressants",
+            "description": "Patient information about types of antidepressants, expected effects, side effects and medication review.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "tools": [
@@ -8950,6 +9889,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "NSW Health – Perinatal and Infant Mental Health Services",
+            "url": "https://www.health.nsw.gov.au/mentalhealth/services/parents/Pages/perinatal-infant-mental-health-services.aspx",
+            "description": "Statewide specialist care pathway for severe or complex perinatal mental illness or risk of recurrence during pregnancy and early parenthood. Check local eligibility.",
+            "regions": [
+              "nsw"
+            ]
           }
         ],
         "factsheets": [
@@ -8957,6 +9904,14 @@
             "name": "Healthdirect – Depression",
             "url": "https://www.healthdirect.gov.au/depression",
             "description": "Patient information on depression, symptoms, assessment, and management.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "RACGP – Reducing or stopping antidepressants",
+            "url": "https://www.racgp.org.au/getattachment/72192aed-9430-4f8c-bc53-e718a88d9a0f/Reducing-or-ceasing-your-antidepressants.aspx",
+            "description": "Patient handout to support a planned discussion about withdrawal symptoms, dose reduction and follow-up with the prescriber.",
             "regions": [
               "national"
             ]
@@ -9062,6 +10017,165 @@
           "regions": [
             "maitland_lower_hunter"
           ]
+        },
+        {
+          "name": "Bankstown Community Mental Health Service",
+          "details": "Adult team for complex mental health needs in the Bankstown area. Check catchment and intake criteria.",
+          "url": "https://www.swslhd.health.nsw.gov.au/MentalHealth/chBnk.html",
+          "sponsored": false,
+          "regions": [
+            "bankstown_canterbury"
+          ]
+        },
+        {
+          "name": "Bowral Community Mental Health Services",
+          "details": "Assessment and treatment for people in Wingecarribee Shire. Includes child, adolescent and adult services.",
+          "url": "https://www.swslhd.health.nsw.gov.au/bowral/mentalhealth.html",
+          "sponsored": false,
+          "regions": [
+            "southern_highlands"
+          ]
+        },
+        {
+          "name": "Broken Hill – Community mental health and drug and alcohol teams",
+          "details": "Integrated teams for complex mental health presentations. Check current referral arrangements with the Broken Hill service.",
+          "url": "https://www.nslhd.health.nsw.gov.au/ptc/Pages/Broken-Hill-MHDA-Services.aspx",
+          "sponsored": false,
+          "regions": [
+            "broken_hill_far_west"
+          ]
+        },
+        {
+          "name": "Central Coast – Adult Mental Health",
+          "details": "Specialist community and hospital care for adults with moderate to severe mental health problems. Check age and intake criteria.",
+          "url": "https://www.cclhd.health.nsw.gov.au/services/mental-health/adults/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
+        },
+        {
+          "name": "Illawarra Community Mental Health – Wollongong",
+          "details": "Adult community mental health assessment, triage and treatment in Wollongong. Check catchment and service thresholds.",
+          "url": "https://www.islhd.health.nsw.gov.au/hospitals/wollongong-hospital/services-clinics/illawarra-community-mental-health",
+          "sponsored": false,
+          "regions": [
+            "wollongong_dapto"
+          ]
+        },
+        {
+          "name": "Katoomba Community Mental Health",
+          "details": "Community mental health service in the Blue Mountains. Check intake arrangements for complex presentations.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/nsw-health/service-directory/mental-health-katoomba",
+          "sponsored": false,
+          "regions": [
+            "blue_mountains"
+          ]
+        },
+        {
+          "name": "Mid North Coast – Community mental health teams",
+          "details": "Community mental health assessment and support in Port Macquarie, Kempsey and Coffs Harbour. Intake is usually through the Mental Health Line.",
+          "url": "https://mnclhd.health.nsw.gov.au/mental-health-services/support-in-the-community/",
+          "sponsored": false,
+          "regions": [
+            "port_macquarie_kempsey",
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Murrumbidgee – Specialist community mental health teams",
+          "details": "GP referrals for complex mental health care. See the catchment table for Young, Griffith, Wagga Wagga and Tumut. Young coverage only in Young–Yass.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/mlhd/our-services/mental-health-services",
+          "sponsored": false,
+          "regions": [
+            "young_yass",
+            "griffith_western_riverina",
+            "wagga_wagga",
+            "tumut_snowy_valleys"
+          ]
+        },
+        {
+          "name": "Northern NSW – Community mental health teams",
+          "details": "Community assessment and treatment services with contacts for Grafton, Lismore, Byron and Tweed Valley. Check catchment and age stream.",
+          "url": "https://nnswlhd.health.nsw.gov.au/services/mental-health-services/community-mental-health",
+          "sponsored": false,
+          "regions": [
+            "clarence_valley",
+            "lismore_ballina_byron",
+            "tweed_valley"
+          ]
+        },
+        {
+          "name": "Nowra Community Mental Health",
+          "details": "Adult assessment and treatment for people in the Nowra catchment. Check eligibility with the mental health intake team.",
+          "url": "https://www.islhd.health.nsw.gov.au/services-clinics/nowra-community-mental-health",
+          "sponsored": false,
+          "regions": [
+            "shoalhaven"
+          ]
+        },
+        {
+          "name": "Penrith Adult Community Mental Health",
+          "details": "Adult community assessment and support for complex mental illness. Referrals via the NSW Mental Health Line.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/nsw-health/service-directory/community-mental-health-penrith",
+          "sponsored": false,
+          "regions": [
+            "penrith_st_marys"
+          ]
+        },
+        {
+          "name": "Perinatal and Infant Mental Health Service – Randwick",
+          "details": "Specialist support for severe, complex mental illness in pregnancy and early parenthood. Prince of Wales Hospital catchment. Check age, eligibility and intake criteria.",
+          "url": "https://www.seslhd.health.nsw.gov.au/perinatal-infant-mental-health-service-pimhs",
+          "sponsored": false,
+          "regions": [
+            "eastern_suburbs"
+          ]
+        },
+        {
+          "name": "Southern NSW – Specialist community mental health",
+          "details": "District service for complex mental health needs in Goulburn, Queanbeyan, Snowy Monaro, Eurobodalla, Bega Valley and Yass Valley. Confirm the local team through intake. Yass coverage only in Young–Yass.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/snswlhd/our-services/mental-health-services",
+          "sponsored": false,
+          "regions": [
+            "goulburn",
+            "queanbeyan",
+            "snowy_mountains",
+            "eurobodalla_bega_valley",
+            "young_yass"
+          ]
+        },
+        {
+          "name": "Sydney LHD – Community mental health teams",
+          "details": "Community mental health assessment and referral for complex presentations. Teams include Canterbury, Redfern, Camperdown, Marrickville, Croydon and Concord. Check the patient's catchment.",
+          "url": "https://slhd.health.nsw.gov.au/mental-health/community",
+          "sponsored": false,
+          "regions": [
+            "bankstown_canterbury",
+            "sydney_cbd_inner_south",
+            "inner_west"
+          ]
+        },
+        {
+          "name": "Western NSW – Community mental health teams",
+          "details": "Local teams include Bathurst, Mudgee, Orange, Dubbo and Bourke. The directory lists contact points by town. Check age stream and visiting schedules.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wnswlhd/services/mental-health-drug-alcohol/community-mental-health-services",
+          "sponsored": false,
+          "regions": [
+            "bathurst_lithgow_mudgee",
+            "lachlan_orange",
+            "dubbo",
+            "bourke_cobar_coonamble"
+          ]
+        },
+        {
+          "name": "Windsor Community Mental Health",
+          "details": "Community assessment and ongoing support for complex mental health needs. Referral via the NSW Mental Health Line.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/nsw-health/service-directory/community-mental-health-windsor",
+          "sponsored": false,
+          "regions": [
+            "hawkesbury_windsor"
+          ]
         }
       ],
       "cpd": [],
@@ -9110,6 +10224,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "NSW Health – Upper gastrointestinal referral criteria",
+            "url": "https://www.health.nsw.gov.au/outpatients/referrals/Pages/gastrointestinal-dysfunction.aspx",
+            "description": "Adult referral criteria for reflux, heartburn and dyspepsia, with alarm features and investigation requirements.",
+            "regions": [
+              "nsw"
+            ]
           }
         ],
         "medications": [
@@ -9130,12 +10252,29 @@
             ]
           }
         ],
-        "tools": [],
+        "tools": [
+          {
+            "name": "Deprescribing.org – Proton pump inhibitor review algorithm",
+            "url": "https://deprescribing.org/wp-content/uploads/2018/08/ppi-deprescribing-algorithm_2018_En.pdf",
+            "description": "Canadian decision aid for checking ongoing indications, exclusions and follow-up before reducing a PPI. Use local prescribing guidance.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
         "factsheets": [
           {
             "name": "Healthdirect – GORD (Reflux)",
             "url": "https://www.healthdirect.gov.au/gord-reflux",
             "description": "Patient information on gastro-oesophageal reflux disease, symptoms, assessment, and management.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "NSW Emergency Care Institute – Reflux aftercare",
+            "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/ed-factsheets/gastro-oesophageal-reflux-disease",
+            "description": "Reflux symptoms, self-care measures and when to seek further assessment.",
             "regions": [
               "national"
             ]
@@ -9539,12 +10678,29 @@
             ]
           }
         ],
-        "tools": [],
+        "tools": [
+          {
+            "name": "MDCalc – Acute gout diagnosis rule",
+            "url": "https://www.mdcalc.com/calc/2175/acute-gout-diagnosis-rule",
+            "description": "Estimates the likelihood of gout in acute monoarthritis. It cannot exclude septic arthritis.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
         "factsheets": [
           {
             "name": "Healthdirect – Gout",
             "url": "https://www.healthdirect.gov.au/gout",
             "description": "Patient information on gout, symptoms, assessment, and management.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Arthritis Australia – What about gout?",
+            "url": "https://arthritisaustralia.com.au/wordpress/wp-content/uploads/2024/11/What_About_Gout_FactSheet_v10.pdf",
+            "description": "Printable patient guide to gout flares, ongoing management and preventing recurrence.",
             "regions": [
               "national"
             ]
@@ -9741,6 +10897,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "NSW Emergency Care Institute – Acute headache red flags",
+            "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/tools/neurology/headache",
+            "description": "Clinical features, differential diagnoses and red flags for acute headache in the emergency setting.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "factsheets": [
@@ -9748,6 +10912,14 @@
             "name": "Healthdirect – Headache",
             "url": "https://www.healthdirect.gov.au/headaches",
             "description": "Patient information on headache, symptoms, assessment, and management.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Migraine & Headache Australia – Medication overuse headache",
+            "url": "https://headacheaustralia.org.au/headachetypes/medication-overuse-headache/",
+            "description": "Explains how frequent use of acute headache medicines can contribute to persistent headaches and the importance of clinician review.",
             "regions": [
               "national"
             ]
@@ -9988,6 +11160,16 @@
           "regions": [
             "central_coast"
           ]
+        },
+        {
+          "name": "Dr Louise Rigney – North Sydney and Roseville",
+          "details": "Neurologist specialising in headache and migraine. The Headache Clinic in North Sydney and Neurology NSW in Roseville. See each practice’s referral details.",
+          "url": "https://www.louiserigney.com/",
+          "sponsored": false,
+          "regions": [
+            "lower_north_shore",
+            "upper_north_shore"
+          ]
         }
       ],
       "cpd": [],
@@ -10041,6 +11223,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "AJGP – Heart failure pharmacotherapy in general practice",
+            "url": "https://www1.racgp.org.au/getattachment/d111047b-6343-4ca0-8ea5-3aa760f46583/The-evolving-face-of-heart-failure-management.aspx",
+            "description": "Review of heart failure management, including the role of ARNIs and SGLT2 inhibitors in reduced ejection fraction.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "tools": [
@@ -10050,6 +11240,14 @@
             "description": "Clinical tools supporting implementation of heart failure guidance.",
             "regions": [
               "national"
+            ]
+          },
+          {
+            "name": "NSW ACI – Flexible diuretic action plan for heart failure",
+            "url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0008/958472/ACI-Flexible-Diuretic-Regimen-Action-Plan.pdf",
+            "description": "Printable plan for completion by the treating clinician with individual weight, medication and escalation instructions.",
+            "regions": [
+              "nsw"
             ]
           }
         ],
@@ -10648,6 +11846,46 @@
           "regions": [
             "shellharbour_kiama"
           ]
+        },
+        {
+          "name": "St George Hospital – Heart Failure Clinic",
+          "details": "Kogarah cardiology clinic for people with diagnosed heart failure. GP referral and appointment details on the service page.",
+          "url": "https://www.seslhd.health.nsw.gov.au/st-george-hospital/heart-support-service",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "St George Hospital – Hospital in the Home",
+          "details": "Hospital-level care for selected adults in the St George catchment, including complicated UTI, pneumonia, cellulitis and heart failure. Check eligibility and admission process. Unstable patients require emergency assessment.",
+          "url": "https://www.seslhd.health.nsw.gov.au/st-george-hospital/hospital-home-hith",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "Sydney LHD – Hospital in the Home",
+          "details": "GPs can discuss selected stable patients with the HITH doctor. Clinics at Canterbury, Balmain, Concord and RPA. Confirm catchment and acceptance. Unstable patients require emergency assessment.",
+          "url": "https://slhd.health.nsw.gov.au/hith",
+          "sponsored": false,
+          "regions": [
+            "bankstown_canterbury",
+            "inner_west"
+          ]
+        },
+        {
+          "name": "Western NSW – Cardiac and pulmonary rehabilitation",
+          "details": "GP referral is required. The district directory includes Bathurst, Mudgee, Orange, Dubbo, Bourke, Cobar and Coonamble. Confirm suitability and program dates locally.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/wnswlhd/services/chronic-disease-management",
+          "sponsored": false,
+          "regions": [
+            "bathurst_lithgow_mudgee",
+            "lachlan_orange",
+            "dubbo",
+            "bourke_cobar_coonamble"
+          ]
         }
       ],
       "cpd": [],
@@ -10690,6 +11928,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "NSW Health – Iron deficiency referral to gastroenterology",
+            "url": "https://www.health.nsw.gov.au/outpatients/referrals/Pages/iron-deficiency.aspx",
+            "description": "Adult public gastroenterology referral criteria, urgency and investigation requirements for iron deficiency.",
+            "regions": [
+              "nsw"
+            ]
           }
         ],
         "medications": [
@@ -10700,9 +11946,26 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "Lifeblood – Oral and intravenous iron replacement",
+            "url": "https://www.lifeblood.com.au/health-professionals/clinical-practice/clinical-indications/iron-deficiency-anaemia/treating",
+            "description": "Choosing oral or intravenous iron, formulation differences, safety and monitoring in iron deficiency anaemia.",
+            "regions": [
+              "national"
+            ]
           }
         ],
-        "tools": [],
+        "tools": [
+          {
+            "name": "MDCalc – Ganzoni iron deficit calculator",
+            "url": "https://www.mdcalc.com/calc/10139/ganzoni-equation-iron-deficiency-anemia",
+            "description": "Estimates total iron deficit. Check haemoglobin units, product-specific dosing limits and the local infusion protocol separately.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
         "factsheets": [
           {
             "name": "Healthdirect – Iron Deficiency",
@@ -10904,6 +12167,15 @@
           "regions": [
             "bathurst_lithgow_mudgee"
           ]
+        },
+        {
+          "name": "Manning Valley Medical Practice – Taree",
+          "details": "General practice offering iron infusions. Confirm whether external referrals are accepted, as well as fees and booking requirements.",
+          "url": "https://mvmp.com.au/specialist-medical-services/",
+          "sponsored": false,
+          "regions": [
+            "taree_great_lakes"
+          ]
         }
       ],
       "cpd": [],
@@ -10947,6 +12219,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "NSW Health – Adult back pain referral criteria",
+            "url": "https://www.health.nsw.gov.au/outpatients/referrals/Pages/back-pain-adult.aspx",
+            "description": "Emergency features, orthopaedic referral criteria and supporting information for adult back pain.",
+            "regions": [
+              "nsw"
+            ]
           }
         ],
         "medications": [
@@ -10959,12 +12239,29 @@
             ]
           }
         ],
-        "tools": [],
+        "tools": [
+          {
+            "name": "NSW ACI – Örebro short musculoskeletal pain questionnaire",
+            "url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0003/212907/Orebro-musculoskeletal-pain-questionnaire-shortform.pdf",
+            "description": "Short questionnaire for identifying factors associated with persistent disability and work absence in musculoskeletal pain.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
         "factsheets": [
           {
             "name": "Healthdirect – Low Back Pain",
             "url": "https://www.healthdirect.gov.au/back-pain",
             "description": "Patient information on low back pain, symptoms, assessment, and management.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Australian Commission – Common questions about low back pain",
+            "url": "https://www.safetyandquality.gov.au/sites/default/files/resources/attachments/low_back_pain_ccs_-_common_questions_about_low_back_pain_-_final_accessible_version.pdf",
+            "description": "Printable answers about imaging, staying active and recovery for people with low back pain.",
             "regions": [
               "national"
             ]
@@ -11079,6 +12376,136 @@
           "regions": [
             "lachlan_orange"
           ]
+        },
+        {
+          "name": "Coffs Harbour Chronic Pain Service",
+          "details": "Adult multidisciplinary pain service for persistent, complex low back pain. Medicare only. Compensable claims are excluded. Check catchment, referral criteria and available programs.",
+          "url": "https://aci.health.nsw.gov.au/networks/pain-management/resources/services-directory/coffs-harbour-chronic-pain-service",
+          "sponsored": false,
+          "regions": [
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Concord Hospital – Multidisciplinary Pain Clinic",
+          "details": "Adult multidisciplinary pain service for persistent, complex low back pain. Check catchment, referral criteria and available programs.",
+          "url": "https://aci.health.nsw.gov.au/networks/pain-management/resources/services-directory/concord-hospital",
+          "sponsored": false,
+          "regions": [
+            "inner_west"
+          ]
+        },
+        {
+          "name": "Gosford Hospital Pain Clinic",
+          "details": "Adult multidisciplinary pain service for persistent, complex low back pain. Check catchment, referral criteria and available programs.",
+          "url": "https://aci.health.nsw.gov.au/networks/pain-management/resources/services-directory/gosford-hospital-pain-clinic",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
+        },
+        {
+          "name": "Greenwich Hospital Pain Clinic",
+          "details": "Adult multidisciplinary pain service for persistent, complex low back pain. Check catchment, referral criteria and available programs.",
+          "url": "https://aci.health.nsw.gov.au/networks/pain-management/resources/services-directory/greenwich-hospital-pain-clinic",
+          "sponsored": false,
+          "regions": [
+            "lower_north_shore"
+          ]
+        },
+        {
+          "name": "Illawarra Shoalhaven Chronic Pain Service – Port Kembla",
+          "details": "Adult multidisciplinary pain service for persistent, complex low back pain. Check catchment, referral criteria and available programs.",
+          "url": "https://aci.health.nsw.gov.au/networks/pain-management/resources/services-directory/illawarra-shoalhaven-chronic-pain-service",
+          "sponsored": false,
+          "regions": [
+            "wollongong_dapto"
+          ]
+        },
+        {
+          "name": "Lismore Base Hospital – Multidisciplinary Pain Management Service",
+          "details": "Adult multidisciplinary pain service for persistent, complex low back pain. Check catchment, referral criteria and available programs.",
+          "url": "https://aci.health.nsw.gov.au/networks/pain-management/resources/services-directory/northern-nsw-lhd",
+          "sponsored": false,
+          "regions": [
+            "lismore_ballina_byron"
+          ]
+        },
+        {
+          "name": "Liverpool Hospital – Department of Pain Medicine",
+          "details": "Adult multidisciplinary pain service for persistent, complex low back pain. Check catchment, referral criteria and available programs.",
+          "url": "https://aci.health.nsw.gov.au/networks/pain-management/resources/services-directory/liverpool-hospital",
+          "sponsored": false,
+          "regions": [
+            "liverpool_green_valley"
+          ]
+        },
+        {
+          "name": "Nepean Hospital – Pain Management Unit",
+          "details": "Adult multidisciplinary pain service for persistent, complex low back pain. Check catchment, referral criteria and available programs.",
+          "url": "https://aci.health.nsw.gov.au/networks/pain-management/resources/services-directory/nepean-hospital",
+          "sponsored": false,
+          "regions": [
+            "penrith_st_marys"
+          ]
+        },
+        {
+          "name": "Royal North Shore Hospital – Pain Management",
+          "details": "Adult multidisciplinary pain service for persistent, complex low back pain. Check catchment, referral criteria and available programs.",
+          "url": "https://aci.health.nsw.gov.au/networks/pain-management/resources/services-directory/royal-north-shore-hospital",
+          "sponsored": false,
+          "regions": [
+            "lower_north_shore"
+          ]
+        },
+        {
+          "name": "RPA Pain Management Centre",
+          "details": "Adult multidisciplinary pain service for persistent, complex low back pain. Check catchment, referral criteria and available programs.",
+          "url": "https://aci.health.nsw.gov.au/networks/pain-management/resources/services-directory/royal-prince-alfred-hospital",
+          "sponsored": false,
+          "regions": [
+            "inner_west"
+          ]
+        },
+        {
+          "name": "Southern NSW – Pain Coordination Service",
+          "details": "For persistent pain affecting daily life. Health professional referral through Central Intake. Check local availability. In Young–Yass this service covers Yass Valley.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/snswlhd/our-services/chronic-disease-management",
+          "sponsored": false,
+          "regions": [
+            "goulburn",
+            "queanbeyan",
+            "snowy_mountains",
+            "eurobodalla_bega_valley",
+            "young_yass"
+          ]
+        },
+        {
+          "name": "St Vincent’s Hospital – Chronic Pain Service",
+          "details": "Adult multidisciplinary pain service for persistent, complex low back pain. Check catchment, referral criteria and available programs.",
+          "url": "https://aci.health.nsw.gov.au/networks/pain-management/resources/services-directory/st-vincents-hospital",
+          "sponsored": false,
+          "regions": [
+            "sydney_cbd_inner_south"
+          ]
+        },
+        {
+          "name": "Tamworth Integrated Pain Service",
+          "details": "Adult chronic pain service for persistent, complex back pain. Select Tamworth in the NSW ACI directory to check contact details, programs and eligibility.",
+          "url": "https://aci.health.nsw.gov.au/networks/pain-management/resources/services-directory",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah"
+          ]
+        },
+        {
+          "name": "Westmead Pain Management Centre",
+          "details": "Adult multidisciplinary pain service for persistent, complex low back pain. Check catchment, referral criteria and available programs.",
+          "url": "https://aci.health.nsw.gov.au/networks/pain-management/resources/services-directory/westmead-hospital",
+          "sponsored": false,
+          "regions": [
+            "parramatta_cumberland"
+          ]
         }
       ],
       "cpd": [],
@@ -11132,6 +12559,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "Migraine & Headache Australia – Migraine drug directory",
+            "url": "https://headacheaustralia.org.au/migraine-drug-directory/",
+            "description": "Australian medicine names and formulations for discussing acute and preventive options. Check prescribing details in AMH.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "tools": [
@@ -11142,6 +12577,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "Migraine Australia – Migraine management and action plan",
+            "url": "https://www.migraine.org.au/mimap",
+            "description": "Patient and clinician template to record an individual migraine plan and share it with support people.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "factsheets": [
@@ -11149,6 +12592,14 @@
             "name": "Healthdirect – Migraine",
             "url": "https://www.healthdirect.gov.au/migraine",
             "description": "Patient information on migraine, symptoms, assessment, and management.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Migraine & Headache Australia – Medication overuse headache",
+            "url": "https://headacheaustralia.org.au/headachetypes/medication-overuse-headache/",
+            "description": "Explains how frequent use of acute headache medicines can contribute to persistent headaches and the importance of clinician review.",
             "regions": [
               "national"
             ]
@@ -11389,6 +12840,25 @@
           "regions": [
             "central_coast"
           ]
+        },
+        {
+          "name": "Dr Louise Rigney – North Sydney and Roseville",
+          "details": "Neurologist specialising in headache and migraine. The Headache Clinic in North Sydney and Neurology NSW in Roseville. See each practice’s referral details.",
+          "url": "https://www.louiserigney.com/",
+          "sponsored": false,
+          "regions": [
+            "lower_north_shore",
+            "upper_north_shore"
+          ]
+        },
+        {
+          "name": "Neurology Castle Hill",
+          "details": "Assessment of frequent or persistent migraine in Castle Hill. Check referral arrangements and appointment availability with the practice.",
+          "url": "https://www.neurologycastlehill.com.au/contact-us",
+          "sponsored": false,
+          "regions": [
+            "hills_district"
+          ]
         }
       ],
       "cpd": [],
@@ -11432,6 +12902,22 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "NSW Health – Hip osteoarthritis referral criteria",
+            "url": "https://www.health.nsw.gov.au/outpatients/referrals/Pages/hip-osteoarthritis-adult.aspx",
+            "description": "Eligibility and referral information for adult public orthopaedic assessment of hip osteoarthritis.",
+            "regions": [
+              "nsw"
+            ]
+          },
+          {
+            "name": "NSW Health – Knee osteoarthritis referral criteria",
+            "url": "https://www.health.nsw.gov.au/outpatients/referrals/Pages/knee-osteoarthritis-adult.aspx",
+            "description": "Eligibility and referral information for adult public orthopaedic assessment of knee osteoarthritis.",
+            "regions": [
+              "nsw"
+            ]
           }
         ],
         "medications": [
@@ -11444,12 +12930,29 @@
             ]
           }
         ],
-        "tools": [],
+        "tools": [
+          {
+            "name": "University of Melbourne – SMART Choice knee replacement tool",
+            "url": "https://smartchoice.eresearch.unimelb.edu.au/tool",
+            "description": "Shows outcomes in people with similar characteristics to support shared decisions about knee replacement. An individual result cannot be guaranteed.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
         "factsheets": [
           {
             "name": "Healthdirect – Osteoarthritis",
             "url": "https://www.healthdirect.gov.au/osteoarthritis",
             "description": "Patient information on osteoarthritis, symptoms, assessment, and management.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Australian Commission – Living with knee osteoarthritis",
+            "url": "https://www.safetyandquality.gov.au/sites/default/files/resources/attachments/consumer-guide-osteoarthritis-knee-clinical-care-standard.pdf",
+            "description": "Consumer guide to the Australian clinical care standard, including treatment options and questions to discuss with the care team.",
             "regions": [
               "national"
             ]
@@ -11627,6 +13130,241 @@
           "regions": [
             "central_coast"
           ]
+        },
+        {
+          "name": "Bathurst Osteoarthritis Chronic Care Program",
+          "details": "Specialist osteoarthritis program. Select “Bathurst OACCP” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "bathurst_lithgow_mudgee"
+          ]
+        },
+        {
+          "name": "Bega Osteoarthritis Program",
+          "details": "Specialist osteoarthritis program. Select “Bega Osteoarthritis Program” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "eurobodalla_bega_valley"
+          ]
+        },
+        {
+          "name": "Bowral Osteoarthritis Chronic Care Program",
+          "details": "Specialist osteoarthritis program. Select “Bowral Osteoarthritis Chronic Care Program” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "southern_highlands"
+          ]
+        },
+        {
+          "name": "Broken Hill Musculoskeletal Program – Osteoarthritis",
+          "details": "Broken Hill Base Hospital multidisciplinary osteoarthritis service. Check current eligibility and referral route with the team.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory/broken-hill-oaccp",
+          "sponsored": false,
+          "regions": [
+            "broken_hill_far_west"
+          ]
+        },
+        {
+          "name": "Clarence Valley Knee and Hip Arthritis Service",
+          "details": "Specialist osteoarthritis program. Select “Clarence Valley Knee and Hip Arthritis Service” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "clarence_valley"
+          ]
+        },
+        {
+          "name": "Coffs Harbour Knee and Hip Osteoarthritis Program (KHOP)",
+          "details": "Specialist osteoarthritis program. Select “Coffs Harbour Knee and Hip Osteoarthritis Program (KHOP)” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Concord Osteoarthritis Chronic Care Program",
+          "details": "Specialist osteoarthritis program. Select “Concord Osteoarthritis Chronic Care Program” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "inner_west"
+          ]
+        },
+        {
+          "name": "Fairfield Orthopaedic Hip and Knee Service (FOHKS)",
+          "details": "Specialist osteoarthritis program. Select “Fairfield Orthopaedic Hip and Knee Service (FOHKS)” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "fairfield"
+          ]
+        },
+        {
+          "name": "Gosford Osteoarthritis Chronic Care Program",
+          "details": "Specialist osteoarthritis program. Select “Gosford Osteoarthritis Chronic Care Program” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
+        },
+        {
+          "name": "Griffith Osteoarthritis Chronic Care Program",
+          "details": "Specialist osteoarthritis program. Select “Griffith Osteoarthritis Chronic Care Program” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "griffith_western_riverina"
+          ]
+        },
+        {
+          "name": "Hornsby Osteoarthritis Chronic Care Program",
+          "details": "Specialist osteoarthritis program. Select “Hornsby Osteoarthritis Chronic Care Program” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "upper_north_shore"
+          ]
+        },
+        {
+          "name": "Lismore Knee and Hip Arthritis Service (KAHAS)",
+          "details": "Specialist osteoarthritis program. Select “Lismore Knee and Hip Arthritis Service (KAHAS)” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "lismore_ballina_byron"
+          ]
+        },
+        {
+          "name": "Nepean Multidisciplinary Orthopaedic Clinic (MDOC)",
+          "details": "Specialist osteoarthritis program. Select “Nepean Multidisciplinary Orthopaedic Clinic (MDOC)” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "penrith_st_marys"
+          ]
+        },
+        {
+          "name": "Northern Beaches Hospital Osteoarthritis Chronic Care Program",
+          "details": "Specialist osteoarthritis program. Select “Northern Beaches Hospital Osteoarthritis Chronic Care Program” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "northern_beaches"
+          ]
+        },
+        {
+          "name": "Orange Osteoarthritis Chronic Care Program",
+          "details": "Specialist osteoarthritis program. Select “Orange Osteoarthritis Chronic Care Program” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "lachlan_orange"
+          ]
+        },
+        {
+          "name": "Port Macquarie Knee and Hip Osteoarthritis Program (KHOP)",
+          "details": "Specialist osteoarthritis program. Select “Port Macquarie Knee and Hip Osteoarthritis Program (KHOP)” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "port_macquarie_kempsey"
+          ]
+        },
+        {
+          "name": "Prince of Wales Osteoarthritis Chronic Care Program",
+          "details": "Specialist osteoarthritis program. Select “Prince of Wales Osteoarthritis Chronic Care Program” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "eastern_suburbs"
+          ]
+        },
+        {
+          "name": "Royal North Shore and Ryde Osteoarthritis Chronic Care Program",
+          "details": "Specialist osteoarthritis program. Select “Royal North Shore and Ryde Osteoarthritis Chronic Care Program” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "lower_north_shore",
+            "ryde_epping"
+          ]
+        },
+        {
+          "name": "Royal Prince Alfred Osteoarthritis Chronic Care Program",
+          "details": "Specialist osteoarthritis program. Select “Royal Prince Alfred Osteoarthritis Chronic Care Program” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "inner_west"
+          ]
+        },
+        {
+          "name": "Shoalhaven Osteoarthritis Chronic Care Program",
+          "details": "Specialist osteoarthritis program. Select “Shoalhaven Osteoarthritis Chronic Care Program” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "shoalhaven"
+          ]
+        },
+        {
+          "name": "St Vincent’s Osteoarthritis Chronic Care Program",
+          "details": "Specialist osteoarthritis program. Select “St Vincent’s Osteoarthritis Chronic Care Program” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "sydney_cbd_inner_south"
+          ]
+        },
+        {
+          "name": "Sutherland Osteoarthritis Chronic Care Program",
+          "details": "The Sutherland Hospital accepts GP referrals for chronic care interventions for osteoarthritis, including conservative management of hip or knee disease.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory/sutherland-oaccp",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Tweed Knee and Hip Arthritis Service",
+          "details": "Tweed hip and knee program. GP referral for chronic care interventions is listed. Confirm the current clinic site with the service.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory/tweed-oaccp",
+          "sponsored": false,
+          "regions": [
+            "tweed_valley"
+          ]
+        },
+        {
+          "name": "Wagga Wagga Osteoarthritis Chronic Care Program",
+          "details": "Specialist osteoarthritis program. Select “Wagga Wagga Osteoarthritis Chronic Care Program” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Westmead Osteoarthritis Chronic Care Program",
+          "details": "For people on an elective hip or knee replacement waiting list or referred by a specialist for conservative care. Confirm the pathway before referring.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory/westmead-oaccp",
+          "sponsored": false,
+          "regions": [
+            "parramatta_cumberland"
+          ]
+        },
+        {
+          "name": "Wollongong Osteoarthritis Chronic Care Program",
+          "details": "Specialist osteoarthritis program. Select “Wollongong Osteoarthritis Chronic Care Program” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "wollongong_dapto"
+          ]
         }
       ],
       "cpd": [],
@@ -11668,6 +13406,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "NSW Health – Osteoporosis and metabolic bone referral criteria",
+            "url": "https://www.health.nsw.gov.au/outpatients/referrals/Pages/osteoporosis-metabolic-bone-adult.aspx",
+            "description": "Adult endocrine outpatient criteria for osteoporosis and metabolic bone disease. Includes triage requirements and exclusions.",
+            "regions": [
+              "nsw"
+            ]
           }
         ],
         "medications": [
@@ -11675,6 +13421,14 @@
             "name": "Australian Medicines Handbook (AMH) - Osteoporosis",
             "url": "https://amhonline.amh.net.au/search?t=therapeutic&q=osteoporosis",
             "description": "Search AMH for osteoporosis prescribing, dosing, contraindications, and interactions.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Healthy Bones Australia – Osteoporosis treatment options",
+            "url": "https://healthybonesaustralia.org.au/osteoporosis-you/treatment/",
+            "description": "Patient guide to osteoporosis medicines, routes of administration and ongoing treatment reviews.",
             "regions": [
               "national"
             ]
@@ -11695,6 +13449,14 @@
             "name": "Healthdirect – Osteoporosis",
             "url": "https://www.healthdirect.gov.au/osteoporosis",
             "description": "Patient information on osteoporosis, symptoms, assessment, and management.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Healthy Bones Australia – Calcium and bone health",
+            "url": "https://healthybonesaustralia.org.au/your-bone-health/calcium/",
+            "description": "Age-specific calcium intake information, food sources and when to discuss supplements.",
             "regions": [
               "national"
             ]
@@ -11846,6 +13608,249 @@
           "regions": [
             "southern_highlands"
           ]
+        },
+        {
+          "name": "Bega Osteoporosis Refracture Prevention Service",
+          "details": "Post-fracture care. Select “Bega Osteoporosis Refracture Prevention Service” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "eurobodalla_bega_valley"
+          ]
+        },
+        {
+          "name": "Blacktown Osteoporosis Refracture Prevention Service",
+          "details": "Post-fracture assessment at Blacktown Hospital. Check age and low-trauma fracture criteria. GP referral required for specialist review.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory/blacktown-orp",
+          "sponsored": false,
+          "regions": [
+            "blacktown_mount_druitt"
+          ]
+        },
+        {
+          "name": "Broken Hill Musculoskeletal Program – Refracture prevention",
+          "details": "Broken Hill Base Hospital service for patients aged 50 or over following a minimal-trauma fracture. Confirm intake.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory/broken-hill-orp",
+          "sponsored": false,
+          "regions": [
+            "broken_hill_far_west"
+          ]
+        },
+        {
+          "name": "Clarence Network – Osteoporosis Re-Fracture Prevention Service",
+          "details": "Post-fracture care. Select “Clarence Network – Osteoporosis Re-Fracture Prevention Service” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "clarence_valley"
+          ]
+        },
+        {
+          "name": "Coffs Harbour Fracture Prevention Clinic",
+          "details": "Post-fracture care. Select “Coffs Harbour Fracture Prevention Clinic” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Concord Osteoporosis Refracture Prevention Service",
+          "details": "Post-fracture care. Select “Concord Osteoporosis Refracture Prevention Service” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "inner_west"
+          ]
+        },
+        {
+          "name": "Griffith Osteoporosis Refracture Prevention Program",
+          "details": "Griffith Base Hospital. Refracture prevention for people aged 50 or over after a minimal-trauma fracture. Check intake with the service.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory/griffith-orp",
+          "sponsored": false,
+          "regions": [
+            "griffith_western_riverina"
+          ]
+        },
+        {
+          "name": "Hornsby Osteoporosis Refracture Prevention Service",
+          "details": "Post-fracture care. Select “Hornsby Osteoporosis Refracture Prevention Service” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "upper_north_shore"
+          ]
+        },
+        {
+          "name": "John Hunter Osteoporosis Re-fracture Prevention Service",
+          "details": "Post-fracture care. Select “John Hunter Osteoporosis Re-fracture Prevention Service” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "newcastle_lake_macquarie"
+          ]
+        },
+        {
+          "name": "Liverpool Osteoporosis Refracture Prevention",
+          "details": "Post-fracture care. Select “Liverpool Osteoporosis Refracture Prevention” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "liverpool_green_valley"
+          ]
+        },
+        {
+          "name": "Nepean Osteoporosis Refracture Prevention Service",
+          "details": "Post-fracture care. Select “Nepean Osteoporosis Refracture Prevention Service” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "penrith_st_marys"
+          ]
+        },
+        {
+          "name": "Orange Osteoporosis Refracture Prevention",
+          "details": "Post-fracture care. Select “Orange Osteoporosis Refracture Prevention” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "lachlan_orange"
+          ]
+        },
+        {
+          "name": "Port Kembla Osteoporosis Refracture Prevention Service",
+          "details": "Post-fracture assessment at Port Kembla Hospital. Check age, minimal-trauma fracture and local referral criteria.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory/port-kembla-orp",
+          "sponsored": false,
+          "regions": [
+            "wollongong_dapto"
+          ]
+        },
+        {
+          "name": "Port Macquarie Osteoporosis Refracture Prevention Program",
+          "details": "Post-fracture care. Select “Port Macquarie Osteoporosis Refracture Prevention Program” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "port_macquarie_kempsey"
+          ]
+        },
+        {
+          "name": "Prince of Wales Osteoporosis Refracture Prevention Service",
+          "details": "Randwick. GP referral required for patients aged 50 or over after a minimal-trauma fracture.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory/prince-of-wales-orp",
+          "sponsored": false,
+          "regions": [
+            "eastern_suburbs"
+          ]
+        },
+        {
+          "name": "Richmond Network Osteoporosis Refracture Prevention Program",
+          "details": "Post-fracture care. Select “Richmond Network Osteoporosis Refracture Prevention Program” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "lismore_ballina_byron"
+          ]
+        },
+        {
+          "name": "Royal North Shore Osteoporosis Refracture Prevention Clinic",
+          "details": "Post-fracture care. Select “Royal North Shore Osteoporosis Refracture Prevention Clinic” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "lower_north_shore"
+          ]
+        },
+        {
+          "name": "Royal Prince Alfred Secondary Fracture Prevention Service",
+          "details": "Post-fracture care. Select “Royal Prince Alfred Secondary Fracture Prevention Service” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "inner_west"
+          ]
+        },
+        {
+          "name": "Ryde Osteoporosis Refracture Prevention Clinic",
+          "details": "Post-fracture care. Select “Ryde Osteoporosis Refracture Prevention Clinic” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "ryde_epping"
+          ]
+        },
+        {
+          "name": "Shoalhaven Osteoporosis Refracture Prevention Program and Bone Health Clinic",
+          "details": "Shoalhaven Hospital bone health clinic. Check age and minimal-trauma fracture criteria and contact the service about referral.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory/shoalhaven-orp",
+          "sponsored": false,
+          "regions": [
+            "shoalhaven"
+          ]
+        },
+        {
+          "name": "St George Osteoporosis Refracture Prevention Service",
+          "details": "St George Hospital. GP referral required for patients aged 50 or over following a minimal-trauma fracture.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory/st-george-orp",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "St Vincent’s Osteoporosis Refracture Prevention Program",
+          "details": "Post-fracture care. Select “St Vincent’s Osteoporosis Refracture Prevention Program” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "sydney_cbd_inner_south"
+          ]
+        },
+        {
+          "name": "Sutherland Osteoporosis Refracture Prevention Clinic",
+          "details": "The Sutherland Hospital. GP referral required for patients aged 50 or over after a minimal-trauma fracture.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory/sutherland-orp",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Tweed Byron Network Osteoporosis Refracture Prevention Service",
+          "details": "Post-fracture care. Select “Tweed Byron Network Osteoporosis Refracture Prevention Service” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "tweed_valley"
+          ]
+        },
+        {
+          "name": "Wagga Wagga Osteoporotic Refracture Prevention",
+          "details": "Post-fracture care. Select “Wagga Wagga Osteoporotic Refracture Prevention” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Westmead Osteoporosis Refracture Prevention Service",
+          "details": "Post-fracture care. Select “Westmead Osteoporosis Refracture Prevention Service” in the NSW ACI directory. Check catchment, eligibility and whether a direct GP referral is accepted.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory",
+          "sponsored": false,
+          "regions": [
+            "parramatta_cumberland"
+          ]
+        },
+        {
+          "name": "Wyong Osteoporosis Refracture Prevention Clinic",
+          "details": "Wyong Community Health Centre. Refracture prevention for Central Coast LHD residents. Check clinical criteria and referral arrangements.",
+          "url": "https://aci.health.nsw.gov.au/networks/musculoskeletal/resources/service-directory/wyong-orp",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
         }
       ],
       "cpd": [],
@@ -11903,6 +13908,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "Melbourne Sexual Health Centre – Chlamydia treatment",
+            "url": "https://www.mshc.org.au/health-professionals/treatment-guidelines/chlamydia-treatment-guidelines",
+            "description": "Clinician reference for treatment by presentation, alternatives and follow-up. Check local guidance for the relevant population.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "tools": [
@@ -11952,6 +13965,14 @@
             "description": "Asymptomatic sexual health screening for eligible groups at The Sutherland Hospital. Check eligibility and booking details.",
             "regions": [
               "sutherland_shire"
+            ]
+          },
+          {
+            "name": "NSW Sexual Health Infolink – Health professional line",
+            "url": "https://www.shil.nsw.gov.au/health-professionals/talk-to-a-nurse",
+            "description": "Nurse-led clinical advice on STI testing, treatment and referrals for NSW health professionals. The service page lists current contact details.",
+            "regions": [
+              "nsw"
             ]
           }
         ],
@@ -12336,6 +14357,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "Melbourne Sexual Health Centre – Gonorrhoea treatment",
+            "url": "https://www.mshc.org.au/health-professionals/treatment-guidelines/gonorrhoea-treatment-guidelines",
+            "description": "Treatment regimens by infection site, resistance considerations and follow-up. Check local public health guidance.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "tools": [
@@ -12377,6 +14406,14 @@
             "description": "Asymptomatic sexual health screening for eligible groups at The Sutherland Hospital. Check eligibility and booking details.",
             "regions": [
               "sutherland_shire"
+            ]
+          },
+          {
+            "name": "NSW Sexual Health Infolink – Health professional line",
+            "url": "https://www.shil.nsw.gov.au/health-professionals/talk-to-a-nurse",
+            "description": "Nurse-led clinical advice on STI testing, treatment and referrals for NSW health professionals. The service page lists current contact details.",
+            "regions": [
+              "nsw"
             ]
           }
         ],
@@ -12755,7 +14792,24 @@
             ]
           }
         ],
-        "tools": [],
+        "tools": [
+          {
+            "name": "Australian Commission – Sore throat antibiotic decision aid",
+            "url": "https://www.safetyandquality.gov.au/resources/sore-throat-should-i-take-antibiotics",
+            "description": "Shared decision aid for sore throat presentations. Check risk factors and relevant high-risk pathways before use.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "SCHN – virtualKIDS urgent care access",
+            "url": "https://www.schn.health.nsw.gov.au/services/virtualkids",
+            "description": "NSW family access for urgent, non-life-threatening illness in children up to 16 years. Entry via 1800MEDICARE triage. No direct paediatric booking. Do not delay emergency assessment.",
+            "regions": [
+              "nsw"
+            ]
+          }
+        ],
         "factsheets": [
           {
             "name": "Healthdirect – Colds",
@@ -12897,6 +14951,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "Australian Immunisation Handbook – Pre-vaccination checklist",
+            "url": "https://immunisationhandbook.health.gov.au/resources/tables/table-pre-vaccination-screening-checklist",
+            "description": "Screening questions for the patient, parent or carer to review with the immunisation provider before vaccination.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "factsheets": [
@@ -12904,6 +14966,14 @@
             "name": "SKAI – Childhood Vaccinations at Four Years",
             "url": "https://skai.org.au/childhood/vaccinating/vaccinations-4-years",
             "description": "Parent information about vaccines at the four-year visit.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Healthdirect – Side effects after vaccination",
+            "url": "https://www.healthdirect.gov.au/procedures/immunisation-and-vaccinations/immunisation-side-effects",
+            "description": "Patient advice on expected reactions, self-care and symptoms requiring urgent help.",
             "regions": [
               "national"
             ]
@@ -12987,6 +15057,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "NSW Health – Adult insomnia referral criteria",
+            "url": "https://www.health.nsw.gov.au/outpatients/referrals/Pages/insomnia-disorders-adult.aspx",
+            "description": "Sleep medicine referral thresholds and circumstances where routine public outpatient assessment is outside scope.",
+            "regions": [
+              "nsw"
+            ]
           }
         ],
         "medications": [
@@ -12994,6 +15072,14 @@
             "name": "Australian Medicines Handbook (AMH) - Insomnia",
             "url": "https://amhonline.amh.net.au/search?t=therapeutic&q=insomnia",
             "description": "Search AMH for relevant prescribing information.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Healthdirect – Safe use of sleeping pills",
+            "url": "https://www.healthdirect.gov.au/medicines/safe-use-of-sleeping-pills",
+            "description": "Patient information about short-term use, adverse effects, dependence and discussing withdrawal with the prescriber.",
             "regions": [
               "national"
             ]
@@ -13199,7 +15285,24 @@
             ]
           }
         ],
-        "tools": [],
+        "tools": [
+          {
+            "name": "Children’s Health Queensland – Paediatric hydration assessment",
+            "url": "https://www.childrens.health.qld.gov.au/__data/assets/pdf_file/0026/179711/hydration-assessment.pdf",
+            "description": "Bedside reference to clinical signs of dehydration in children with reduced fluid intake or increased losses.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "SCHN – virtualKIDS urgent care access",
+            "url": "https://www.schn.health.nsw.gov.au/services/virtualkids",
+            "description": "NSW family access for urgent, non-life-threatening illness in children up to 16 years. Entry via 1800MEDICARE triage. No direct paediatric booking. Do not delay emergency assessment.",
+            "regions": [
+              "nsw"
+            ]
+          }
+        ],
         "factsheets": [
           {
             "name": "Healthdirect – Gastroenteritis",
@@ -13359,6 +15462,14 @@
             "name": "Healthdirect – Shoulder Pain",
             "url": "https://www.healthdirect.gov.au/symptoms/aches-and-pains/shoulder-pain",
             "description": "Patient information on shoulder pain and when to seek help.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Healthdirect – Rotator cuff injury",
+            "url": "https://www.healthdirect.gov.au/accidents-and-injuries/rotator-cuff-injury",
+            "description": "Patient guide to rotator cuff symptoms, investigations, treatment and recovery.",
             "regions": [
               "national"
             ]
@@ -13535,8 +15646,26 @@
             ]
           }
         ],
-        "tools": [],
-        "factsheets": []
+        "tools": [
+          {
+            "name": "Children’s Health Queensland – Periorbital versus orbital cellulitis",
+            "url": "https://www.childrens.health.qld.gov.au/__data/assets/pdf_file/0019/177301/CHQ-GDL-00723-Peri-Orbital-and-Orbital-Cellulitis-Emergency-Management-in-Children-updated.pdf#page=6",
+            "description": "Side-by-side signs of periorbital and orbital disease in children. Suspected orbital involvement requires emergency assessment.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
+        "factsheets": [
+          {
+            "name": "Manchester University NHS – Periorbital cellulitis in children",
+            "url": "https://mft.nhs.uk/childrens-health-and-advice-hub/periorbital-cellulitis/",
+            "description": "Parent guide to symptoms, treatment and deterioration. UK resource. Use Australian services for urgent assessment.",
+            "regions": [
+              "national"
+            ]
+          }
+        ]
       },
       "specialists": [
         {
@@ -13688,9 +15817,34 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "Children’s Health Queensland – Pain relief at home",
+            "url": "https://www.childrens.health.qld.gov.au/health-a-to-z/pain-relief-at-home",
+            "description": "Parent guide to paracetamol and ibuprofen for childhood pain and discomfort. Includes a dose record for use after clinical review.",
+            "regions": [
+              "national"
+            ]
           }
         ],
-        "tools": [],
+        "tools": [
+          {
+            "name": "Children’s Health Queensland – Fever in infants under three months",
+            "url": "https://www.childrens.health.qld.gov.au/__data/assets/pdf_file/0027/174168/Appendix-1-Febrile-illness-Emergency-management-in-children-months-flowchart.pdf",
+            "description": "Emergency assessment flowchart for febrile young infants. Designed for hospital use and urgent escalation.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "SCHN – virtualKIDS urgent care access",
+            "url": "https://www.schn.health.nsw.gov.au/services/virtualkids",
+            "description": "NSW family access for urgent, non-life-threatening illness in children up to 16 years. Entry via 1800MEDICARE triage. No direct paediatric booking. Do not delay emergency assessment.",
+            "regions": [
+              "nsw"
+            ]
+          }
+        ],
         "factsheets": [
           {
             "name": "RCH – Fever in Children",
@@ -13919,6 +16073,22 @@
             "name": "Healthdirect – Perimenopause",
             "url": "https://www.healthdirect.gov.au/conditions/female-health/perimenopause",
             "description": "Patient information about perimenopause.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Healthdirect – Menopausal hormone therapy",
+            "url": "https://www.healthdirect.gov.au/medicines/menopausal-hormone-therapy-mht",
+            "description": "Patient information on forms of menopausal hormone therapy, benefits, risks and alternatives.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Jean Hailes – Menopause and continence health",
+            "url": "https://www.jeanhailes.org.au/wp-content/uploads/2026/10/Jean-Hailes-Menopause-and-Continence-Health.pdf",
+            "description": "Printable guide to changes in bladder, bowel and pelvic floor function around menopause.",
             "regions": [
               "national"
             ]
@@ -14167,6 +16337,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "NSW Health – Allergic rhinitis and nasal obstruction referral criteria",
+            "url": "https://www.health.nsw.gov.au/outpatients/referrals/Pages/rhinitis-adult.aspx",
+            "description": "Adult ENT referral criteria, prior treatment and examination information to include.",
+            "regions": [
+              "nsw"
+            ]
           }
         ],
         "medications": [
@@ -14174,6 +16352,14 @@
             "name": "Australian Medicines Handbook (AMH) – Allergic Rhinitis",
             "url": "https://amhonline.amh.net.au/search?t=therapeutic&q=allergic%20rhinitis",
             "description": "Search AMH for relevant prescribing information.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "National Asthma Council – Allergic rhinitis treatments chart",
+            "url": "https://www.nationalasthma.org.au/resources/allergic-rhinitis-treatments-chart",
+            "description": "Visual guide to Australian nasal sprays and other allergic rhinitis preparations by medication class.",
             "regions": [
               "national"
             ]
@@ -14373,6 +16559,24 @@
           "regions": [
             "lismore_ballina_byron"
           ]
+        },
+        {
+          "name": "Concord Hospital – Clinical Immunology and Allergy",
+          "details": "Allergy service covering atopic dermatitis and allergic rhinitis. Check referral criteria and desensitisation assessment options.",
+          "url": "https://www.slhd.nsw.gov.au/concord/department-immunology-doctors.html",
+          "sponsored": false,
+          "regions": [
+            "inner_west"
+          ]
+        },
+        {
+          "name": "Nepean Hospital – Paediatric Allergy and Immunology",
+          "details": "Kingswood clinic for children with allergic disorders. Detailed GP referral required. Confirm suitability for complex rhinitis.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/nsw-health/service-directory/paediatric-allergy-immunolog",
+          "sponsored": false,
+          "regions": [
+            "penrith_st_marys"
+          ]
         }
       ],
       "cpd": [],
@@ -14503,6 +16707,14 @@
             "name": "Pregnancy, Birth and Baby – Contraception options",
             "url": "https://www.pregnancybirthbaby.org.au/womens-health/wellbeing-and-lifestyle/contraception",
             "description": "Patient guide to methods, effectiveness and access.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Healthdirect – Emergency contraception pills",
+            "url": "https://www.healthdirect.gov.au/healthy-living/contraception/morning-after-pill",
+            "description": "Patient guide to emergency pill options, timing, medicine interactions and follow-up.",
             "regions": [
               "national"
             ]
@@ -15139,6 +17351,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "TGA – GLP-1 and dual GIP/GLP-1 medicine safety",
+            "url": "https://www.tga.gov.au/news/safety-updates/medicines-containing-glp-1-and-dual-gipglp-1-receptor-agonists",
+            "description": "Australian safety information for discussions about GLP-1 and dual GIP/GLP-1 medicines prescribed for weight management.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "tools": [
@@ -15754,6 +17974,22 @@
               "sutherland_shire",
               "st_george"
             ]
+          },
+          {
+            "name": "Australian Immunisation Handbook – Vaccines in pregnancy",
+            "url": "https://immunisationhandbook.health.gov.au/resources/tables/table-vaccines-that-are-routinely-recommended-in-pregnancy-non-live-vaccines",
+            "description": "Table of routine non-live vaccines during pregnancy, including timing and clinical comments.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "NSW Health – Pregnancy care referral criteria",
+            "url": "https://www.health.nsw.gov.au/outpatients/referrals/Pages/pregnancy-care-adult.aspx",
+            "description": "Antenatal referral information, urgency criteria and features requiring emergency assessment.",
+            "regions": [
+              "nsw"
+            ]
           }
         ],
         "medications": [
@@ -15815,6 +18051,14 @@
               "sutherland_shire",
               "st_george",
               "eastern_suburbs"
+            ]
+          },
+          {
+            "name": "NSW Health – Perinatal and Infant Mental Health Services",
+            "url": "https://www.health.nsw.gov.au/mentalhealth/services/parents/Pages/perinatal-infant-mental-health-services.aspx",
+            "description": "Statewide specialist care pathway for severe or complex perinatal mental illness or risk of recurrence during pregnancy and early parenthood. Check local eligibility.",
+            "regions": [
+              "nsw"
             ]
           }
         ],
@@ -16613,6 +18857,15 @@
           "regions": [
             "lord_howe_island"
           ]
+        },
+        {
+          "name": "Perinatal and Infant Mental Health Service – Randwick",
+          "details": "Specialist support for severe, complex mental illness in pregnancy and early parenthood. Prince of Wales Hospital catchment. Check age, eligibility and intake criteria.",
+          "url": "https://www.seslhd.health.nsw.gov.au/perinatal-infant-mental-health-service-pimhs",
+          "sponsored": false,
+          "regions": [
+            "eastern_suburbs"
+          ]
         }
       ],
       "cpd": [],
@@ -17334,17 +19587,321 @@
       "sponsored": false
     },
     {
+      "name": "HealthCert – Attention deficit hyperactivity disorder",
+      "details": "Self-paced course covering assessment and management of ADHD in adults and children. Paid course.",
+      "url": "https://www.healthcert.com/courses/short-courses/attention-deficit-hyperactivity-disorder",
+      "topics": [
+        "adhd"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Allergic rhinitis, allergic conjunctivitis and desensitisation",
+      "details": "Self-paced course on assessment, treatment and allergen immunotherapy. Paid course.",
+      "url": "https://www.healthcert.com/courses/short-courses/allergic-rhinitis-allergic-conjunctivitis-and-desensitisation",
+      "topics": [
+        "allergic_rhinitis"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Medcast – Anxiety and depression in later life",
+      "details": "Recorded case discussion on assessment, non-drug management and prescribing considerations in older people.",
+      "url": "https://medcast.com.au/courses/1073",
+      "topics": [
+        "anxiety",
+        "depression"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Medcast – Paediatric assessment of clinical emergencies and deterioration",
+      "details": "Recorded cases on paediatric deterioration, including asthma and dehydration. Medcast Plus.",
+      "url": "https://medcast.com.au/courses/paced",
+      "topics": [
+        "asthma",
+        "acute_gastroenteritis"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Medcast – Acute coronary syndrome clinical update",
+      "details": "Online module on risk assessment, ECG interpretation, troponin and updated Australian ACS guidance. Medcast Plus.",
+      "url": "https://medcast.com.au/courses/1254",
+      "topics": [
+        "chest_pain"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Healthed – Chronic constipation in children",
+      "details": "On-demand GP podcast on management, behaviour and supporting families. Sign in to claim CPD.",
+      "url": "https://www.healthed.com.au/podcasts/chronic-constipation-in-children/",
+      "topics": [
+        "constipation"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Sexual Health Victoria – Contraceptive implant theory",
+      "details": "Online Implanon NXT theory modules covering eligibility, drug interactions, bleeding and technique. Simulation training is a separate requirement.",
+      "url": "https://www.shvic.org.au/courses/294-contraceptive-implant-implanon-nxt-theory-online-modules/",
+      "topics": [
+        "contraception"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Medcast – Antidepressant deprescribing",
+      "details": "Self-paced case module on shared decisions, withdrawal symptoms and safe antidepressant reduction.",
+      "url": "https://medcast.com.au/courses/1163",
+      "topics": [
+        "depression"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Atopic dermatitis and acne, part 2",
+      "details": "Self-paced course on advanced treatment options for eczema and acne. Paid course.",
+      "url": "https://www.healthcert.com/courses/short-courses/atopic-dermatitis-and-acne-2",
+      "topics": [
+        "eczema",
+        "acne"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Medcast – Paediatric sepsis, a coroner’s case",
+      "details": "Self-paced module on early warning signs, repeat presentations, parental concerns and escalation.",
+      "url": "https://medcast.com.au/courses/821",
+      "topics": [
+        "febrile_child"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "CPD Home – Obesity and reflux management in 2026",
+      "details": "Online module on obesity management, reflux symptoms, endoscopy and referral decisions. Login required.",
+      "url": "https://mycpd.cpdhome.org.au/catalogue/obesity-and-reflux-management-in-2026",
+      "topics": [
+        "gord",
+        "obesity"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Healthed – Distinguishing migraine from other headaches, part 1",
+      "details": "On-demand discussion of primary and secondary headaches and when to investigate. Sign in to claim CPD.",
+      "url": "https://www.healthed.com.au/podcasts/headache-diagnosis-distinguishing-migraine-from-other-causes-part-1/",
+      "topics": [
+        "headache",
+        "migraine"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Hypertension",
+      "details": "Self-paced course on blood pressure measurement, diagnosis, risk assessment and management. Paid course.",
+      "url": "https://www.healthcert.com/courses/short-courses/hypertension",
+      "topics": [
+        "hypertension"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Healthed – Thyroid medication in general practice",
+      "details": "On-demand GP podcast covering thyroxine formulations, initiation and considerations for pregnancy and older adults. Sign in to claim CPD.",
+      "url": "https://www.healthed.com.au/podcasts/the-clinical-takeaway-thyroid-medication-practical-advice/",
+      "topics": [
+        "hypothyroidism"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Australian College of Nursing – Immunisation primary health update 2026",
+      "details": "Online immunisation modules covering adverse events, cold chain management and specific vaccines. Check GP CPD recognition with your CPD home.",
+      "url": "https://members.acn.edu.au/Public/cpd-centre/CPD-Centre-View.aspx?CPDID=542&Category=CPD&iProductCode=CPD004008",
+      "topics": [
+        "immunisation"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Healthed – Iron deficiency in general practice",
+      "details": "On-demand episode on investigating causes, treatment goals and when to consider IV iron. Sign in to claim CPD.",
+      "url": "https://www.healthed.com.au/podcasts/the-practicalities-of-iron-deficiency-in-general-practice/",
+      "topics": [
+        "iron_deficiency"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Menopause",
+      "details": "Self-paced course on menopause assessment and management, including hormonal and non-hormonal treatment options. Paid course.",
+      "url": "https://www.healthcert.com/courses/short-courses/menopause",
+      "topics": [
+        "menopause"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Medcast – Advancing menopause care",
+      "details": "Recorded case studies on assessment and treatment of perimenopausal and postmenopausal presentations in primary care.",
+      "url": "https://medcast.com.au/courses/1288",
+      "topics": [
+        "menopause"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "CPD Home – Migraine mechanisms and treatment",
+      "details": "Online GP module from Neuro Physiotherapy Services covering migraine mechanisms, hormonal influences and medication options. Login required.",
+      "url": "https://mycpd.cpdhome.org.au/catalogue/Migraine-Clinicians-Guide-to-Anatomy-Physiology-and-Complex-Systems-Interaction",
+      "topics": [
+        "migraine"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Degenerative joint diseases",
+      "details": "Self-paced course on osteoarthritis and spondylosis, including chronic joint pain and treatment choices. Paid course.",
+      "url": "https://www.healthcert.com/courses/short-courses/degenerative-joint-diseases",
+      "topics": [
+        "osteoarthritis"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Healthed – Osteoporosis guidelines and management",
+      "details": "On-demand podcast on treatment duration, drug holidays and considerations when stopping denosumab. Sign in to claim CPD.",
+      "url": "https://www.healthed.com.au/podcasts/osteoporosis-made-simple-key-changes-in-guidelines-and-management/",
+      "topics": [
+        "osteoporosis"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Upper respiratory tract infection",
+      "details": "Self-paced course including otitis media, sinusitis, pharyngitis and common colds. Paid course.",
+      "url": "https://www.healthcert.com/courses/short-courses/upper-respiratory-tract-infection",
+      "topics": [
+        "otitis_media",
+        "upper_respiratory_tract_infection"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Healthed – Frozen shoulder assessment and management",
+      "details": "On-demand discussion of evaluating shoulder restriction and managing adhesive capsulitis in general practice. Sign in to claim CPD.",
+      "url": "https://www.healthed.com.au/podcasts/frozen-shoulder-a-practical-guide-to-assessment-and-management/",
+      "topics": [
+        "shoulder_pain"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Medcast – Cardiometabolic disease, type 2 diabetes and GLP-1 outcomes",
+      "details": "Recorded GP webinar on comorbidity-led diabetes management, GLP-1 therapies and weight regain after treatment. Medcast Plus.",
+      "url": "https://medcast.com.au/courses/hot-topics-ondemand",
+      "topics": [
+        "type_2_diabetes_mellitus",
+        "obesity"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Common childhood infections",
+      "details": "Self-paced primary care course covering paediatric urinary tract infection, bronchiolitis and other infections. Paid course.",
+      "url": "https://www.healthcert.com/courses/short-courses/common-childhood-infections",
+      "topics": [
+        "uti",
+        "bronchiolitis"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
       "name": "HealthCert Education",
       "details": "Search HealthCert Education by topic",
       "url": "https://www.healthcert.com/courses/search-results?pathway=&q=&type=courses",
       "searchUrl": "https://www.healthcert.com/courses/search-results?pathway=&q={topic}&type=courses",
       "topics": [
         "hyperlipidaemia",
-        "hypertension",
-        "otitis_media",
         "copd",
-        "uti",
-        "adhd",
         "chest_pain",
         "constipation",
         "headache",
@@ -17352,11 +19909,8 @@
         "migraine",
         "chlamydia",
         "gonorrhoea",
-        "upper_respiratory_tract_infection",
         "immunisation",
-        "periorbital_cellulitis",
-        "menopause",
-        "allergic_rhinitis"
+        "periorbital_cellulitis"
       ],
       "regions": [
         "national"
@@ -17368,6 +19922,7 @@
       "details": "Search RACGP by topic",
       "url": "https://www.racgp.org.au/racgp-digital-events-calendar/home",
       "searchUrl": "https://www.racgp.org.au/racgp-digital-events-calendar/search-events?searchmode=anyword&searchtext={topic}",
+      "alwaysShown": true,
       "topics": [],
       "regions": [
         "national"
