@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "722638aca4da",
-  "updatedAt": "2026-12-26T00:13:08Z",
+  "version": "9fc9c37d6661",
+  "updatedAt": "2026-12-26T04:37:47Z",
   "topics": [
     {
       "id": "atrial_fibrillation",
@@ -18885,6 +18885,1106 @@
         }
       ],
       "pharma": []
+    },
+    {
+      "id": "cervical_screening_hpv",
+      "name": "Cervical Screening and HPV",
+      "speciality": "Women's Health",
+      "keywords": [
+        "cervical screening test",
+        "cervical cancer screening",
+        "human papillomavirus",
+        "abnormal cervical screening",
+        "cervical dysplasia",
+        "cervical intraepithelial neoplasia",
+        "colposcopy",
+        "cervical cytology",
+        "pap smear",
+        "self-collection",
+        "human papillomavirus vaccination"
+      ],
+      "sections": {
+        "guidelines": [
+          {
+            "name": "Therapeutic Guidelines (eTG) – Cervical Screening and HPV",
+            "url": "https://app.tg.org.au/searchAction/?appendedinputbuttons=cervical%20screening",
+            "description": "Search eTG for assessment and management guidance.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "HealthPathways – Cervical Screening and HPV",
+            "url": "https://sesydney.communityhealthpathways.org/search?q=cervical%20screening",
+            "description": "Local investigation, management and referral pathways in the configured region.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Cancer Council – National cervical screening guidelines",
+            "url": "https://www.cancer.org.au/health-professionals/clinical-practice-guidelines/cervical-cancer-screening",
+            "description": "National guidelines for screening, management of screen-detected abnormalities and investigation of abnormal vaginal bleeding.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Department of Health – Cervical screening self-collection",
+            "url": "https://www.health.gov.au/our-work/NCSP-healthcare-provider-toolkit/cervical-screening-options/self-collection-for-cervical-screening?language=en",
+            "description": "Clinical guidance for offering self-collection and arranging follow-up.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "NSW Health – Abnormal cervical screening referral criteria",
+            "url": "https://www.health.nsw.gov.au/outpatients/referrals/Pages/abnormal-cervical-screening-adult.aspx",
+            "description": "Statewide public specialist outpatient referral criteria.",
+            "regions": [
+              "nsw"
+            ]
+          }
+        ],
+        "medications": [
+          {
+            "name": "Australian Medicines Handbook (AMH) – Cervical Screening and HPV",
+            "url": "https://amhonline.amh.net.au/search?t=therapeutic&q=human%20papillomavirus%20vaccine",
+            "description": "Search AMH for relevant prescribing information, contraindications and interactions.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Australian Immunisation Handbook – Human papillomavirus",
+            "url": "https://immunisationhandbook.health.gov.au/contents/vaccine-preventable-diseases/human-papillomavirus-hpv",
+            "description": "HPV vaccine schedules, indications, precautions and special populations.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Healthdirect – Gardasil 9 medicine information",
+            "url": "https://www.healthdirect.gov.au/medicines/brand/snomed/1122871000168109/gardasil-9",
+            "description": "HPV vaccine product and consumer medicine information.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
+        "tools": [
+          {
+            "name": "National Cancer Screening Register",
+            "url": "https://ncsr.gov.au/",
+            "description": "Access the healthcare provider portal for screening history, follow-up and participant management.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Department of Health – Cervical and vaginal pathology test guide",
+            "url": "https://www.health.gov.au/resources/publications/national-cervical-screening-program-pathology-test-guide?language=en",
+            "description": "Pathology request guide for cervical and vaginal testing.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Cancer Institute NSW – Find cervical screening providers",
+            "url": "https://www.cancer.nsw.gov.au/prevention-and-screening/screening-and-early-detection/cervical-screening/about-the-cervical-screening-test/where-can-i-get-a-cervical-screening-test?lang=en-PH",
+            "description": "Find local screening services, including women’s health nurses and clinics.",
+            "regions": [
+              "nsw"
+            ]
+          },
+          {
+            "name": "Healthdirect – Find a health service",
+            "url": "https://www.healthdirect.gov.au/australian-health-services",
+            "description": "Search local cervical screening providers or gynaecology services by postcode.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
+        "factsheets": [
+          {
+            "name": "Cancer Council – Cervical cancer screening",
+            "url": "https://www.cancer.org.au/cancer-information/screening-tests-and-treatments/early-detection-and-screening/cervical-cancer-screening",
+            "description": "Patient overview of screening, sample options and follow-up.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Cancer Council – Self-collection",
+            "url": "https://www.cancer.org.au/cancer-information/screening-tests-and-treatments/early-detection-and-screening/cervical-cancer-screening/guide-to-cervical-screening-tests/what-do-i-need-to-know-about-the-test/self-collection",
+            "description": "Patient information about taking a self-collected sample.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Healthdirect – HPV and HPV vaccine",
+            "url": "https://www.healthdirect.gov.au/procedures/immunisation-and-vaccinations/human-papillomavirus-hpv-vaccine",
+            "description": "Patient information about human papillomavirus and vaccination.",
+            "regions": [
+              "national"
+            ]
+          }
+        ]
+      },
+      "specialists": [
+        {
+          "name": "The Sutherland Hospital – Gynaecology Outpatient Clinic",
+          "details": "Public colposcopy for abnormal cervical screening. GP electronic referral required.",
+          "url": "https://www.seslhd.health.nsw.gov.au/sutherland-hospital/gynaecology-outpatient-clinic",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "SESLHD – Women’s Health Clinics",
+          "details": "Cervical screening at HealthOne Sutherland Hospital and Rockdale Community Health Centre for eligible people facing barriers to care.",
+          "url": "https://www.seslhd.health.nsw.gov.au/services-clinics/directory/equity-and-prevention-service/womens-health-program/clinical-services",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire",
+            "st_george"
+          ]
+        },
+        {
+          "name": "Dr Anu Mahadik",
+          "details": "Gynaecologist offering colposcopy for abnormal cervical screening. Check consulting location and referral arrangements.",
+          "url": "https://dranumahadik.com.au/gynaecology/colposcopy/",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "Royal Hospital for Women – Colposcopy Service",
+          "details": "Public colposcopy service, Randwick. Check referral and eligibility requirements.",
+          "url": "https://www.seslhd.health.nsw.gov.au/royal-hospital-for-women/colposcopy-service",
+          "sponsored": false,
+          "regions": [
+            "eastern_suburbs"
+          ]
+        },
+        {
+          "name": "Nepean Hospital – Women and Children’s Outpatient Clinic",
+          "details": "Public gynaecology and colposcopy care. Confirm referral requirements.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/nsw-health/service-directory/women-and-childrens-outpatient-clinic-nepean-hospital",
+          "sponsored": false,
+          "regions": [
+            "penrith_st_marys"
+          ]
+        },
+        {
+          "name": "Blue Mountains Hospital – Gynaecology and Colposcopy Clinic",
+          "details": "Public outpatient colposcopy service in Katoomba. Confirm referral requirements.",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/nsw-health/service-directory/gynaecology-outpatient-bm",
+          "sponsored": false,
+          "regions": [
+            "blue_mountains"
+          ]
+        },
+        {
+          "name": "Camden and Campbelltown Hospitals – Gynaecology Services",
+          "details": "Campbelltown Hospital outpatient gynaecology including colposcopy. Confirm referral arrangements.",
+          "url": "https://www.swslhd.health.nsw.gov.au/ccq/gynaecologyservices.html",
+          "sponsored": false,
+          "regions": [
+            "campbelltown"
+          ]
+        },
+        {
+          "name": "Dr Nader Bakhit",
+          "details": "Gynaecologist providing colposcopy in Liverpool and Gregory Hills. Confirm booking and referral requirements.",
+          "url": "https://naderbakhit.com.au/services/colposcopy-care-in-liverpool/",
+          "sponsored": false,
+          "regions": [
+            "liverpool_green_valley",
+            "camden_wollondilly"
+          ]
+        },
+        {
+          "name": "Gosford Hospital – Gynaecology and Colposcopy Clinics",
+          "details": "Public outpatient gynaecology and colposcopy at Gosford Hospital. Check referral arrangements.",
+          "url": "https://www.cclhd.health.nsw.gov.au/services/outpatient-clinics/clinics/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
+        },
+        {
+          "name": "Hunter Gynaecology",
+          "details": "Newcastle gynaecology practice offering colposcopy.",
+          "url": "https://www.huntergynaecology.com.au/",
+          "sponsored": false,
+          "regions": [
+            "newcastle_lake_macquarie"
+          ]
+        },
+        {
+          "name": "Dr Sophie Berkemeier",
+          "details": "Gynaecologist, Wollongong Private Hospital; cervical screening and colposcopy.",
+          "url": "https://www.wollongongprivate.com.au/Our-Doctors/Specialists/wollongong-private-hospital/obstetrics-and-gynaecology/108665/dr-sophie-berkemeier",
+          "sponsored": false,
+          "regions": [
+            "wollongong_dapto"
+          ]
+        },
+        {
+          "name": "Care Gynaecology",
+          "details": "Albury practice providing colposcopy, biopsy and assessment of cervical abnormalities.",
+          "url": "https://www.caregynaecology.com.au/our-services/general-gynecologic-services/",
+          "sponsored": false,
+          "regions": [
+            "albury_upper_murray"
+          ]
+        },
+        {
+          "name": "Dr Jay – Obstetrician and Gynaecologist",
+          "details": "Gynaecology practice offering colposcopy in Coffs Harbour and Grafton. Confirm appointments.",
+          "url": "https://drjay.net.au/other-services/",
+          "sponsored": false,
+          "regions": [
+            "coffs_harbour",
+            "clarence_valley"
+          ]
+        },
+        {
+          "name": "Dr Raffat Attiq",
+          "details": "Gynaecologist, Edward Street Obstetrics and Gynaecology; colposcopy and cervical abnormality management.",
+          "url": "https://www.edwardstreetobsgyn.com.au/gynaeclogy/",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Dr Kris Urbaniak",
+          "details": "Gynaecologist and certified colposcopist; North Shore consulting rooms. Check referral details.",
+          "url": "https://www.krisurbaniak.com.au/colposcopy-specialist-northshore-sydney",
+          "sponsored": false,
+          "regions": [
+            "lower_north_shore"
+          ]
+        },
+        {
+          "name": "Dr Alexander Chen",
+          "details": "Gynaecologist and colposcopist at Northwest Womens Health, Blacktown.",
+          "url": "https://www.dralexchen.au/",
+          "sponsored": false,
+          "regions": [
+            "blacktown_mount_druitt"
+          ]
+        },
+        {
+          "name": "Dr Gracia Chong",
+          "details": "Gynaecologist and accredited colposcopist, Warners Bay and Lake Macquarie private hospitals.",
+          "url": "https://www.warnersbayprivate.com.au/Our-Doctors/Specialists/warners-bay-private-hospital/gynaecology/105428/dr-gracia-chong",
+          "sponsored": false,
+          "regions": [
+            "newcastle_lake_macquarie"
+          ]
+        }
+      ],
+      "cpd": [],
+      "events": [],
+      "pharma": []
+    },
+    {
+      "id": "dizziness_vertigo",
+      "name": "Dizziness and Vertigo",
+      "speciality": "General Practice",
+      "keywords": [
+        "vertigo",
+        "dizziness",
+        "benign paroxysmal positional vertigo",
+        "vestibular neuritis",
+        "labyrinthitis",
+        "Meniere disease",
+        "postural hypotension",
+        "orthostatic hypotension"
+      ],
+      "sections": {
+        "guidelines": [
+          {
+            "name": "Therapeutic Guidelines (eTG) – Dizziness and Vertigo",
+            "url": "https://app.tg.org.au/searchAction/?appendedinputbuttons=vertigo",
+            "description": "Search eTG for assessment and management guidance.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "HealthPathways – Dizziness and Vertigo",
+            "url": "https://sesydney.communityhealthpathways.org/search?q=vertigo",
+            "description": "Local investigation, management and referral pathways in the configured region.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "RACGP – An approach to vertigo in general practice",
+            "url": "https://www.racgp.org.au/afp/2016/april/an-approach-to-vertigo-in-general-practice",
+            "description": "Clinical approach to history, examination, differential diagnosis and management.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "ACI Emergency Care Institute – Vertigo",
+            "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/tools/vertigo",
+            "description": "Emergency clinical assessment, red flags and differential diagnoses.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
+        "medications": [
+          {
+            "name": "Australian Medicines Handbook (AMH) – Dizziness and Vertigo",
+            "url": "https://amhonline.amh.net.au/search?t=therapeutic&q=vertigo",
+            "description": "Search AMH for relevant prescribing information, contraindications and interactions.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Australian Prescriber – Antiemetic drugs",
+            "url": "https://australianprescriber.tg.org.au/articles/antiemetic-drugs-what-to-prescribe-and-when.html",
+            "description": "Clinical review of antiemetic selection, adverse effects and precautions.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Healthdirect – Prochlorperazine medicine information",
+            "url": "https://www.healthdirect.gov.au/medicines/brand/snomed/933193291000036105/prochlorperazine-maleate-ipca",
+            "description": "Product and consumer medicine information; review indication and precautions.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
+        "tools": [
+          {
+            "name": "RACGP – Semont manoeuvre for vertigo assessment",
+            "url": "https://www.racgp.org.au/afp/2015/july/semont-manoeuvre-for-vertigo-assessment",
+            "description": "Illustrated positional testing and repositioning manoeuvres for appropriate patients.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Australian Physiotherapy Association – Find a physiotherapist",
+            "url": "https://australian.physio/home/homeMain/find-physio-directory",
+            "description": "Locate physiotherapy services by area; confirm vestibular experience.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Healthdirect – Find a health service",
+            "url": "https://www.healthdirect.gov.au/australian-health-services",
+            "description": "Search for ENT, neurology or vestibular physiotherapy services by location.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
+        "factsheets": [
+          {
+            "name": "Healthdirect – Vertigo",
+            "url": "https://www.healthdirect.gov.au/symptoms/vertigo",
+            "description": "Patient information about causes, symptoms, treatment and when to seek medical attention.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "ACI Emergency Care Institute – Benign paroxysmal positional vertigo",
+            "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/ed-factsheets/benign-paroxysmal-positional-vertigo",
+            "description": "Patient information after assessment for benign positional vertigo.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Healthdirect – Lightheadedness",
+            "url": "https://www.healthdirect.gov.au/symptoms/lightheadedness",
+            "description": "Patient information about lightheadedness, assessment and urgent warning signs.",
+            "regions": [
+              "national"
+            ]
+          }
+        ]
+      },
+      "specialists": [
+        {
+          "name": "Shire Balance Clinic",
+          "details": "Vestibular physiotherapy in Menai and Miranda for dizziness, vertigo and balance disorders.",
+          "url": "https://shirebalanceclinic.com/about-us",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Pinpoint Physiotherapy – Miranda",
+          "details": "Physiotherapy including vestibular rehabilitation. Check clinician availability.",
+          "url": "https://www.pinpointphysiotherapy.com.au/headache-vertigo-treatment/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "The Balance Clinic and Laboratory",
+          "details": "Neuro-otology and vestibular assessment at RPA Medical Centre, Newtown.",
+          "url": "https://www.balanceclinic.com.au/",
+          "sponsored": false,
+          "regions": [
+            "inner_west"
+          ]
+        },
+        {
+          "name": "Sydney Dizziness Clinic",
+          "details": "Doctor-led vestibular assessment at Westmead and Oran Park. Telehealth also available; check referral arrangements.",
+          "url": "https://www.sydneydizzinessclinic.com/contact",
+          "sponsored": false,
+          "regions": [
+            "parramatta_cumberland",
+            "camden_wollondilly"
+          ]
+        },
+        {
+          "name": "Liverpool Hospital – Adult Audiology",
+          "details": "Public vestibular assessment and balance testing. Confirm specialist referral eligibility.",
+          "url": "https://www.swslhd.health.nsw.gov.au/liverpool/audiology/Adult.html",
+          "sponsored": false,
+          "regions": [
+            "liverpool_green_valley"
+          ]
+        },
+        {
+          "name": "Dizzy Clinics Australia",
+          "details": "Vestibular physiotherapy: Burwood, Darlinghurst, Wyong, Gregory Hills, Hamilton, Wollongong, Kiama, Nowra, Milton, Goulburn, Bowral, Albury, Wagga Wagga, Moruya, Narooma and Merimbula.",
+          "url": "https://dizzyclinics.com.au/locations",
+          "sponsored": false,
+          "regions": [
+            "inner_west",
+            "sydney_cbd_inner_south",
+            "central_coast",
+            "camden_wollondilly",
+            "newcastle_lake_macquarie",
+            "wollongong_dapto",
+            "shellharbour_kiama",
+            "shoalhaven",
+            "goulburn",
+            "southern_highlands",
+            "albury_upper_murray",
+            "wagga_wagga",
+            "eurobodalla_bega_valley"
+          ]
+        },
+        {
+          "name": "Hunter ENT – Vertigo Clinic",
+          "details": "Vestibular assessment and management of dizziness and imbalance at Hunter ENT.",
+          "url": "https://www.hunterent.com.au/specialty-clinics/vertigo-clinic/",
+          "sponsored": false,
+          "regions": [
+            "newcastle_lake_macquarie"
+          ]
+        },
+        {
+          "name": "Bathurst Physiotherapy and Sports Injuries Centre",
+          "details": "Vestibular physiotherapy assessment and rehabilitation.",
+          "url": "https://www.bathurstphysio.com.au/vestibular-physiotherapy",
+          "sponsored": false,
+          "regions": [
+            "bathurst_lithgow_mudgee"
+          ]
+        },
+        {
+          "name": "Phyx You – Dizzy Clinic",
+          "details": "Vestibular rehabilitation and dizziness assessment in Port Macquarie.",
+          "url": "https://www.phyxyou.com.au/how-we-help/dizzy-clinic-vestibular-rehabilitation/",
+          "sponsored": false,
+          "regions": [
+            "port_macquarie_kempsey"
+          ]
+        },
+        {
+          "name": "Tweed Neuro Physio",
+          "details": "Vestibular assessment and rehabilitation for dizziness and balance symptoms.",
+          "url": "https://www.tweedneurophysio.com.au/your-neurological-or-vestibular-condition",
+          "sponsored": false,
+          "regions": [
+            "tweed_valley"
+          ]
+        },
+        {
+          "name": "Coffs Neuro Physio",
+          "details": "Vestibular physiotherapy assessment and management.",
+          "url": "https://coffsneurophysio.com.au/2023/09/18/vestibular-physiotherapy-its-no-spin-out-for-us/",
+          "sponsored": false,
+          "regions": [
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Infinity Physiotherapy",
+          "details": "Dubbo practice listing assessment and treatment of vertigo. Confirm clinician availability.",
+          "url": "https://www.infinityphysiotherapy.com.au/contact",
+          "sponsored": false,
+          "regions": [
+            "dubbo"
+          ]
+        },
+        {
+          "name": "Pattison and Co Physiotherapy",
+          "details": "Vestibular assessment and rehabilitation in Wagga Wagga.",
+          "url": "https://www.pattisonphysio.com.au/vestibular-rehabilitation-wagga",
+          "sponsored": false,
+          "regions": [
+            "wagga_wagga"
+          ]
+        },
+        {
+          "name": "Enhance Physio",
+          "details": "Albury vestibular physiotherapy and rehabilitation.",
+          "url": "https://enhance.physio/pages/vestibular-physiotherapy",
+          "sponsored": false,
+          "regions": [
+            "albury_upper_murray"
+          ]
+        },
+        {
+          "name": "Penrith Physiotherapy Sports Centre – Jared Reyes",
+          "details": "Physiotherapist with vestibular rehabilitation training. Confirm intake.",
+          "url": "https://penrithphysiotherapy.com.au/practitioners/jared-reyes",
+          "sponsored": false,
+          "regions": [
+            "penrith_st_marys"
+          ]
+        },
+        {
+          "name": "Simba Health – Vestibular Physiotherapy",
+          "details": "Vestibular physiotherapy at Macquarie Park and Thornleigh. Check available locations.",
+          "url": "https://www.simbahealth.com.au/vestibular-physiotherapy",
+          "sponsored": false,
+          "regions": [
+            "ryde_epping",
+            "upper_north_shore"
+          ]
+        },
+        {
+          "name": "PhysioPhix – Toukley",
+          "details": "Physiotherapy for dizziness and vertigo.",
+          "url": "https://www.physiophix.com.au/dizziness-vertigo",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
+        },
+        {
+          "name": "Dr Sean Flanagan",
+          "details": "ENT surgeon specialising in ear disease and neuro-otology, Shire Family ENT and Sydney ENT Clinic; assessment of complex balance disorders.",
+          "url": "https://seanflanagan.sydneyentclinic.com/general-information-and-appointments/services/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire",
+            "sydney_cbd_inner_south"
+          ]
+        },
+        {
+          "name": "North Shore Vertigo and Neurology Clinic",
+          "details": "St Leonards specialist clinic for dizziness and vestibular disorders.",
+          "url": "https://www.vertigoandneurology.com.au/",
+          "sponsored": false,
+          "regions": [
+            "lower_north_shore"
+          ]
+        },
+        {
+          "name": "Unique Physio – Bankstown",
+          "details": "Vestibular physiotherapy for vertigo and balance disorders; check availability.",
+          "url": "https://uniquephysio.com.au/service/vertigo-vestibular-physiotherapy/",
+          "sponsored": false,
+          "regions": [
+            "bankstown_canterbury"
+          ]
+        }
+      ],
+      "cpd": [],
+      "events": [],
+      "pharma": []
+    },
+    {
+      "id": "obstructive_sleep_apnoea",
+      "name": "Obstructive Sleep Apnoea",
+      "speciality": "Sleep Medicine",
+      "keywords": [
+        "obstructive sleep apnea",
+        "sleep apnoea",
+        "sleep apnea",
+        "sleep disordered breathing",
+        "sleep-related breathing disorder",
+        "sleep study",
+        "polysomnography",
+        "continuous positive airway pressure"
+      ],
+      "sections": {
+        "guidelines": [
+          {
+            "name": "Therapeutic Guidelines (eTG) – Obstructive Sleep Apnoea",
+            "url": "https://app.tg.org.au/searchAction/?appendedinputbuttons=obstructive%20sleep%20apnoea",
+            "description": "Search eTG for assessment and management guidance.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "HealthPathways – Obstructive Sleep Apnoea",
+            "url": "https://sesydney.communityhealthpathways.org/search?q=obstructive%20sleep%20apnoea",
+            "description": "Local investigation, management and referral pathways in the configured region.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Australian Prescriber – Diagnosis and management of obstructive sleep apnoea in adults",
+            "url": "https://australianprescriber.tg.org.au/articles/diagnosis-and-management-of-obstructive-sleep-apnoea-in-adults.html",
+            "description": "Clinical review of identifying patients for testing and selecting management.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "NSW Health – Sleep disordered breathing referral criteria",
+            "url": "https://www.health.nsw.gov.au/outpatients/referrals/Pages/sleep-disordered-breathing-adult.aspx",
+            "description": "Statewide public specialist outpatient referral criteria.",
+            "regions": [
+              "nsw"
+            ]
+          }
+        ],
+        "medications": [
+          {
+            "name": "Australian Medicines Handbook (AMH) – Obstructive Sleep Apnoea",
+            "url": "https://amhonline.amh.net.au/search?t=therapeutic&q=sleep%20apnoea",
+            "description": "Search AMH for relevant prescribing information, contraindications and interactions.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "TGA – Tirzepatide indication in obstructive sleep apnoea",
+            "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/mounjaro-eli-lilly-australia-pty-ltd-1",
+            "description": "Australian regulatory indication information for moderate to severe OSA in adults with obesity.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Australian Commission on Safety and Quality in Health Care – Tirzepatide",
+            "url": "https://www.safetyandquality.gov.au/medicine-finder/mounjaro",
+            "description": "Medicine information including contraindications, warnings and approved indications.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
+        "tools": [
+          {
+            "name": "STOP-Bang questionnaire",
+            "url": "https://www.stopbang.ca/patient/screening.html",
+            "description": "Screening questionnaire for obstructive sleep apnoea risk; not a diagnostic test.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Epworth Sleepiness Scale – CDC",
+            "url": "https://www.cdc.gov/niosh/emres/longhourstraining/scale.html",
+            "description": "Questionnaire assessing daytime sleepiness.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Medicare Benefits Schedule – Sleep study item 12203",
+            "url": "https://www9.health.gov.au/mbs/fullDisplay.cfm?q=12203&type=item",
+            "description": "Current MBS eligibility and referral requirements for attended sleep studies.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Medicare Benefits Schedule – Sleep study explanatory note",
+            "url": "https://www9.health.gov.au/mbs/fullDisplay.cfm?criteria=item+number&q=DN.1.17&type=note",
+            "description": "Referral and testing framework for sleep studies; check current requirements.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Healthdirect – Find a health service",
+            "url": "https://www.healthdirect.gov.au/australian-health-services",
+            "description": "Search for sleep medicine or respiratory specialist services by location.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
+        "factsheets": [
+          {
+            "name": "Sleep Health Foundation – Obstructive sleep apnoea",
+            "url": "https://www.sleephealthfoundation.org.au/sleep-disorders/obstructive-sleep-apnoea",
+            "description": "Patient information about obstructive sleep apnoea and its management.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Sleep Health Foundation – Treatment options for OSA",
+            "url": "https://www.sleephealthfoundation.org.au/sleep-disorders/treatment-options-for-obstructive-sleep-apnoea-osa",
+            "description": "Patient overview of treatment options and individualised care.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Sleep Health Foundation – CPAP",
+            "url": "https://www.sleephealthfoundation.org.au/sleep-disorders/cpap-continuous-positive-airway-pressure",
+            "description": "Patient explanation of continuous positive airway pressure.",
+            "regions": [
+              "national"
+            ]
+          }
+        ]
+      },
+      "specialists": [
+        {
+          "name": "The Sutherland Hospital – Respiratory and Sleep Medicine",
+          "details": "Public respiratory and sleep medicine department, Caringbah. Check electronic referral requirements.",
+          "url": "https://www.seslhd.health.nsw.gov.au/sutherland-hospital/services-clinics/directory/respiratory-and-sleep-medicine-department",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Andrew Ng",
+          "details": "Respiratory and sleep physician, Miranda. Check specialist referral and testing arrangements.",
+          "url": "https://www.kareenaprivate.com.au/Our-Doctors/Specialists/kareena-private-hospital/respiratory-and-sleep-medicine/100607/dr-andrew-ng",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Yizhong Zheng",
+          "details": "Respiratory and sleep physician consulting in Miranda and Kogarah; GP referral required.",
+          "url": "https://www.dysouthernhealthrespiratorysleep.com.au/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire",
+            "st_george"
+          ]
+        },
+        {
+          "name": "Southern Sydney Respiratory and Sleep Specialists",
+          "details": "Respiratory and sleep physicians in Miranda, including diagnostic services.",
+          "url": "https://respiratorysleep.com.au/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "St George Hospital – Respiratory and Sleep Department",
+          "details": "Public adult sleep medicine and respiratory referrals. Check intake criteria.",
+          "url": "https://www.seslhd.health.nsw.gov.au/st-george-hospital/respiratory-and-sleep-department",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "Meredith Sleep Centre – Bankstown",
+          "details": "Sleep clinic with diagnostic facilities and specialist care.",
+          "url": "https://meredithrespiratoryandsleepcentres.com.au/sleep-centres-sydney/meredith-sleep-centre-bankstown/",
+          "sponsored": false,
+          "regions": [
+            "bankstown_canterbury"
+          ]
+        },
+        {
+          "name": "Liverpool Hospital – Sleep Clinic",
+          "details": "Public adult sleep disorders service. Check referral arrangements.",
+          "url": "https://www.swslhd.health.nsw.gov.au/liverpool/respiratory/sleep_clinics.html",
+          "sponsored": false,
+          "regions": [
+            "liverpool_green_valley"
+          ]
+        },
+        {
+          "name": "Campbelltown and Camden Hospitals – Respiratory Service",
+          "details": "Public respiratory and sleep clinics including a multidisciplinary OSA and metabolic clinic. Check location and eligibility.",
+          "url": "https://www.swslhd.health.nsw.gov.au/complexcare/ccq_Respiratory.html",
+          "sponsored": false,
+          "regions": [
+            "campbelltown",
+            "camden_wollondilly"
+          ]
+        },
+        {
+          "name": "Southwest Pulmonary and Sleep Centre",
+          "details": "Oran Park sleep physicians and sleep study services.",
+          "url": "https://swcpc.com.au/sleep-physician-sydney/",
+          "sponsored": false,
+          "regions": [
+            "camden_wollondilly"
+          ]
+        },
+        {
+          "name": "Southern Respiratory and Sleep Specialists",
+          "details": "Dr Sameh Samuel’s respiratory and sleep service in Hurstville, Campbelltown and Corrimal.",
+          "url": "https://southernrss.com.au/",
+          "sponsored": false,
+          "regions": [
+            "st_george",
+            "campbelltown",
+            "wollongong_dapto"
+          ]
+        },
+        {
+          "name": "Royal North Shore Hospital – Sleep Investigation Unit",
+          "details": "Public overnight diagnostic sleep studies and specialist care for sleep disorders.",
+          "url": "https://www.nslhd.health.nsw.gov.au/Services/Pages/SleepInvestUnitRoyal%20North%20Shore.aspx",
+          "sponsored": false,
+          "regions": [
+            "lower_north_shore"
+          ]
+        },
+        {
+          "name": "Northern Beaches Respiratory and Sleep",
+          "details": "Specialist respiratory and sleep assessment and diagnostic testing.",
+          "url": "https://nbrespiratoryandsleep.com.au/services/",
+          "sponsored": false,
+          "regions": [
+            "northern_beaches"
+          ]
+        },
+        {
+          "name": "North Shore Respiratory and Sleep",
+          "details": "Respiratory and sleep physicians offering home sleep studies at Chatswood and Dee Why.",
+          "url": "https://www.nsrs.com.au/services/diagnostic-sleep-testing/",
+          "sponsored": false,
+          "regions": [
+            "lower_north_shore",
+            "northern_beaches"
+          ]
+        },
+        {
+          "name": "Woolcock Clinic",
+          "details": "Macquarie Park specialist sleep and respiratory clinic.",
+          "url": "https://www.woolcock.org.au/clinic-overview",
+          "sponsored": false,
+          "regions": [
+            "ryde_epping"
+          ]
+        },
+        {
+          "name": "Westmead Private Hospital – Sleep and Respiratory",
+          "details": "Sleep diagnostic and respiratory services. Check referral arrangements.",
+          "url": "https://www.westmeadprivate.com.au/Services/Clinical-Services/Sleep-and-Respiratory",
+          "sponsored": false,
+          "regions": [
+            "parramatta_cumberland"
+          ]
+        },
+        {
+          "name": "Dr Paul Hamor",
+          "details": "Respiratory and sleep physician, Bondi Junction. Clinical interests include sleep apnoea.",
+          "url": "https://www.bondirespiratory.com.au/",
+          "sponsored": false,
+          "regions": [
+            "eastern_suburbs"
+          ]
+        },
+        {
+          "name": "College Street Specialists – Dr Sheila Sivam",
+          "details": "Respiratory and sleep physician with sleep medicine fellowship training. Confirm booking requirements.",
+          "url": "https://www.collegestspecialists.com.au/practitioners/sheila-sivam",
+          "sponsored": false,
+          "regions": [
+            "sydney_cbd_inner_south"
+          ]
+        },
+        {
+          "name": "Hunter Respiratory and Sleep Centre",
+          "details": "East Maitland respiratory and sleep medicine specialist assessment and management.",
+          "url": "https://www.hunterrespiratorysleep.com.au/",
+          "sponsored": false,
+          "regions": [
+            "maitland_lower_hunter"
+          ]
+        },
+        {
+          "name": "Highfields Thoracic and Sleep Specialists",
+          "details": "Port Macquarie practice; respiratory and sleep physician assessment.",
+          "url": "https://htss.com.au/",
+          "sponsored": false,
+          "regions": [
+            "port_macquarie_kempsey"
+          ]
+        },
+        {
+          "name": "North Coast Respiratory and Sleep Clinic",
+          "details": "Lismore respiratory and sleep physician consultation. Confirm intake.",
+          "url": "https://northcoastrespiratoryandsleep.com.au/",
+          "sponsored": false,
+          "regions": [
+            "lismore_ballina_byron"
+          ]
+        },
+        {
+          "name": "Total Health Evaluation Lab",
+          "details": "Orange specialist respiratory and sleep medicine service.",
+          "url": "https://thelaborange.com.au/",
+          "sponsored": false,
+          "regions": [
+            "lachlan_orange"
+          ]
+        },
+        {
+          "name": "Respiratory and Sleep Medicine Practice",
+          "details": "Wollongong sleep medicine specialist clinic and sleep studies.",
+          "url": "https://www.rasmp.com.au/",
+          "sponsored": false,
+          "regions": [
+            "wollongong_dapto"
+          ]
+        },
+        {
+          "name": "Sleep Clinics – Albury and Corowa",
+          "details": "Sleep study referral and sleep clinic services in Albury and Corowa. Confirm physician oversight and availability.",
+          "url": "https://sleepclinics.net.au/contact-us/",
+          "sponsored": false,
+          "regions": [
+            "albury_upper_murray"
+          ]
+        },
+        {
+          "name": "Dr Colin Tuft",
+          "details": "Respiratory and sleep physician, Coffs Chest and Sleep Clinic. Confirm intake.",
+          "url": "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-colin-tuft/",
+          "sponsored": false,
+          "regions": [
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Pacific Sleep – Gosford",
+          "details": "Sleep testing and specialist consultation services. Check referral and fees.",
+          "url": "https://pacificsleep.com.au/contact-pacific-sleep/pacific-sleep-gosford/",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
+        },
+        {
+          "name": "Dr Mina Shehata — Miranda",
+          "details": "Respiratory or sleep physician. Confirm referral scope, sleep apnoea assessment and intake with consulting rooms.",
+          "url": "https://prod2.ramsayhealth.com.au/en/specialists-and-practitioners/dr-mina-shehata/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Dr Kevin Chan",
+          "details": "Respiratory or sleep physician. Confirm referral scope, sleep apnoea assessment and intake with consulting rooms.",
+          "url": "https://www.sleepdiagnosticsgroup.com.au/meet-dr-chan/",
+          "sponsored": false,
+          "regions": [
+            "inner_west",
+            "campbelltown"
+          ]
+        },
+        {
+          "name": "Dr Devesh Thakkar",
+          "details": "Respiratory or sleep physician. Confirm referral scope, sleep apnoea assessment and intake with consulting rooms.",
+          "url": "https://www.macarthurlungsleep.com.au/copy-of-dr-shiva-subramanyam",
+          "sponsored": false,
+          "regions": [
+            "campbelltown"
+          ]
+        },
+        {
+          "name": "Dr Paul Azzi",
+          "details": "Respiratory or sleep physician. Confirm referral scope, sleep apnoea assessment and intake with consulting rooms.",
+          "url": "https://www.macarthurlungsleep.com.au/copy-of-dr-devesh-thakkar",
+          "sponsored": false,
+          "regions": [
+            "campbelltown"
+          ]
+        },
+        {
+          "name": "Dr Faisal Choudhury",
+          "details": "Respiratory or sleep physician. Confirm referral scope, sleep apnoea assessment and intake with consulting rooms.",
+          "url": "https://www.macarthurlungsleep.com.au/general-clean",
+          "sponsored": false,
+          "regions": [
+            "campbelltown"
+          ]
+        },
+        {
+          "name": "Dr Girish Patel",
+          "details": "Respiratory or sleep physician. Confirm referral scope, sleep apnoea assessment and intake with consulting rooms.",
+          "url": "https://hsgsydney.com.au/our-team",
+          "sponsored": false,
+          "regions": [
+            "hills_district"
+          ]
+        },
+        {
+          "name": "Dr Anthony Johnson",
+          "details": "Respiratory or sleep physician. Confirm referral scope, sleep apnoea assessment and intake with consulting rooms.",
+          "url": "https://www.anthonyjohnson.com.au/",
+          "sponsored": false,
+          "regions": [
+            "liverpool_green_valley"
+          ]
+        },
+        {
+          "name": "Dr Irshad Ali",
+          "details": "Respiratory or sleep physician. Confirm referral scope, sleep apnoea assessment and intake with consulting rooms.",
+          "url": "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-irshad-ali2/",
+          "sponsored": false,
+          "regions": [
+            "southern_highlands"
+          ]
+        },
+        {
+          "name": "Dr James Robertson – Border Physicians Group",
+          "details": "Respiratory or sleep physician. Confirm referral scope, sleep apnoea assessment and intake with consulting rooms.",
+          "url": "https://borderphysicians.com.au/physicians.html",
+          "sponsored": false,
+          "regions": [
+            "albury_upper_murray"
+          ]
+        }
+      ],
+      "cpd": [],
+      "events": [],
+      "pharma": []
     }
   ],
   "cpd": [
@@ -19895,6 +20995,69 @@
       "sponsored": false
     },
     {
+      "name": "HealthCert – Sexually transmitted infections and cervical screening",
+      "details": "Self-paced accredited online course covering STI assessment and treatment, HPV and cervical screening. 11 CPD hours.",
+      "url": "https://www.healthcert.com/courses/short-courses/sexually-transmitted-infections-and-cervical-screening",
+      "topics": [
+        "cervical_screening_hpv",
+        "chlamydia",
+        "gonorrhoea"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "GPEx – National Cervical Screening Program bundle",
+      "details": "Online modules supporting healthcare providers in delivery of the National Cervical Screening Program. Check accreditation for your CPD home.",
+      "url": "https://learn.gpex.au/courses/national-cervical-screening-program-ncsp-bundle/",
+      "topics": [
+        "cervical_screening_hpv"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Advanced Neuro Education – Assessing Dizziness in General Practice",
+      "details": "Self-paced online education for GPs covering evidence-informed assessment, red flags and referral. Approximately four hours; confirm CPD eligibility.",
+      "url": "https://www.advancedneuroed.com/assessing-dizziness-in-general-practice",
+      "topics": [
+        "dizziness_vertigo"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Obstructive sleep apnoea in men",
+      "details": "Self-paced accredited course covering assessment, diagnosis and management of obstructive sleep apnoea in men. 10 CPD hours.",
+      "url": "https://www.healthcert.com/courses/short-courses/obstructive-sleep-apnoea-in-men",
+      "topics": [
+        "obstructive_sleep_apnoea"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – Primary Certificate of Insomnia",
+      "details": "Online certificate covering insomnia, obstructive sleep apnoea and restless legs syndrome. Check accreditation and fees.",
+      "url": "https://www.healthcert.com/courses/certificates/primary-certificate-of-insomnia",
+      "topics": [
+        "insomnia",
+        "obstructive_sleep_apnoea"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
       "name": "HealthCert Education",
       "details": "Search HealthCert Education by topic",
       "url": "https://www.healthcert.com/courses/search-results?pathway=&q=&type=courses",
@@ -19907,10 +21070,9 @@
         "headache",
         "iron_deficiency",
         "migraine",
-        "chlamydia",
-        "gonorrhoea",
         "immunisation",
-        "periorbital_cellulitis"
+        "periorbital_cellulitis",
+        "dizziness_vertigo"
       ],
       "regions": [
         "national"
