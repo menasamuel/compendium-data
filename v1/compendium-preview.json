@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "9fc9c37d6661",
-  "updatedAt": "2026-12-26T04:37:47Z",
+  "version": "cd630a3aa9b3",
+  "updatedAt": "2026-12-30T01:31:45Z",
   "topics": [
     {
       "id": "atrial_fibrillation",
@@ -19985,6 +19985,625 @@
       "cpd": [],
       "events": [],
       "pharma": []
+    },
+    {
+      "id": "head_injury",
+      "name": "Head Injury",
+      "speciality": "General Practice",
+      "keywords": [
+        "concussion",
+        "mild traumatic brain injury",
+        "traumatic brain injury",
+        "closed head injury",
+        "minor head injury",
+        "head trauma",
+        "sports concussion",
+        "post-concussion syndrome",
+        "persisting post-concussion symptoms",
+        "post-traumatic amnesia",
+        "traumatic intracranial haemorrhage",
+        "skull fracture",
+        "head strike"
+      ],
+      "sections": {
+        "guidelines": [
+          {
+            "name": "Therapeutic Guidelines (eTG) – Head Injury",
+            "url": "https://app.tg.org.au/searchAction/?appendedinputbuttons=head%20injury",
+            "description": "Search eTG for head injury and related acute management.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "HealthPathways – Head Injury",
+            "url": "https://sesydney.communityhealthpathways.org/search?q=head%20injury",
+            "description": "Search local HealthPathways for head injury, concussion, assessment and referral.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "ANZ Concussion Guidelines – Mild Traumatic Brain Injury",
+            "url": "https://anzconcussionguidelines.com/guidelines/",
+            "description": "Australian and New Zealand guideline covering assessment, imaging, red flags, initial management, return to activity and persisting symptoms across ages.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "RCH – Head Injury (Paediatric Clinical Practice Guideline)",
+            "url": "https://www.rch.org.au/clinicalguide/guideline_index/Head_Injury_Guideline/",
+            "description": "Paediatric risk stratification, observation, investigation, escalation and discharge guidance.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Australian Sports Commission – Concussion in Sport",
+            "url": "https://www.ausport.gov.au/concussion/medical_practitioners",
+            "description": "Sports concussion assessment, management and return-to-sport guidance for medical practitioners.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "NSW Health – Initial Management of Closed Head Injury in Adults",
+            "url": "https://www1.health.nsw.gov.au/pds/ActivePDSDocuments/PD2012_013.pdf",
+            "description": "NSW adult acute head injury policy: assessment, risk factors, imaging, observation and transfer. Use alongside contemporary concussion guidance.",
+            "regions": [
+              "nsw"
+            ]
+          }
+        ],
+        "medications": [
+          {
+            "name": "Australian Medicines Handbook (AMH) – Head Injury / Analgesics",
+            "url": "https://amhonline.amh.net.au/search?t=class&q=analgesics",
+            "description": "Analgesic reference for symptom management; review contraindications, bleeding risk and current head injury guidance.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
+        "tools": [
+          {
+            "name": "MDCalc – Canadian CT Head Injury/Trauma Rule",
+            "url": "https://www.mdcalc.com/calc/608/canadian-ct-head-injury-trauma-rule",
+            "description": "Adult minor head injury CT decision support. Check eligibility and exclusions; not for patients taking blood thinners or those with post-traumatic seizure.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "MDCalc – PECARN Paediatric Head Injury Algorithm",
+            "url": "https://www.mdcalc.com/calc/589/pecarn-pediatric-head-injury-trauma-algorithm",
+            "description": "Age-stratified paediatric imaging decision support; apply only within the rule's validated population and use clinical judgement.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "MDCalc – Glasgow Coma Scale",
+            "url": "https://www.mdcalc.com/calc/64/glasgow-coma-scale-score-gcs",
+            "description": "Calculate and document eye, verbal and motor responses; not a standalone management decision tool.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "MDCalc – Paediatric Glasgow Coma Scale",
+            "url": "https://www.mdcalc.com/calc/3702/pediatric-glasgow-coma-scale-pgcs",
+            "description": "Adapted consciousness assessment for children aged two years and younger.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "NSW ACI – Abbreviated Westmead Post-Traumatic Amnesia Scale",
+            "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/tools/head-injuries/awptas",
+            "description": "A-WPTAS form and implementation resources for eligible patients in the acute setting.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Australian Sports Commission – SCAT6 and Child SCAT6",
+            "url": "https://www.ausport.gov.au/concussion/medical_practitioners/link_listing/assessment_of_concussion",
+            "description": "Access age-appropriate sport concussion assessment tools; use as part of clinical assessment, not in isolation.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Australian Sports Commission – Graded Return to Sport",
+            "url": "https://www.ausport.gov.au/concussion/physiotherapists/link-listing/graded-return-to-sport",
+            "description": "Graded return to activity and sport framework; check the applicable community, youth or sport-specific protocol.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "NSW ACI – Brain Injury Rehabilitation Service Directory",
+            "url": "https://aci.health.nsw.gov.au/networks/brain-injury-rehabilitation/resources/service-directory",
+            "description": "Identify metropolitan and regional brain injury rehabilitation services and referral pathways; check eligibility.",
+            "regions": [
+              "nsw"
+            ]
+          },
+          {
+            "name": "Healthdirect – Find a Health Service",
+            "url": "https://www.healthdirect.gov.au/australian-health-services",
+            "description": "Find local emergency, rehabilitation, neurology, sports medicine and allied health services.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Australian Sports Commission – Concussion Referral, Clearance and School Forms",
+            "url": "https://www.ausport.gov.au/concussion/resource",
+            "description": "Concussion referral and medical clearance form, notification to teachers, graded return-to-sport resources and other practical tools.",
+            "regions": [
+              "national"
+            ]
+          }
+        ],
+        "factsheets": [
+          {
+            "name": "Healthdirect – Head Injuries",
+            "url": "https://www.healthdirect.gov.au/accidents-and-injuries/head-injuries",
+            "description": "Patient information on head injuries, warning signs, recovery and when to seek urgent care.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "Healthdirect – Concussion",
+            "url": "https://www.healthdirect.gov.au/accidents-and-injuries/concussion",
+            "description": "Patient information on concussion, symptoms, medical assessment and recovery.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "RCH Kids Health Info – Head Injuries",
+            "url": "https://www.rch.org.au/kidsinfo/fact_sheets/Head_injury/",
+            "description": "Parent and carer advice on paediatric head injury, warning signs and recovery.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "NSW Emergency Care Institute – Mild Brain Injury",
+            "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/ed-factsheets/brain-injury-mild",
+            "description": "Patient discharge information after emergency department assessment for mild traumatic brain injury.",
+            "regions": [
+              "national"
+            ]
+          }
+        ]
+      },
+      "specialists": [
+        {
+          "name": "Sydney Concussion Centre",
+          "details": "Allied health concussion rehabilitation in Caringbah, Kogarah, Sydney CBD and Moore Park; check suitability, fees and availability.",
+          "url": "https://sydneyconcussioncentre.com.au/contact/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire",
+            "st_george",
+            "sydney_cbd_inner_south",
+            "eastern_suburbs"
+          ]
+        },
+        {
+          "name": "Physio Club Sutherland – Concussion Services",
+          "details": "Physiotherapy concussion assessment and rehabilitation; check suitability and availability.",
+          "url": "https://clinics.completeconcussions.com/physio-club-sutherland",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "St George SportsMed – Concussion Clinic",
+          "details": "Sports medicine and concussion rehabilitation, Kogarah; assessment and co-management of recovery with the GP.",
+          "url": "https://www.stgeorgesportsmed.com.au/services/concussion-clinic/",
+          "sponsored": false,
+          "regions": [
+            "st_george"
+          ]
+        },
+        {
+          "name": "Royal North Shore Hospital – Concussion Clinic",
+          "details": "Public multidisciplinary paediatric and adult sports concussion clinic, St Leonards. Check local catchment, age and referral eligibility.",
+          "url": "https://www.nslhd.health.nsw.gov.au/Services/Pages/RNSH-Concussion-Clinic.aspx",
+          "sponsored": false,
+          "regions": [
+            "lower_north_shore"
+          ]
+        },
+        {
+          "name": "The Children’s Hospital at Westmead – Sport and Exercise Medicine",
+          "details": "Paediatric sports medicine service including concussion evaluation and management; clinician e-referral via Consultmed.",
+          "url": "https://www.schn.health.nsw.gov.au/sport-and-exercise-medicine-childrens-hospital-westmead",
+          "sponsored": false,
+          "regions": [
+            "parramatta_cumberland"
+          ]
+        },
+        {
+          "name": "Ramsay Health Plus – Comprehensive Concussion Clinic",
+          "details": "Multidisciplinary concussion rehabilitation at Lake Macquarie Private Hospital, Gateshead; neurology, physiotherapy and psychology.",
+          "url": "https://www.ramsayhealthplus.com.au/Treatment-Plans/Comprehensive-Concussion-Clinic",
+          "sponsored": false,
+          "regions": [
+            "newcastle_lake_macquarie"
+          ]
+        },
+        {
+          "name": "Physiophix – Concussion Rehab Clinic",
+          "details": "Concussion-focused vestibular and musculoskeletal physiotherapy in Toukley; supports return to work, school and sport.",
+          "url": "https://www.physiophix.com.au/concussion",
+          "sponsored": false,
+          "regions": [
+            "central_coast"
+          ]
+        },
+        {
+          "name": "New England Brain Injury Service",
+          "details": "Tamworth-based brain injury rehabilitation service; serves New England including Armidale, Inverell, Moree, Narrabri and Tenterfield. Confirm eligibility.",
+          "url": "https://aci.health.nsw.gov.au/networks/brain-injury-rehabilitation/resources/service-directory/new-england",
+          "sponsored": false,
+          "regions": [
+            "tamworth_gunnedah",
+            "armidale",
+            "inverell_tenterfield",
+            "moree_narrabri"
+          ]
+        },
+        {
+          "name": "Illawarra Brain Injury Service – Wollongong",
+          "details": "Port Kembla-based NSW brain injury rehabilitation service for Wollongong, Dapto, Shellharbour and Kiama. Confirm eligibility.",
+          "url": "https://aci.health.nsw.gov.au/networks/brain-injury-rehabilitation/resources/service-directory/illawarra-wollongong",
+          "sponsored": false,
+          "regions": [
+            "wollongong_dapto",
+            "shellharbour_kiama"
+          ]
+        },
+        {
+          "name": "Illawarra Brain Injury Service – Nowra",
+          "details": "NSW Brain Injury Rehabilitation Program service; contact for eligibility and referral.",
+          "url": "https://aci.health.nsw.gov.au/networks/brain-injury-rehabilitation/resources/service-directory/illawarra-nowra",
+          "sponsored": false,
+          "regions": [
+            "shoalhaven"
+          ]
+        },
+        {
+          "name": "Mid North Coast Brain Injury Rehabilitation Service – Coffs Harbour",
+          "details": "Specialist brain injury rehabilitation; contact service for referral criteria.",
+          "url": "https://aci.health.nsw.gov.au/networks/brain-injury-rehabilitation/resources/service-directory/mid-north-coast-coffs-harbour",
+          "sponsored": false,
+          "regions": [
+            "coffs_harbour"
+          ]
+        },
+        {
+          "name": "Mid North Coast Brain Injury Rehabilitation Service – Port Macquarie",
+          "details": "Specialist brain injury rehabilitation; contact service for referral criteria.",
+          "url": "https://aci.health.nsw.gov.au/networks/brain-injury-rehabilitation/resources/service-directory/mid-north-coast-port-macquarie",
+          "sponsored": false,
+          "regions": [
+            "port_macquarie_kempsey"
+          ]
+        },
+        {
+          "name": "South West Brain Injury Rehabilitation Service",
+          "details": "Albury and Wagga Wagga specialist brain injury rehabilitation service; catchment includes Griffith, Tumut, Deniliquin and Young. Confirm eligibility and coverage for the individual address.",
+          "url": "https://aci.health.nsw.gov.au/networks/brain-injury-rehabilitation/resources/service-directory/south-west",
+          "sponsored": false,
+          "regions": [
+            "albury_upper_murray",
+            "wagga_wagga",
+            "griffith_western_riverina",
+            "tumut_snowy_valleys",
+            "lower_murray",
+            "young_yass"
+          ]
+        },
+        {
+          "name": "Northern Brain Injury Rehabilitation Service",
+          "details": "Ballina-based specialist brain injury rehabilitation service; serves Northern Rivers including Grafton, Yamba, Lismore and Tweed Heads. Confirm eligibility.",
+          "url": "https://aci.health.nsw.gov.au/networks/brain-injury-rehabilitation/resources/service-directory/northern",
+          "sponsored": false,
+          "regions": [
+            "lismore_ballina_byron",
+            "clarence_valley",
+            "tweed_valley"
+          ]
+        },
+        {
+          "name": "Royal Rehab – Brain Injury Rehabilitation Service",
+          "details": "Ryde-based specialist brain injury rehabilitation; community catchment includes Northern Sydney and Central Coast. Medical referral for community care; confirm service eligibility.",
+          "url": "https://aci.health.nsw.gov.au/networks/brain-injury-rehabilitation/resources/service-directory/royal-rehabilitation",
+          "sponsored": false,
+          "regions": [
+            "ryde_epping",
+            "lower_north_shore",
+            "upper_north_shore",
+            "northern_beaches",
+            "central_coast"
+          ]
+        },
+        {
+          "name": "Southern Area Brain Injury Service",
+          "details": "Goulburn-based brain injury rehabilitation; catchment includes Queanbeyan, Cooma, Jindabyne, Bega, Batemans Bay and Yass. Contact for referral eligibility.",
+          "url": "https://aci.health.nsw.gov.au/networks/brain-injury-rehabilitation/resources/service-directory/southern-area",
+          "sponsored": false,
+          "regions": [
+            "goulburn",
+            "queanbeyan",
+            "snowy_mountains",
+            "eurobodalla_bega_valley",
+            "young_yass"
+          ]
+        },
+        {
+          "name": "Liverpool Brain Injury Rehabilitation Unit",
+          "details": "Liverpool Hospital specialist brain injury rehabilitation. Community catchment includes South Western Sydney and southern South Eastern Sydney; check referral criteria and service suitability.",
+          "url": "https://aci.health.nsw.gov.au/networks/brain-injury-rehabilitation/resources/service-directory/liverpool",
+          "sponsored": false,
+          "regions": [
+            "liverpool_green_valley",
+            "bankstown_canterbury",
+            "fairfield",
+            "campbelltown",
+            "camden_wollondilly",
+            "southern_highlands",
+            "sutherland_shire",
+            "st_george"
+          ]
+        },
+        {
+          "name": "Sports Medicine Institute – Concussion Team",
+          "details": "Sports and exercise medicine concussion team in Miranda; multidisciplinary assessment and management. Confirm suitability, referral and availability.",
+          "url": "https://sportsmedinstitute.com.au/concussion-team/",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "Cronulla Point Physio – Concussion Rehabilitation",
+          "details": "Concussion-focused physiotherapy in Cronulla, including persistent symptoms and functional rehabilitation. Not an acute emergency pathway.",
+          "url": "https://www.cronullapointphysio.com.au/concussion-in-sport",
+          "sponsored": false,
+          "regions": [
+            "sutherland_shire"
+          ]
+        },
+        {
+          "name": "HNEKidsRehab – Paediatric Brain Injury Rehabilitation Team",
+          "details": "Based in Newcastle; paediatric brain injury rehabilitation and concussion clinic, with a northern NSW catchment. Confirm age, service area and referral eligibility.",
+          "url": "https://aci.health.nsw.gov.au/networks/brain-injury-rehabilitation/resources/service-directory/hnekidsrehab",
+          "sponsored": false,
+          "regions": [
+            "newcastle_lake_macquarie",
+            "central_coast",
+            "maitland_lower_hunter",
+            "port_stephens",
+            "upper_hunter",
+            "taree_great_lakes",
+            "port_macquarie_kempsey",
+            "coffs_harbour",
+            "clarence_valley",
+            "lismore_ballina_byron",
+            "tweed_valley",
+            "tamworth_gunnedah",
+            "armidale",
+            "inverell_tenterfield",
+            "moree_narrabri"
+          ]
+        },
+        {
+          "name": "Hunter Brain Injury Service – Hunter and Central Coast",
+          "details": "Based in Newcastle (Bar Beach); adult community brain injury rehabilitation for the Hunter and Central Coast catchment, including Taree and Forster. Check eligibility.",
+          "url": "https://aci.health.nsw.gov.au/networks/brain-injury-rehabilitation/resources/service-directory/hunter-and-central-coast",
+          "sponsored": false,
+          "regions": [
+            "newcastle_lake_macquarie",
+            "central_coast",
+            "maitland_lower_hunter",
+            "port_stephens",
+            "upper_hunter",
+            "taree_great_lakes"
+          ]
+        },
+        {
+          "name": "Sydney Children’s Hospital – Rehab2Kids, Randwick",
+          "details": "Randwick paediatric brain injury rehabilitation program. Community catchment includes Northern, South Eastern, South Western and Sydney LHDs. Check eligibility; not routine acute concussion care.",
+          "url": "https://aci.health.nsw.gov.au/networks/brain-injury-rehabilitation/resources/service-directory/rehab2kids-randwick",
+          "sponsored": false,
+          "regions": [
+            "eastern_suburbs",
+            "sutherland_shire",
+            "st_george",
+            "sydney_cbd_inner_south",
+            "inner_west",
+            "bankstown_canterbury",
+            "lower_north_shore",
+            "upper_north_shore",
+            "northern_beaches",
+            "ryde_epping",
+            "liverpool_green_valley",
+            "fairfield",
+            "campbelltown",
+            "camden_wollondilly",
+            "southern_highlands"
+          ]
+        },
+        {
+          "name": "Children’s Hospital at Westmead – Kids Rehab Brain Injury Service",
+          "details": "Westmead paediatric brain injury rehabilitation; community catchment Western Sydney and Nepean Blue Mountains. Far West referrals are for inpatient rehabilitation only. Confirm eligibility.",
+          "url": "https://aci.health.nsw.gov.au/networks/brain-injury-rehabilitation/resources/service-directory/childrens-hospital-at-westmead",
+          "sponsored": false,
+          "regions": [
+            "parramatta_cumberland",
+            "blacktown_mount_druitt",
+            "hills_district",
+            "hawkesbury_windsor",
+            "penrith_st_marys",
+            "blue_mountains",
+            "broken_hill_far_west"
+          ]
+        },
+        {
+          "name": "Dubbo Brain Injury Rehabilitation Program",
+          "details": "Based in Dubbo; community brain injury rehabilitation catchment includes Bourke, Cobar, Coonamble and Mudgee. Contact for referral eligibility.",
+          "url": "https://aci.health.nsw.gov.au/networks/brain-injury-rehabilitation/resources/service-directory/dubbo",
+          "sponsored": false,
+          "regions": [
+            "dubbo",
+            "bourke_cobar_coonamble",
+            "bathurst_lithgow_mudgee"
+          ]
+        },
+        {
+          "name": "Mid-Western Brain Injury Rehabilitation Program",
+          "details": "Based at Bathurst Health Service; coverage includes Bathurst, Lithgow, Orange, Forbes and surrounding districts. Confirm eligibility.",
+          "url": "https://aci.health.nsw.gov.au/networks/brain-injury-rehabilitation/resources/service-directory/mid-western",
+          "sponsored": false,
+          "regions": [
+            "bathurst_lithgow_mudgee",
+            "lachlan_orange"
+          ]
+        },
+        {
+          "name": "Westmead Brain Injury Rehabilitation Service",
+          "details": "Westmead adult brain injury rehabilitation; community catchment Western Sydney and Nepean Blue Mountains. Far West referrals are for inpatient rehabilitation only. Check eligibility.",
+          "url": "https://aci.health.nsw.gov.au/networks/brain-injury-rehabilitation/resources/service-directory/westmead",
+          "sponsored": false,
+          "regions": [
+            "parramatta_cumberland",
+            "blacktown_mount_druitt",
+            "hills_district",
+            "hawkesbury_windsor",
+            "penrith_st_marys",
+            "blue_mountains",
+            "broken_hill_far_west"
+          ]
+        },
+        {
+          "name": "CPPHYSIO – Concussion Rehabilitation",
+          "details": "Physiotherapy for concussion and vestibular rehabilitation in St Peters. Confirm clinical suitability and availability.",
+          "url": "https://cpphysio.com.au/",
+          "sponsored": false,
+          "regions": [
+            "inner_west"
+          ]
+        },
+        {
+          "name": "Ku-Ring-Gai Sports and Spinal Physiotherapy – Concussion Clinic",
+          "details": "Pymble physiotherapy concussion assessment and rehabilitation, including return-to-sport and school/work planning. Confirm suitability.",
+          "url": "https://www.kssp.com.au/concussion-clinic",
+          "sponsored": false,
+          "regions": [
+            "upper_north_shore"
+          ]
+        },
+        {
+          "name": "Northern Beaches Rehabilitation – Vestibular and Concussion Rehabilitation",
+          "details": "Northern Beaches allied health service offering vestibular rehabilitation for concussion-related symptoms and persistent concussion; confirm availability.",
+          "url": "https://nbrehab.com.au/service-programs/dizziness-vertigo-balance/",
+          "sponsored": false,
+          "regions": [
+            "northern_beaches"
+          ]
+        },
+        {
+          "name": "Sydney West Sports Medicine – BEST Concussion Management",
+          "details": "Sports medicine and physiotherapy concussion management at the BEST hub, Rooty Hill. Check availability and clinical suitability.",
+          "url": "https://www.swsm.com.au/locations/best",
+          "sponsored": false,
+          "regions": [
+            "blacktown_mount_druitt"
+          ]
+        },
+        {
+          "name": "Progressive Physiotherapy – Concussion Management",
+          "details": "Concussion assessment and physiotherapy rehabilitation in Penrith and Rouse Hill. Confirm suitability and availability.",
+          "url": "https://progressiverehab.com.au/concussion-baseline-testing/",
+          "sponsored": false,
+          "regions": [
+            "penrith_st_marys",
+            "hills_district"
+          ]
+        },
+        {
+          "name": "Bounce Back Physiotherapy & Osteopathy – Concussion Clinic",
+          "details": "Narellan multidisciplinary concussion rehabilitation clinic; serves Macarthur and Greater South West Sydney. Confirm suitability and availability.",
+          "url": "https://bouncebackphysio.com.au/concussion-clinic/",
+          "sponsored": false,
+          "regions": [
+            "camden_wollondilly"
+          ]
+        },
+        {
+          "name": "The Physio Space – Concussion Assessment and Management",
+          "details": "Physiotherapy concussion assessment and management in the Southern Highlands; Bowral and Moss Vale locations. Confirm appointment suitability.",
+          "url": "https://clinics.completeconcussions.com/the-physio-space-bowral",
+          "sponsored": false,
+          "regions": [
+            "southern_highlands"
+          ]
+        },
+        {
+          "name": "Physio Inq – Mobile Neurological Physiotherapy, Bankstown–Canterbury",
+          "details": "Home and community neurological physiotherapy for established traumatic or acquired brain injury across Canterbury–Bankstown. Not an acute concussion assessment service.",
+          "url": "https://www.physioinq.com.au/home/nsw/canterbury-bankstown/neuro-physiotherapy",
+          "sponsored": false,
+          "regions": [
+            "bankstown_canterbury"
+          ]
+        },
+        {
+          "name": "Melbourne Headache & Concussion Group – National Telehealth",
+          "details": "Australia-wide virtual concussion and persistent symptom consultations; local medical assessment or in-person care may be needed. Not emergency care; confirm suitability and fees.",
+          "url": "https://melbourneheadacheconcussion.com.au/virtual-consults/",
+          "sponsored": false,
+          "regions": [
+            "national"
+          ]
+        },
+        {
+          "name": "DOCTO – Tele-Concussion Clinic",
+          "details": "Medical specialist-led telehealth concussion assessment and follow-up. For clinically suitable patients; not a substitute for urgent in-person assessment. Confirm eligibility and fees.",
+          "url": "https://www.docto.com.au/business/concussion-care",
+          "sponsored": false,
+          "regions": [
+            "national"
+          ]
+        }
+      ],
+      "cpd": [],
+      "events": [
+        {
+          "title": "Concussion Management Across the Lifespan 2027",
+          "details": "3 March 2027 • Brisbane Convention and Exhibition Centre, QLD • Conference day focused on concussion and persisting symptoms across the lifespan. Check registration with organiser.",
+          "tags": [
+            "Conference",
+            "Concussion"
+          ],
+          "url": "https://icebergevents-rehab-2027.eventsairsite.com/concussion-management-across-the-lifespan",
+          "sponsored": false,
+          "regions": [
+            "national"
+          ]
+        }
+      ],
+      "pharma": []
     }
   ],
   "cpd": [
@@ -21058,6 +21677,42 @@
       "sponsored": false
     },
     {
+      "name": "Connectivity – Concussion: Assessment, Diagnosis and Management",
+      "details": "Free self-paced course for GPs aligned with ANZ guidelines. Covers assessment, red flags, initial management, return to activity and persisting symptoms. 2.5 educational CPD hours (RACGP/ACRRM).",
+      "url": "https://www.connectivity.org.au/courses/for-general-practitioners-only-concussion-assessment-diagnosis-and-management-course/",
+      "topics": [
+        "head_injury"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "Australian Sports Commission – Concussion in Sport for Healthcare Practitioners",
+      "details": "Free online course for registered healthcare practitioners; sports-related concussion assessment, management and treatment. Approximately 120 minutes. Check CPD requirements.",
+      "url": "https://www.ausport.gov.au/learning-centre/learners/courses/concussion-in-sport-for-healthcare-practitioners",
+      "topics": [
+        "head_injury"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
+      "name": "HealthCert – GP Cases: Acute Musculoskeletal and Sports Injuries",
+      "details": "Online CPD-endorsed general practice course that includes concussion diagnosis, red flags and return-to-sport planning. Check current fees and enrolment.",
+      "url": "https://shop-au.healthcert.com/products/gp-cases-acute-musculoskeletal-and-sports-injuries",
+      "topics": [
+        "head_injury"
+      ],
+      "regions": [
+        "national"
+      ],
+      "sponsored": false
+    },
+    {
       "name": "HealthCert Education",
       "details": "Search HealthCert Education by topic",
       "url": "https://www.healthcert.com/courses/search-results?pathway=&q=&type=courses",
@@ -21072,7 +21727,8 @@
         "migraine",
         "immunisation",
         "periorbital_cellulitis",
-        "dizziness_vertigo"
+        "dizziness_vertigo",
+        "head_injury"
       ],
       "regions": [
         "national"
