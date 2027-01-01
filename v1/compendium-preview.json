@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "9c5b81e7eb39",
-  "updatedAt": "2026-12-30T09:07:48Z",
+  "version": "c5287d9b5ab4",
+  "updatedAt": "2027-01-01T02:07:52Z",
   "topics": [
     {
       "id": "atrial_fibrillation",
@@ -44,6 +44,14 @@
             "description": "Adult public cardiology referral criteria, urgency categories, emergency exclusions and information to include.",
             "regions": [
               "nsw"
+            ]
+          },
+          {
+            "name": "RACGP AJGP – Atrial fibrillation in general practice (2019)",
+            "url": "https://www1.racgp.org.au/getattachment/b15b6423-404c-4fc6-9bbe-0077f0c3ee49/Atrial-fibrillation.aspx",
+            "description": "Clinical review of the initial work-up, stroke prevention and the choice between rate and rhythm control.",
+            "regions": [
+              "national"
             ]
           }
         ],
@@ -700,6 +708,14 @@
             "regions": [
               "nsw"
             ]
+          },
+          {
+            "name": "RACGP AJGP – Type 2 diabetes and treatment intensification (2024)",
+            "url": "https://www1.racgp.org.au/getattachment/7365f86d-3ab4-4e40-b116-bf72b80f08b2/Reducing-therapeutic-inertia-in-type-2-diabetes.aspx",
+            "description": "Reviews when to reassess treatment, barriers to changing therapy and how cardiovascular risk informs medication choice.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "medications": [
@@ -1234,6 +1250,14 @@
             "description": "Adult outpatient referral criteria for severe lipid disorders and suspected familial hypercholesterolaemia.",
             "regions": [
               "nsw"
+            ]
+          },
+          {
+            "name": "RACGP AJGP – Lipid management in general practice (2021)",
+            "url": "https://www1.racgp.org.au/getattachment/9b180d8b-4094-4567-b15f-8a1b1a6aee79/Lipid-management-and-implications-for-Australian-g.aspx",
+            "description": "Clinical review of lipid assessment, familial hypercholesterolaemia and lipid-lowering options. Check current Australian cardiovascular risk guidance for thresholds.",
+            "regions": [
+              "national"
             ]
           }
         ],
@@ -1778,6 +1802,14 @@
             "description": "Adult cardiology criteria for hypertension, including emergency features and documentation for triage.",
             "regions": [
               "nsw"
+            ]
+          },
+          {
+            "name": "RACGP AFP – Home blood pressure measurement (2016)",
+            "url": "https://www.racgp.org.au/getattachment/ba446cbd-d536-4f3e-ab3e-510da2e8441e/How-to-measure-home-blood-pressure-Recommendations.aspx",
+            "description": "Practical guidance on choosing a device, taking readings at home and reviewing the recording schedule with patients.",
+            "regions": [
+              "national"
             ]
           }
         ],
@@ -2376,6 +2408,14 @@
             "regions": [
               "nsw"
             ]
+          },
+          {
+            "name": "RACGP AJGP – Difficult-to-treat and severe asthma in adults (2019)",
+            "url": "https://www1.racgp.org.au/getattachment/e4bed67a-d0ea-4a27-a749-feca2122aac8/Difficult-to-treat-and-severe-asthma-in-adults.aspx",
+            "description": "Reviews how to distinguish severe asthma from potentially reversible causes of poor control and when to refer.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "medications": [
@@ -2858,6 +2898,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "RACGP AFP – Croup assessment and management (2010)",
+            "url": "https://www.racgp.org.au/afp/2010/may/croup-assessment-and-management",
+            "description": "Older review of the clinical features, severity assessment and differential diagnosis of croup. Check current paediatric guidance for treatment and dosing.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "medications": [
@@ -3237,6 +3285,14 @@
             "name": "RCH Clinical Practice Guideline – Acute Otitis Media",
             "url": "https://www.rch.org.au/clinicalguide/guideline_index/Acute_otitis_media/",
             "description": "Evidence-based paediatric guideline covering diagnosis, red flags, antibiotic indications, and follow-up recommendations.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "RACGP AJGP – Otitis media with ear discharge (2024)",
+            "url": "https://www1.racgp.org.au/getattachment/1e774dcb-5f11-41bc-a531-3a40a7a7e133/A-primary-care-approach-to-the-discharging-ear.aspx",
+            "description": "Covers acute otitis media with perforation and chronic middle-ear discharge, including examination and indications for ENT review.",
             "regions": [
               "national"
             ]
@@ -3694,6 +3750,14 @@
             "regions": [
               "nsw"
             ]
+          },
+          {
+            "name": "RACGP AJGP – COPD in Aboriginal and Torres Strait Islander patients (2024)",
+            "url": "https://www1.racgp.org.au/getattachment/b7079e88-1f66-466b-a034-bc5452a4b8cb/A-clinical-approach-to-chronic-respiratory-disorde.aspx",
+            "description": "Clinical review of overlapping respiratory symptoms, spirometry and management, particularly in remote settings.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "medications": [
@@ -4094,6 +4158,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "RACGP AFP – Assessment and management of anxiety disorders (2011)",
+            "url": "https://www.racgp.org.au/afp/2011/june/anxiety-disorders",
+            "description": "Background review of anxiety presentations, assessment of functional impairment and psychological treatment options in general practice.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "medications": [
@@ -4388,6 +4460,14 @@
             "regions": [
               "nsw"
             ]
+          },
+          {
+            "name": "RACGP AJGP – Recurrent urinary tract infections (2024)",
+            "url": "https://www1.racgp.org.au/getattachment/20a87144-551c-4d5d-a194-66c52dfadc67/What-to-do-about-recurrent-urinary-tract-infection.aspx",
+            "description": "Reviews assessment of recurrent UTI, investigation, prevention options and when to seek specialist advice.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "medications": [
@@ -4654,6 +4734,14 @@
             "name": "ASCIA – Stepwise Management Plan for Eczema",
             "url": "https://allergy.org.au/hp/skin/eczema-management-plan/",
             "description": "Stepwise eczema assessment and management resource for health professionals.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "RACGP AJGP – Atopic dermatitis in children with skin of colour (2023)",
+            "url": "https://www1.racgp.org.au/getattachment/f7ae864b-168f-4bf0-9a6b-da2ef67de248/Diagnosis-assessment-and-management-of-atopic-derm.aspx",
+            "description": "Reviews how eczema presents in different skin tones, how to assess severity and how to tailor treatment for children and families.",
             "regions": [
               "national"
             ]
@@ -5320,6 +5408,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "RACGP AJGP – Atypical pneumonia in an adult (2018)",
+            "url": "https://www1.racgp.org.au/getattachment/b4e77b6a-c5a1-49ef-8cc9-6bacca0c0876/An-atypical-case-of-typical-pneumonia.aspx",
+            "description": "Case study of worsening community-acquired pneumonia. Covers exposure history, imaging, differential diagnosis and targeted investigations.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "medications": [
@@ -5545,6 +5641,14 @@
             "name": "HealthPathways – Acne",
             "url": "https://sesydney.communityhealthpathways.org/search?q=acne",
             "description": "Local investigation, management, and referral pathways; requires regional access.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "RACGP AFP – Acne in adolescents (2017)",
+            "url": "https://www.racgp.org.au/getattachment/3d7e6494-8d1a-4231-86e1-78eb291f4f33/Acne-in-adolescents.aspx",
+            "description": "Reviews lesion types, severity, treatment choices and when to refer. Check current prescribing guidance for antibiotic use.",
             "regions": [
               "national"
             ]
@@ -5787,6 +5891,14 @@
             "name": "Australian ADHD Professionals Association – ADHD Guideline",
             "url": "https://adhdguideline.aadpa.com.au/",
             "description": "Australian evidence-based guidance for ADHD assessment and management.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "RACGP AJGP – Starting and adjusting ADHD medication (2026)",
+            "url": "https://www1.racgp.org.au/getattachment/2d6e54a3-e8ee-4f9f-8bae-6519def71c0f/Medication-initiation-and-optimisation-in-attentio.aspx",
+            "description": "Reviews medication selection, dose adjustment and monitoring in shared care. Check local prescribing requirements.",
             "regions": [
               "national"
             ]
@@ -6049,6 +6161,14 @@
             "name": "RCH Clinical Practice Guideline – Bronchiolitis",
             "url": "https://www.rch.org.au/clinicalguide/guideline_index/Bronchiolitis/",
             "description": "Paediatric assessment, supportive management, and escalation guidance.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "RACGP AFP – Bronchiolitis in the differential diagnosis of childhood wheeze (2015)",
+            "url": "https://www.racgp.org.au/afp/2015/june/the-wheezing-child-an-algorithm",
+            "description": "Assessment algorithm comparing bronchiolitis with other causes of wheeze in young children. Use current paediatric guidance for treatment.",
             "regions": [
               "national"
             ]
@@ -6423,6 +6543,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "RACGP AFP – When recurrent swelling mimics cellulitis (2016)",
+            "url": "https://www.racgp.org.au/getattachment/0199c362-9adb-4209-be91-db3ab2171351/Cellulitis-imitator-A-case-study.aspx",
+            "description": "Paediatric case study on distinguishing bacterial cellulitis from inflammatory mimics when episodes recur.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "medications": [
@@ -6596,6 +6724,14 @@
             "name": "Heart Foundation / CSANZ – Acute Coronary Syndromes Guideline (2025)",
             "url": "https://www.heartfoundation.org.au/for-professionals/acs-guideline",
             "description": "Australian guideline for assessment and management of suspected or confirmed acute coronary syndromes.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "RACGP AJGP – Chest pain and suspected acute coronary syndrome (2018)",
+            "url": "https://www1.racgp.org.au/getattachment/14e00776-137d-4b0f-8845-26904aafe25b/Chest-pain-in-primary-care.aspx",
+            "description": "Reviews the differential diagnosis of chest pain and initial assessment in primary care. Refer to current acute coronary syndrome pathways for management.",
             "regions": [
               "national"
             ]
@@ -7113,6 +7249,14 @@
             "regions": [
               "nsw"
             ]
+          },
+          {
+            "name": "RACGP AJGP – Chronic kidney disease progression and management (2021)",
+            "url": "https://www1.racgp.org.au/getattachment/52eba575-78d4-4b65-b863-326ff92fe450/Advances-in-chronic-kidney-disease-pathophysiology.aspx",
+            "description": "Clinical review of kidney disease progression, cardiovascular risk and approaches to preserving kidney function.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "medications": [
@@ -7378,6 +7522,14 @@
             "description": "Paediatric gastroenterology exclusions, red flags and referral information for persistent constipation and other altered bowel habits.",
             "regions": [
               "nsw"
+            ]
+          },
+          {
+            "name": "RACGP AJGP – Constipation in children (2018)",
+            "url": "https://www1.racgp.org.au/getattachment/40781468-f50c-4c9d-961d-b5621b14f17a/Paediatric-constipation.aspx",
+            "description": "Covers the history and examination, recognition of organic causes, initial management and referral in children.",
+            "regions": [
+              "national"
             ]
           }
         ],
@@ -7726,6 +7878,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "RACGP AJGP – Perimenopausal depression in primary care (2026)",
+            "url": "https://www1.racgp.org.au/getattachment/ecf7a7ed-76d6-45b9-a2fe-1b802a8c8b7b/The-primary-care-management-of-perimenopausal-depr.aspx",
+            "description": "Clinical review of mood symptoms during the menopausal transition, assessment and treatment options.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "medications": [
@@ -7937,6 +8097,14 @@
             "description": "Adult referral criteria for reflux, heartburn and dyspepsia, with alarm features and investigation requirements.",
             "regions": [
               "nsw"
+            ]
+          },
+          {
+            "name": "RACGP AJGP – GORD and non-cardiac chest pain (2022)",
+            "url": "https://www1.racgp.org.au/getattachment/bc4d8ea9-70e4-4c6d-9678-04ec263b9418/Noncardiac-chest-pain.aspx",
+            "description": "Reviews reflux as a cause of chest pain after cardiac causes have been excluded. Covers investigation and management of oesophageal symptoms.",
+            "regions": [
+              "national"
             ]
           }
         ],
@@ -8265,6 +8433,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "RACGP AFP – Management of gout (2016)",
+            "url": "https://www.racgp.org.au/getattachment/6f415d6d-7f39-41eb-9738-c1054da5abe7/The-management-of-gout-Much-has-changed.aspx",
+            "description": "Background review of acute flares, urate-lowering therapy and monitoring. Check current eTG for prescribing and dosing.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "medications": [
@@ -8436,6 +8612,14 @@
             "name": "RCH Clinical Practice Guideline – Headache",
             "url": "https://www.rch.org.au/clinicalguide/guideline_index/Headache/",
             "description": "Paediatric headache assessment, red flags, and investigation guidance.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "RACGP AFP – Assessment and management of chronic headache (2014)",
+            "url": "https://www.racgp.org.au/getattachment/28961600-5c59-49f4-9a9a-5e50d85a2ea0/Chronic-headache.aspx",
+            "description": "Reviews migraine, tension-type headache and medication overuse, with an approach to differentiating chronic headache patterns.",
             "regions": [
               "national"
             ]
@@ -8718,6 +8902,14 @@
             "name": "Heart Foundation – Heart Failure Clinical Guidelines",
             "url": "https://www.heartfoundation.org.au/for-professionals/heart-failure-clinical-guidelines",
             "description": "Australian heart failure guideline and related clinical guidance.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "RACGP AJGP – Heart failure with preserved ejection fraction (2019)",
+            "url": "https://www1.racgp.org.au/getattachment/a6d576c2-b970-41d7-bd33-ce16d0227592/Heart-failure-with-preserved-ejection-fraction.aspx",
+            "description": "Clinical review of HFpEF presentation, diagnosis and comorbidities. Check current heart failure guidance for drug therapy.",
             "regions": [
               "national"
             ]
@@ -9310,6 +9502,14 @@
             "regions": [
               "nsw"
             ]
+          },
+          {
+            "name": "RACGP AJGP – Ferric carboxymaltose infusions for iron deficiency (2025)",
+            "url": "https://www1.racgp.org.au/getattachment/8961154b-ecc6-4926-a5f0-f0a4e2162999/Ferric-carboxymaltose-A-practical-guide-on-the-adm.aspx",
+            "description": "Practical review of patient selection, preparation, administration and adverse reactions during intravenous iron replacement.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "medications": [
@@ -9528,6 +9728,14 @@
             "description": "Emergency features, orthopaedic referral criteria and supporting information for adult back pain.",
             "regions": [
               "nsw"
+            ]
+          },
+          {
+            "name": "RACGP AJGP – Acute low back pain in primary care (2024)",
+            "url": "https://www1.racgp.org.au/getattachment/80633a44-1f6c-431d-a66f-c9f657b4c695/Best-practice-care-for-acute-low-back-pain.aspx",
+            "description": "Case-based review of the Australian Low Back Pain Clinical Care Standard, including assessment, imaging decisions and pain management.",
+            "regions": [
+              "national"
             ]
           }
         ],
@@ -9805,6 +10013,14 @@
             "name": "HealthPathways – Migraine",
             "url": "https://sesydney.communityhealthpathways.org/search?q=migraine",
             "description": "Local investigation, management, and referral pathways; requires regional access.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "RACGP AJGP – Migraine treatment and prevention (2021)",
+            "url": "https://www1.racgp.org.au/getattachment/d6d682c4-0d37-4a95-9eb3-6e7ef3929292/The-state-of-migrain.aspx",
+            "description": "Clinical review of acute and preventive treatment options, including how to select therapy and address medication overuse.",
             "regions": [
               "national"
             ]
@@ -10121,6 +10337,14 @@
             "description": "Eligibility and referral information for adult public orthopaedic assessment of knee osteoarthritis.",
             "regions": [
               "nsw"
+            ]
+          },
+          {
+            "name": "RACGP AJGP – Updated knee osteoarthritis care standard (2024)",
+            "url": "https://www1.racgp.org.au/getattachment/4e7f1025-7df6-488f-90b3-8eb96a086375/Special-Editorial.aspx",
+            "description": "Editorial explaining changes to the Australian clinical care standard, including assessment, imaging, exercise and referral for surgery.",
+            "regions": [
+              "national"
             ]
           }
         ],
@@ -10500,6 +10724,14 @@
             "description": "Adult endocrine outpatient criteria for osteoporosis and metabolic bone disease. Includes triage requirements and exclusions.",
             "regions": [
               "nsw"
+            ]
+          },
+          {
+            "name": "RACGP AJGP – Osteoporosis management after menopause (2026)",
+            "url": "https://www1.racgp.org.au/getattachment/2b45ee31-9f12-4f06-93c4-3da292e6ca31/Non-pharmacological-and-pharmacological-management.aspx",
+            "description": "Reviews fracture risk assessment, non-drug measures and selection of pharmacological treatment for postmenopausal osteoporosis.",
+            "regions": [
+              "national"
             ]
           }
         ],
@@ -10976,6 +11208,14 @@
             "regions": [
               "nsw"
             ]
+          },
+          {
+            "name": "RACGP AJGP – Patient-delivered partner therapy for chlamydia (2022)",
+            "url": "https://www1.racgp.org.au/getattachment/95fea41e-4449-4fd6-83e1-c3cbc5fadfe0/Patient-delivered-partner-therapy-for-chlamydia.aspx",
+            "description": "Reviews partner management, suitability and practical barriers. Check current state or territory guidance before offering partner therapy.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "medications": [
@@ -11409,6 +11649,14 @@
             "regions": [
               "nsw"
             ]
+          },
+          {
+            "name": "RACGP AFP – Contact tracing for gonorrhoea and chlamydia (2012)",
+            "url": "https://www.racgp.org.au/getattachment/e6cdd4fd-1aee-4225-b269-f744a82d23df/Contact-tracing-for-STIs.aspx",
+            "description": "Case-based review of discussing partners and arranging notification after an STI diagnosis. Use current Australian STI guidelines for treatment and contact periods.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "medications": [
@@ -11826,6 +12074,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "RACGP AJGP – Viral upper respiratory infections and persistent cough (2022)",
+            "url": "https://www1.racgp.org.au/getattachment/d18cd701-c071-48ab-a8bc-ae0940dd655c/Viral-infections-and-persistent-cough.aspx",
+            "description": "Reviews the expected course of cough after a viral URTI, symptomatic treatment and how to discuss recovery with patients.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "medications": [
@@ -11969,6 +12225,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "RACGP AJGP – Immunisation and suspected vaccine allergy (2020)",
+            "url": "https://www1.racgp.org.au/getattachment/fc652017-5a77-4505-8782-68083ab84407/Immunisation-and-allergy-in-children-and-adults.aspx",
+            "description": "Case-based review of suspected vaccine reactions, assessment of possible hypersensitivity and referral for specialist review.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "medications": [
@@ -12102,6 +12366,14 @@
             "description": "Sleep medicine referral thresholds and circumstances where routine public outpatient assessment is outside scope.",
             "regions": [
               "nsw"
+            ]
+          },
+          {
+            "name": "RACGP AJGP – Insomnia in adults (2023)",
+            "url": "https://www1.racgp.org.au/getattachment/a9e697e6-709b-49d6-a443-75a8d443199c/General-practitioner-assessment-and-management-of.aspx",
+            "description": "Reviews assessment, cognitive behavioural therapy for insomnia, treatment options and when to refer.",
+            "regions": [
+              "national"
             ]
           }
         ],
@@ -12311,6 +12583,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "RACGP AFP – Stool culture in acute infectious diarrhoea (2012)",
+            "url": "https://www.racgp.org.au/getattachment/9b143b9a-a640-455c-8c10-d55867b725e1/Stool-culture.aspx",
+            "description": "Background review of when stool testing may help in acute gastroenteritis and how to interpret culture results. Check current local testing protocols.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "medications": [
@@ -12464,6 +12744,14 @@
             "description": "NSW public outpatient referral criteria for adults.",
             "regions": [
               "nsw"
+            ]
+          },
+          {
+            "name": "RACGP AJGP – Chronic shoulder pain (2023)",
+            "url": "https://www1.racgp.org.au/getattachment/37038792-d0bf-4eac-8f1f-78ca965cd7a4/Chronic-shoulder-pain.aspx",
+            "description": "Structured review of history, examination, investigations and management of common causes of persistent shoulder pain.",
+            "regions": [
+              "national"
             ]
           }
         ],
@@ -12625,6 +12913,14 @@
             "name": "RCH – Lid Swelling and Pre-referral Guidance",
             "url": "https://www.rch.org.au/primary-care-liaison/prereferral_guidelines/Lid_swelling/",
             "description": "Clinical assessment and referral guidance for eyelid swelling.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "RACGP AJGP – Periorbital and orbital cellulitis in children (2025)",
+            "url": "https://www1.racgp.org.au/getattachment/0ae6f41e-5036-4f75-b46f-6e48aec4fef1/Orbital-cellulitis-in-the-paediatric-population.aspx",
+            "description": "Paediatric case study on distinguishing preseptal from orbital infection, warning signs, imaging and escalation of care.",
             "regions": [
               "national"
             ]
@@ -12798,6 +13094,14 @@
             "name": "RCH – Febrile Seizure",
             "url": "https://www.rch.org.au/clinicalguide/guideline_index/Febrile_seizure/",
             "description": "Assessment and management of febrile seizures.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "RACGP AFP – Persistent fever in children and Kawasaki disease (2013)",
+            "url": "https://www.racgp.org.au/getattachment/9125ecdc-7fd9-4339-8ebc-ce3ad73cfd72/Kawasaki-disease.aspx",
+            "description": "Clinical review of prolonged childhood fever, features of typical and incomplete Kawasaki disease and timely referral.",
             "regions": [
               "national"
             ]
@@ -12997,6 +13301,14 @@
             "name": "Australasian Menopause Society – Clinical Resources",
             "url": "https://www.menopause.org.au/health-professionals/information-sheets/",
             "description": "Clinical information sheets on menopause and related management.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "RACGP AJGP – The menopause consultation (2026)",
+            "url": "https://www1.racgp.org.au/getattachment/9520a60b-65e2-49ec-bb29-fe57c6ad9c4c/The-menopause-consultation.aspx",
+            "description": "Practical review of the symptom history, effect on daily life, broader health assessment and treatment discussions.",
             "regions": [
               "national"
             ]
@@ -13315,6 +13627,14 @@
             "regions": [
               "nsw"
             ]
+          },
+          {
+            "name": "RACGP AJGP – Allergic rhinitis in primary care (2024)",
+            "url": "https://www1.racgp.org.au/getattachment/2cff0afc-19b3-4685-9d53-63dc4f2a523c/Approach-to-allergic-rhinitis-in-the-primary-care.aspx",
+            "description": "Reviews clinical diagnosis, allergy assessment, management options and indications for specialist referral.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "medications": [
@@ -13584,6 +13904,14 @@
             "name": "RANZCOG – Contraception Clinical Guideline",
             "url": "https://ranzcog.edu.au/wp-content/uploads/Contraception-Clinical-Guideline.pdf",
             "description": "Clinical guidance on contraceptive methods, eligibility and counselling.",
+            "regions": [
+              "national"
+            ]
+          },
+          {
+            "name": "RACGP AJGP – Long-acting reversible contraception (2022)",
+            "url": "https://www1.racgp.org.au/getattachment/85bdb975-c440-44f1-b4cc-9c7eecb5f45c/Long-acting-reversible-contraceptives.aspx",
+            "description": "Clinical update on contraceptive implants and intrauterine devices, including counselling and practical management.",
             "regions": [
               "national"
             ]
@@ -14229,6 +14557,14 @@
             "regions": [
               "national"
             ]
+          },
+          {
+            "name": "RACGP AJGP – Pharmacotherapy for overweight and obesity (2025)",
+            "url": "https://www1.racgp.org.au/getattachment/c09e5a10-b5a6-4911-bbe0-1efdfd298339/Pharmacotherapy-for-the-management-of-overweight-a.aspx",
+            "description": "Reviews how to select and monitor medicines for weight management alongside other treatment strategies.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "medications": [
@@ -14852,6 +15188,14 @@
             "description": "Antenatal referral information, urgency criteria and features requiring emergency assessment.",
             "regions": [
               "nsw"
+            ]
+          },
+          {
+            "name": "RACGP AJGP – Early pre-eclampsia screening and prevention (2026)",
+            "url": "https://www1.racgp.org.au/getattachment/9eb67301-5583-420d-8278-3ed40f4a005a/Early-preeclampsia-screening-and-prevention.aspx",
+            "description": "Reviews first-trimester risk assessment, screening approaches and preventive interventions in antenatal care.",
+            "regions": [
+              "national"
             ]
           }
         ],
@@ -15781,6 +16125,14 @@
             "regions": [
               "nsw"
             ]
+          },
+          {
+            "name": "RACGP AJGP – HPV self-collection for cervical screening (2025)",
+            "url": "https://www1.racgp.org.au/getattachment/6b80a164-eced-45af-864c-3b4e24fd3458/Accuracy-of-self-collection-in-human-papillomaviru.aspx",
+            "description": "Reviews the accuracy of self-collected HPV samples, common concerns and practical counselling during cervical screening.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "medications": [
@@ -16343,6 +16695,14 @@
             "regions": [
               "nsw"
             ]
+          },
+          {
+            "name": "RACGP AJGP – Obstructive sleep apnoea in primary care (2024)",
+            "url": "https://www1.racgp.org.au/getattachment/3c376ca0-1b52-4997-9767-aec7c5c82490/Management-of-obstructive-sleep-apnoea-in-primary.aspx",
+            "description": "Reviews treatment after diagnosis, including CPAP, alternative therapies, follow-up and driving considerations.",
+            "regions": [
+              "national"
+            ]
           }
         ],
         "medications": [
@@ -16817,6 +17177,14 @@
             "description": "NSW adult acute head injury policy: assessment, risk factors, imaging, observation and transfer. Use alongside contemporary concussion guidance.",
             "regions": [
               "nsw"
+            ]
+          },
+          {
+            "name": "RACGP AJGP – Concussion and mild traumatic brain injury (2026)",
+            "url": "https://www1.racgp.org.au/getattachment/b7debb2d-86ba-4ee3-ae66-0dc8f0e17f8f/A-summary-of-the-first-Australian-and-Aotearoa-New.aspx",
+            "description": "Case-based summary of Australian and Aotearoa New Zealand guidance on concussion assessment, early management and recovery.",
+            "regions": [
+              "national"
             ]
           }
         ],
